@@ -1,4 +1,4 @@
-// Chemistry PYQ data — real questions for Ch 1–7 (Ch7 has Section A/B/C/D) + placeholders for ch8–ch16
+// Chemistry PYQ data — Ch 1–7 (Ch7 has 4 sections: A/B/C/D) + placeholders ch8–ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -2209,94 +2209,928 @@ const pyqData = {
     "title": "Ch 7 – The p-Block Elements",
     "formulas": [
       {
-        "name": "Acid strength order (halides)",
-        "formula": "HI > HBr > HCl > HF"
+        "name": "Haber's Process",
+        "formula": "N2 + 3H2 ⇌ 2NH3 (Fe/Mo catalyst, 200 atm, 700K)"
       },
       {
-        "name": "Inert pair effect",
-        "formula": "Heavier p-block elements: lower OS more stable (e.g., Pb²⁺ > Pb⁴⁺)"
+        "name": "Ostwald's Process",
+        "formula": "4NH3 + 5O2 --Pt--> 4NO + 6H2O"
+      },
+      {
+        "name": "Contact Process (H2SO4)",
+        "formula": "2SO2 + O2 --V2O5--> 2SO3 -> H2S2O7 -> H2SO4"
+      },
+      {
+        "name": "Bleaching Powder",
+        "formula": "CaOCl2 (from Cl2 + dry slaked lime)"
       }
     ],
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] The p-Block Elements — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Chlorine reacts with excess of ammonia to form",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "NH4Cl",
+            "N2 + HCl",
+            "N2 + NH4Cl",
+            "N2 + NCl3"
           ],
           "a": "C",
-          "e": "Placeholder explanation for The p-Block Elements — Section A Q1."
+          "e": "8NH3(excess) + 3Cl2 -> N2 + 6NH4Cl."
         },
         {
-          "q": "[Placeholder] The p-Block Elements — Section A Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "White and yellow phosphorus are",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Allotropes",
+            "Isotopes",
+            "Isobars",
+            "none of these"
+          ],
+          "a": "A",
+          "e": "White and yellow phosphorus are allotropic forms of phosphorus."
+        },
+        {
+          "q": "In the reaction N2 + 3H2 <=> 2NH3 + Q cals, if temperature increases, then",
+          "o": [
+            "formation of NH3 increases",
+            "formation of NH3 decreases",
+            "no effect on the formation of ammonia",
+            "none of these"
+          ],
+          "a": "B",
+          "e": "Reaction is exothermic; increasing temp shifts equilibrium backward, decreasing NH3."
+        },
+        {
+          "q": "Ammonia changes the moist red litmus paper into",
+          "o": [
+            "Blue",
+            "Green",
+            "Black",
+            "White"
+          ],
+          "a": "A",
+          "e": "NH3 is basic in nature, turns moist red litmus blue."
+        },
+        {
+          "q": "Nitric acid is prepared by",
+          "o": [
+            "Contact process",
+            "Ostwald's method",
+            "Photosynthesis",
+            "Haber's process"
+          ],
+          "a": "B",
+          "e": "Nitric acid is manufactured by Ostwald's process."
+        },
+        {
+          "q": "The formula of nitric acid is",
+          "o": [
+            "HNO3",
+            "H2N2O2",
+            "HNO2",
+            "HNO4"
+          ],
+          "a": "A",
+          "e": "Nitric acid formula is HNO3."
+        },
+        {
+          "q": "PCl5 is a",
+          "o": [
+            "Oxidising agent",
+            "Reducing agent",
+            "Oxidising and reducing agent both",
+            "None of these"
+          ],
+          "a": "A",
+          "e": "PCl5 acts as an oxidising agent."
+        },
+        {
+          "q": "The hybridization of N in NH3 is—",
+          "o": [
+            "sp3",
+            "sp2",
+            "sp",
+            "d2sp3"
+          ],
+          "a": "A",
+          "e": "N in NH3 is sp3 hybridized with one lone pair."
+        },
+        {
+          "q": "Which of the following gives yellow or brown precipitate with alkaline Nessler's reagent?",
+          "o": [
+            "CO2",
+            "NH3",
+            "NaCl",
+            "KI"
+          ],
+          "a": "B",
+          "e": "Ammonia gives brown precipitate (Iodide of Millon's base) with Nessler's reagent."
+        },
+        {
+          "q": "The Most stable oxidation state of bismuth is—",
+          "o": [
+            "+ 3",
+            "+ 5",
+            "+ 3 and + 5 both",
+            "none of these"
+          ],
+          "a": "A",
+          "e": "Due to inert pair effect, +3 is more stable for Bi."
+        },
+        {
+          "q": "Which metal nitrate gives colourless gas on thermal decomposition?",
+          "o": [
+            "NaNO3",
+            "Cu(NO3)2",
+            "Ba(NO3)2",
+            "Hg(NO3)2"
+          ],
+          "a": "A",
+          "e": "NaNO3 decomposes to nitrite + O2 (colourless gas)."
+        },
+        {
+          "q": "Mercuric chloride reacts with ammonia gas and forms white precipitate. The molecular formula of white precipitate is—",
+          "o": [
+            "HgCl2·2NH3",
+            "Hg(NH3)2Cl2",
+            "Hg(NH2)Cl2",
+            "Hg(NH2)Cl"
           ],
           "a": "D",
-          "e": "Placeholder explanation for The p-Block Elements — Section A Q2."
+          "e": "HgCl2 + 2NH3 -> Hg(NH2)Cl (white ppt) + NH4Cl."
+        },
+        {
+          "q": "Which of the following is Tribasic?",
+          "o": [
+            "H3PO2",
+            "H3PO3",
+            "H4P2O7",
+            "H3PO4"
+          ],
+          "a": "D",
+          "e": "H3PO4 is tribasic."
+        },
+        {
+          "q": "In white phosphorous (P4) molecule, which one is not correct?",
+          "o": [
+            "6 P-P single bonds are present",
+            "4 P-P single bonds are present",
+            "4 Lone pair of electrons are present",
+            "P-P-P bond angle is 60°"
+          ],
+          "a": "B",
+          "e": "P4 has 6 P-P single bonds; 4 P-P single bonds is incorrect."
+        },
+        {
+          "q": "Carbon atom in the carbonyl group is",
+          "o": [
+            "sp3 hybridised",
+            "sp2 hybridised",
+            "sp hybridised",
+            "dsp2 hybridised"
+          ],
+          "a": "B",
+          "e": "Carbonyl carbon is sp2 hybridised."
+        },
+        {
+          "q": "Which property is maximum in phosphorus?",
+          "o": [
+            "Catenation property",
+            "Electronegativity",
+            "Oxidising property",
+            "Basic nature"
+          ],
+          "a": "B",
+          "e": "As per book answer key (B)."
+        },
+        {
+          "q": "Which one of the following is least basic?",
+          "o": [
+            "NCl3",
+            "NH3",
+            "NF3",
+            "N2"
+          ],
+          "a": "D",
+          "e": "As per book key (D)."
+        },
+        {
+          "q": "Match: Column I: I. Ammonia, II. Nitric acid, III. Carbon, IV. Oleum. Column II: (A) Ostwald method, (B) Haber Process, (C) Tetrahedral, (D) H2S2O7",
+          "o": [
+            "I-B, II-A, III-C, IV-D",
+            "I-C, II-A, III-D, IV-B",
+            "I-A, II-B, III-C, IV-D",
+            "I-B, II-C, III-A, IV-D"
+          ],
+          "a": "A",
+          "e": "Ammonia-Haber, Nitric acid-Ostwald, Carbon-tetrahedral, Oleum-H2S2O7."
+        },
+        {
+          "q": "Match: Column I: I. Lewis base, II. Blue vitriol, III. Quicklime, IV. Carbylamine. Column II: (A) CaO, (B) CuSO4·5H2O, (C) CH3NC, (D) NH3",
+          "o": [
+            "I-D, II-B, III-A, IV-C",
+            "I-A, II-B, III-C, IV-D",
+            "I-D, II-C, III-A, IV-B",
+            "I-B, II-D, III-A, IV-C"
+          ],
+          "a": "A",
+          "e": "NH3 Lewis base, CuSO4·5H2O blue vitriol, CaO quicklime, CH3NC carbylamine."
+        },
+        {
+          "q": "Species having Bond order 2½ are",
+          "o": [
+            "N2+",
+            "O2+",
+            "O2^2-",
+            "N2^2-"
+          ],
+          "a": "B",
+          "e": "O2+ / N2+ have bond order 2.5."
+        },
+        {
+          "q": "Which of the following has maximum ionisation potential?",
+          "o": [
+            "N2",
+            "P",
+            "O2",
+            "Mg"
+          ],
+          "a": "B",
+          "e": "As per book key (B)."
+        },
+        {
+          "q": "Which of the following is coloured?",
+          "o": [
+            "NH3",
+            "NO2",
+            "N2O",
+            "NO"
+          ],
+          "a": "B",
+          "e": "NO2 is a brown coloured gas."
+        },
+        {
+          "q": "Which of the following catalysts is used in manufacture of NH3 by Haber's process?",
+          "o": [
+            "Finely divided iron",
+            "Finely divided molybdenum",
+            "Finely divided nickel",
+            "Finely divided platinum"
+          ],
+          "a": "A",
+          "e": "Finely divided iron with molybdenum promoter."
+        },
+        {
+          "q": "Which of the following elements is called laughing gas?",
+          "o": [
+            "Oxygen",
+            "Nitrogen",
+            "Nitrous oxide",
+            "Fluorine"
+          ],
+          "a": "C",
+          "e": "N2O is laughing gas."
+        },
+        {
+          "q": "Which of the following oxides is called laughing gas?",
+          "o": [
+            "Nitric oxide",
+            "Nitrogen dioxide",
+            "Dinitrogen trioxide",
+            "Nitrous oxide"
+          ],
+          "a": "D",
+          "e": "Nitrous oxide (N2O)."
+        },
+        {
+          "q": "Which of the following is the molecular formula of Orthophosphoric acid?",
+          "o": [
+            "H3PO3",
+            "H3PO4",
+            "HPO3",
+            "H4P2O7"
+          ],
+          "a": "B",
+          "e": "Orthophosphoric acid is H3PO4."
+        },
+        {
+          "q": "Which of the following catalysts is used in the manufacture of ammonia by Haber's process?",
+          "o": [
+            "Al2O3",
+            "Fe + Mo",
+            "CaO",
+            "Pt"
+          ],
+          "a": "B",
+          "e": "Fe + Mo catalyst."
+        },
+        {
+          "q": "Which of the following is the structural formula of hypophosphorous acid?",
+          "o": [
+            "H-O-P(=O)(H)-H (monobasic structure)",
+            "P(=O)(OH)3",
+            "H-O-P(=O)(OH)-H",
+            "H-O-P(=O)-O-O-H"
+          ],
+          "a": "A",
+          "e": "H3PO2 has structure HO-P(=O)H2 (monobasic)."
+        },
+        {
+          "q": "Ammonia can be dried by?",
+          "o": [
+            "CaO",
+            "P4O10",
+            "Conc. H2SO4",
+            "Anhydrous CaCl2"
+          ],
+          "a": "A",
+          "e": "CaO dries NH3."
+        },
+        {
+          "q": "Which among the following is the strongest base?",
+          "o": [
+            "AsH3",
+            "SbH3",
+            "PH3",
+            "NH3"
+          ],
+          "a": "D",
+          "e": "NH3 is strongest base among group 15 hydrides."
+        },
+        {
+          "q": "The maximum covalency of nitrogen is?",
+          "o": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "a": "C",
+          "e": "Maximum covalency of N is 4."
+        },
+        {
+          "q": "In which of the following processes is nitric acid manufactured from ammonia?",
+          "o": [
+            "Ostwald process",
+            "Birkeland-Eyde process",
+            "Laboratory process",
+            "All of these"
+          ],
+          "a": "A",
+          "e": "Ostwald process."
+        },
+        {
+          "q": "The main constituent of bones is",
+          "o": [
+            "CaCO3",
+            "Ca3(PO4)2",
+            "CaSO4",
+            "CaO"
+          ],
+          "a": "B",
+          "e": "Calcium phosphate Ca3(PO4)2."
+        },
+        {
+          "q": "Which of the following oxides is the most acidic?",
+          "o": [
+            "Sb2O3",
+            "N2O5",
+            "CaO",
+            "As2O5"
+          ],
+          "a": "B",
+          "e": "N2O5 is most acidic."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] The p-Block Elements — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "The substance which exhibit paramagnetism is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "H2O",
+            "O2",
+            "NaCl",
+            "C6H6"
           ],
-          "a": "D",
-          "e": "Placeholder explanation for The p-Block Elements — Section B Q1."
+          "a": "B",
+          "e": "O2 is paramagnetic."
         },
         {
-          "q": "[Placeholder] The p-Block Elements — Section B Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Which of the following has pπ-dπ bond?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "NO3-",
+            "CO3^2-",
+            "BO3^3-",
+            "SO3^2-"
+          ],
+          "a": "D",
+          "e": "SO3^2- involves pπ-dπ bonding."
+        },
+        {
+          "q": "The elements of group 16 are known as",
+          "o": [
+            "Halogens",
+            "Chalcogens",
+            "Transition elements",
+            "Noble gases"
+          ],
+          "a": "B",
+          "e": "Group 16 = Chalcogens."
+        },
+        {
+          "q": "Other than oxygen, group 16 of the periodic table, the element found is",
+          "o": [
+            "Sulphur",
+            "Sodium",
+            "Iron",
+            "Nitrogen"
           ],
           "a": "A",
-          "e": "Placeholder explanation for The p-Block Elements — Section B Q2."
+          "e": "Sulphur."
+        },
+        {
+          "q": "Formula of oleum is",
+          "o": [
+            "H2S2O7",
+            "H2SO4",
+            "H2SO3",
+            "H2SO5"
+          ],
+          "a": "A",
+          "e": "H2S2O7."
+        },
+        {
+          "q": "Oleum is composed of H2SO4 and which constituent?",
+          "o": [
+            "SO2",
+            "SO3",
+            "H2S",
+            "HSO4-"
+          ],
+          "a": "B",
+          "e": "SO3 in H2SO4."
+        },
+        {
+          "q": "Which of the following gas can not be collected over Water?",
+          "o": [
+            "O2",
+            "H2S",
+            "SO2",
+            "N2"
+          ],
+          "a": "C",
+          "e": "SO2 is highly soluble in water."
+        },
+        {
+          "q": "Nitrogen and oxygen are",
+          "o": [
+            "Metals",
+            "Non metals",
+            "Metalloid",
+            "none of these"
+          ],
+          "a": "B",
+          "e": "Non metals."
+        },
+        {
+          "q": "H2SO4 is a",
+          "o": [
+            "Dibasic acid",
+            "Monobasic acid",
+            "Mono acid base",
+            "Diacid base"
+          ],
+          "a": "A",
+          "e": "Dibasic acid."
+        },
+        {
+          "q": "H2SO4 is an",
+          "o": [
+            "acid",
+            "base",
+            "alkali",
+            "salt"
+          ],
+          "a": "A",
+          "e": "Acid."
+        },
+        {
+          "q": "The oxidation state of S in S8 is",
+          "o": [
+            "+2",
+            "+4",
+            "+8",
+            "0"
+          ],
+          "a": "D",
+          "e": "0."
+        },
+        {
+          "q": "Which of the following is the least volatile ?",
+          "o": [
+            "H2Se",
+            "H2Te",
+            "H2S",
+            "H2O"
+          ],
+          "a": "D",
+          "e": "H2O (H-bonding)."
+        },
+        {
+          "q": "Which of the following acts both as oxidising as well as reducing agents ?",
+          "o": [
+            "H2S",
+            "H2SO4",
+            "SO2",
+            "SO3"
+          ],
+          "a": "C",
+          "e": "SO2."
+        },
+        {
+          "q": "In which of the following oxidation state of oxygen is +2?",
+          "o": [
+            "F2O",
+            "Cl2O",
+            "Na2O2",
+            "Na2O"
+          ],
+          "a": "A",
+          "e": "F2O."
+        },
+        {
+          "q": "Which of the following is a polar compound?",
+          "o": [
+            "SO2",
+            "SO3",
+            "BF3",
+            "CO2"
+          ],
+          "a": "A",
+          "e": "SO2."
+        },
+        {
+          "q": "Which of the following has highest bond energy?",
+          "o": [
+            "O-O",
+            "S-S",
+            "Se-Se",
+            "Te-Te"
+          ],
+          "a": "B",
+          "e": "S-S."
+        },
+        {
+          "q": "Which of the following has the smallest bond angle?",
+          "o": [
+            "H2O",
+            "H2S",
+            "H2Se",
+            "H2Te"
+          ],
+          "a": "D",
+          "e": "H2Te."
+        },
+        {
+          "q": "The hybridization of S in SO3 is",
+          "o": [
+            "sp2",
+            "sp3",
+            "sp3d",
+            "sp3d2"
+          ],
+          "a": "A",
+          "e": "sp2."
+        },
+        {
+          "q": "The number of unpaired electrons in molecule of liquid oxygen is",
+          "o": [
+            "0",
+            "2",
+            "3",
+            "4"
+          ],
+          "a": "B",
+          "e": "2."
+        },
+        {
+          "q": "The peroxy acid of sulphur is",
+          "o": [
+            "H2S2O7",
+            "H2S2O8",
+            "H2SO4",
+            "H2SO3"
+          ],
+          "a": "B",
+          "e": "H2S2O8."
+        },
+        {
+          "q": "Which of the following is formed by the reaction of Hg with ozone?",
+          "o": [
+            "HgO",
+            "HgO2",
+            "Hg2O",
+            "None of these"
+          ],
+          "a": "A",
+          "e": "HgO."
+        },
+        {
+          "q": "The extensive use of P4O10 is done as",
+          "o": [
+            "Reducing agent",
+            "Preservative",
+            "Oxidising agent",
+            "Dehydrating agent"
+          ],
+          "a": "D",
+          "e": "Dehydrating agent."
+        },
+        {
+          "q": "Sulphur molecule is",
+          "o": [
+            "Diatomic",
+            "Tetratomic",
+            "Triatomic",
+            "Octatomic"
+          ],
+          "a": "D",
+          "e": "S8 octatomic."
+        },
+        {
+          "q": "Which of the following cannot act as a reducing agent?",
+          "o": [
+            "NO2",
+            "SO2",
+            "ClO2",
+            "CO2"
+          ],
+          "a": "D",
+          "e": "CO2."
         }
       ]
     },
     "sectionC": {
       "questions": [
         {
-          "q": "[Placeholder] The p-Block Elements — Section C Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "The strongest acid is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "HClO4",
+            "HClO3",
+            "HClO2",
+            "HClO"
           ],
           "a": "A",
-          "e": "Placeholder explanation for The p-Block Elements — Section C Q1."
+          "e": "HClO4."
         },
         {
-          "q": "[Placeholder] The p-Block Elements — Section C Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Which of the following bonds is the strongest ?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "F-F",
+            "Cl-Cl",
+            "I-I",
+            "Br-Br"
           ],
           "a": "B",
-          "e": "Placeholder explanation for The p-Block Elements — Section C Q2."
+          "e": "Cl-Cl."
+        },
+        {
+          "q": "Element found from sea water is",
+          "o": [
+            "Magnesium",
+            "Sodium",
+            "Iodine",
+            "None"
+          ],
+          "a": "C",
+          "e": "Iodine."
+        },
+        {
+          "q": "Which one of the following does not form hydrogen bonding?",
+          "o": [
+            "NH3",
+            "H2O",
+            "HCl",
+            "HF"
+          ],
+          "a": "C",
+          "e": "HCl."
+        },
+        {
+          "q": "The shape of XeF4 is—",
+          "o": [
+            "Tetrahedral",
+            "Square planar",
+            "Pyramidal",
+            "Linear"
+          ],
+          "a": "B",
+          "e": "Square planar."
+        },
+        {
+          "q": "Which of the following halogens is the strongest oxidising agent?",
+          "o": [
+            "I",
+            "Cl",
+            "F",
+            "Br"
+          ],
+          "a": "C",
+          "e": "F."
+        },
+        {
+          "q": "Statement I—Fluorine is the strongest oxidizing agent in halogens. Statement II—It displaces other halogens from its aqueous solution.",
+          "o": [
+            "Both the statements are true and statement II is the correct explanation of statement I.",
+            "Both the statements are true, but statement II not the correct explanation of statement I.",
+            "Statement I is true, but statement II is false.",
+            "Statement I is false, but statement II is true."
+          ],
+          "a": "A",
+          "e": "Both true and II explains I."
+        },
+        {
+          "q": "Which of the following forms only one oxyacid ?",
+          "o": [
+            "F2",
+            "Cl2",
+            "Br2",
+            "I2"
+          ],
+          "a": "A",
+          "e": "F2 (HOF)."
+        },
+        {
+          "q": "Which of the following halogens does not exhibit a positive oxidation state ?",
+          "o": [
+            "I",
+            "Br",
+            "Cl",
+            "F"
+          ],
+          "a": "D",
+          "e": "F never positive."
+        },
+        {
+          "q": "The most abundant noble gas in atmosphere is",
+          "o": [
+            "He",
+            "Ar",
+            "Xe",
+            "Rn"
+          ],
+          "a": "B",
+          "e": "Ar."
+        },
+        {
+          "q": "The bleaching property of chlorine is due to",
+          "o": [
+            "Acidic property",
+            "Oxidising property",
+            "Reducing property",
+            "Air polluting property"
+          ],
+          "a": "B",
+          "e": "Oxidising property."
+        },
+        {
+          "q": "Which of the following is the strongest base?",
+          "o": [
+            "ClO4-",
+            "ClO3-",
+            "ClO2-",
+            "ClO-"
+          ],
+          "a": "D",
+          "e": "ClO-."
+        },
+        {
+          "q": "Which of the following exhibits only one oxidation state other than zero?",
+          "o": [
+            "Cl2",
+            "F2",
+            "I2",
+            "Br2"
+          ],
+          "a": "B",
+          "e": "F2 (-1 only)."
         }
       ]
     },
     "sectionD": {
-      "questions": []
+      "questions": [
+        {
+          "q": "Which of the following gas is mono atomic?",
+          "o": [
+            "Chlorine",
+            "Helium",
+            "Nitrogen",
+            "Oxygen"
+          ],
+          "a": "B",
+          "e": "Helium is monoatomic."
+        },
+        {
+          "q": "The symbol of helium is",
+          "o": [
+            "He",
+            "Hi",
+            "Hn",
+            "all"
+          ],
+          "a": "A",
+          "e": "He."
+        },
+        {
+          "q": "The main source of Helium is",
+          "o": [
+            "Air",
+            "Radium",
+            "Monazite",
+            "Water"
+          ],
+          "a": "C",
+          "e": "Monazite / radioactive minerals."
+        },
+        {
+          "q": "Statement I: The heat absorbed during the isothermal expansion of an ideal gas against vacuum is zero. Statement II: The volume occupied by the molecules of an ideal gas is zero.",
+          "o": [
+            "Both the statements are true and Statement II is the correct explanation of Statement I.",
+            "Both the statements are true, but Statement II is not the correct explanation of Statement I.",
+            "Statement I is true, but Statement II is false.",
+            "Statement I is false, but Statement II is true."
+          ],
+          "a": "B",
+          "e": "Both true, II is not explanation of I."
+        },
+        {
+          "q": "Which of the following is the gas with lowest boiling point?",
+          "o": [
+            "Hydrogen",
+            "Helium",
+            "Nitrogen",
+            "Argon"
+          ],
+          "a": "B",
+          "e": "Helium (4.2 K)."
+        },
+        {
+          "q": "Which of the following is a radioactive noble gas?",
+          "o": [
+            "He",
+            "Ne",
+            "Xe",
+            "Rn"
+          ],
+          "a": "D",
+          "e": "Radon (Rn)."
+        },
+        {
+          "q": "By which of the following noble gases the maximum number of compounds have been formed?",
+          "o": [
+            "He",
+            "Ne",
+            "Ar",
+            "Xe"
+          ],
+          "a": "D",
+          "e": "Xenon (Xe)."
+        },
+        {
+          "q": "The structure of XeF4 is",
+          "o": [
+            "Tetrahedral",
+            "Square planar",
+            "Octahedral",
+            "None of these"
+          ],
+          "a": "B",
+          "e": "Square planar."
+        },
+        {
+          "q": "Which of the following noble gases can most easily be liquefied?",
+          "o": [
+            "Ar",
+            "Ne",
+            "Xe",
+            "Kr"
+          ],
+          "a": "C",
+          "e": "Xe."
+        },
+        {
+          "q": "The outermost electronic configuration of inert gases is",
+          "o": [
+            "ns2 np2",
+            "ns2 np4",
+            "ns2 np5",
+            "ns2 np6"
+          ],
+          "a": "D",
+          "e": "ns2 np6."
+        }
+      ]
     }
   },
   "ch8": {

@@ -2924,8 +2924,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798019424"></script>
-<script src="ai_questions.js?v=1798019424"></script>
+<script src="questions.js?v=1798019501"></script>
+<script src="ai_questions.js?v=1798019501"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -8729,13 +8729,11 @@ window.addEventListener('load', function(){
   });
 })();
 
+
 // ══════════════════════════════════════════════════════════
-// SECTION D SUPPORT (Ch 7 p-Block: 4th PYQ section)
+// SECTION D SUPPORT (Ch 7 p-Block 4th section)
 // ══════════════════════════════════════════════════════════
 (function() {
-  var ALL_TABS = ['sectionA','sectionB','sectionC','sectionD','ai'];
-
-  // 1. Tab label
   var _origTabLabel = window.getTabLabel;
   window.getTabLabel = function(tab) {
     if (tab === 'sectionD') return 'Section D';
@@ -8744,7 +8742,6 @@ window.addEventListener('load', function(){
   };
   try { if (typeof getTabLabel === 'function') getTabLabel = window.getTabLabel; } catch(e) {}
 
-  // 2. State sync helper for sectionD
   function ensureSecDState() {
     if (!userAnswers.sectionD) userAnswers.sectionD = [];
     if (!timeLeft.sectionD) timeLeft.sectionD = 0;
@@ -8752,19 +8749,14 @@ window.addEventListener('load', function(){
     if (typeof sectionSubmitted.sectionD === 'undefined') sectionSubmitted.sectionD = false;
     if (typeof sectionScores.sectionD === 'undefined') sectionScores.sectionD = null;
   }
-  window._ensureSecDState = ensureSecDState;
 
-  // 3. Patch startChapter
   var _origStartChapter = window.startChapter || (typeof startChapter === 'function' ? startChapter : null);
   window.startChapter = function(ch) {
     var ret = _origStartChapter ? _origStartChapter.apply(this, arguments) : undefined;
     try {
       var chData = pyqData[ch];
       var dQ = (chData && chData.sectionD && Array.isArray(chData.sectionD.questions)) ? chData.sectionD.questions.length : 0;
-
-      if (!userAnswers.sectionD || userAnswers.sectionD.length !== dQ) {
-        userAnswers.sectionD = new Array(dQ).fill(null);
-      }
+      userAnswers.sectionD = new Array(dQ).fill(null);
       timeLeft.sectionD = dQ * (typeof SECONDS_PER_QUESTION !== 'undefined' ? SECONDS_PER_QUESTION : 30);
       tabDone.sectionD = false;
       sectionSubmitted.sectionD = false;
@@ -8775,42 +8767,19 @@ window.addEventListener('load', function(){
       if (cntD) cntD.innerText = dQ;
       if (tabD) tabD.style.display = dQ > 0 ? '' : 'none';
 
-      // Update other tab displays in case
       var aQ = (chData.sectionA && chData.sectionA.questions) ? chData.sectionA.questions.length : 0;
       var bQ = (chData.sectionB && chData.sectionB.questions) ? chData.sectionB.questions.length : 0;
       var cQ = (chData.sectionC && chData.sectionC.questions) ? chData.sectionC.questions.length : 0;
-      var tabA = document.getElementById('tab-sectionA'); if (tabA) tabA.style.display = aQ > 0 ? '' : 'none';
-      var tabB = document.getElementById('tab-sectionB'); if (tabB) tabB.style.display = bQ > 0 ? '' : 'none';
-      var tabC = document.getElementById('tab-sectionC'); if (tabC) tabC.style.display = cQ > 0 ? '' : 'none';
-
-      // Patch chapter card subtitle for this chapter in DOM
-      patchCardSubtitle(ch, dQ);
+      var tA = document.getElementById('tab-sectionA'); if (tA) tA.style.display = aQ > 0 ? '' : 'none';
+      var tB = document.getElementById('tab-sectionB'); if (tB) tB.style.display = bQ > 0 ? '' : 'none';
+      var tC = document.getElementById('tab-sectionC'); if (tC) tC.style.display = cQ > 0 ? '' : 'none';
 
       if (typeof renderQuestions === 'function') renderQuestions();
-    } catch(e) { console.error('startChapter sectionD patch:', e); }
+    } catch(e) { console.error('startChapter sectionD:', e); }
     return ret;
   };
   try { if (typeof startChapter === 'function') startChapter = window.startChapter; } catch(e) {}
 
-  // 4. Update chapter card subtitles to show Section D when present
-  function patchCardSubtitle(chKey, dCount) {
-    try {
-      var btns = document.querySelectorAll('.chapter-btn');
-      btns.forEach(function(btn) {
-        if (btn.getAttribute('onclick') && btn.getAttribute('onclick').indexOf("'" + chKey + "'") !== -1) {
-          var sub = btn.querySelector('.ch-card-sub');
-          if (sub && dCount > 0 && sub.innerText.indexOf('Section D') === -1) {
-            sub.innerText = sub.innerText.replace('• 🤖 AI:', '• Section D: ' + dCount + ' Qs • 🤖 AI:');
-            if (sub.innerText.indexOf('Section D') === -1) {
-              sub.innerText += ' • Section D: ' + dCount + ' Qs';
-            }
-          }
-        }
-      });
-    } catch(e) {}
-  }
-
-  // 5. Patch renderQuestions to toggle tab-sectionD active
   var _origRenderQ = window.renderQuestions || (typeof renderQuestions === 'function' ? renderQuestions : null);
   window.renderQuestions = function() {
     var ret = _origRenderQ ? _origRenderQ.apply(this, arguments) : undefined;
@@ -8823,7 +8792,19 @@ window.addEventListener('load', function(){
   };
   try { if (typeof renderQuestions === 'function') renderQuestions = window.renderQuestions; } catch(e) {}
 
-  // 6. Patch exitQuiz to restore sectionD tab
+  var _origCustomQuiz = window.startCustomQuiz;
+  if (typeof _origCustomQuiz === 'function') {
+    window.startCustomQuiz = function() {
+      var ret = _origCustomQuiz.apply(this, arguments);
+      try {
+        var tabD = document.getElementById('tab-sectionD');
+        if (tabD) tabD.style.display = 'none';
+      } catch(e) {}
+      return ret;
+    };
+    try { startCustomQuiz = window.startCustomQuiz; } catch(e) {}
+  }
+
   var _origExitQuiz = window.exitQuiz || (typeof exitQuiz === 'function' ? exitQuiz : null);
   window.exitQuiz = function() {
     var ret = _origExitQuiz ? _origExitQuiz.apply(this, arguments) : undefined;
@@ -8837,37 +8818,23 @@ window.addEventListener('load', function(){
   };
   try { if (typeof exitQuiz === 'function') exitQuiz = window.exitQuiz; } catch(e) {}
 
-  // 7. Patch autoSubmitCurrentSection order to include sectionD
-  window.autoSubmitCurrentSection = function() {
-    if (typeof window.submitCurrentSection === 'function') window.submitCurrentSection();
-    var sections = ['sectionA','sectionB','sectionC','sectionD','ai'];
-    var currentIdx = sections.indexOf(currentTab);
-    for (var i = 1; i < sections.length; i++) {
-      var next = sections[(currentIdx + i) % sections.length];
-      if (!sectionSubmitted[next] && typeof getSectionQuestions === 'function' && getSectionQuestions(next).length > 0) {
-        if (typeof window.alert === 'function') window.alert((window.getTabLabel ? window.getTabLabel(currentTab) : currentTab) + ' time up! Switching to ' + (window.getTabLabel ? window.getTabLabel(next) : next) + '.');
-        if (typeof switchTab === 'function') switchTab(next);
-        return;
-      }
-    }
-    if (typeof window.alert === 'function') window.alert((window.getTabLabel ? window.getTabLabel(currentTab) : currentTab) + ' time up! All sections complete.');
-  };
-  try { if (typeof autoSubmitCurrentSection === 'function') autoSubmitCurrentSection = window.autoSubmitCurrentSection; } catch(e) {}
-
-  // 8. Patch resumeHistory mapping for Section D
-  var _origResume = window.resumeHistory;
-  if (typeof _origResume === 'function') {
-    window.resumeHistory = function(idx) {
-      return _origResume.apply(this, arguments);
-    };
+  // Homepage Ch7 card me Section D dikhao
+  function updateCh7Card() {
+    try {
+      var btns = document.querySelectorAll('.chapter-btn');
+      btns.forEach(function(btn) {
+        if (btn.getAttribute('onclick') && btn.getAttribute('onclick').indexOf("'ch7'") !== -1) {
+          var sub = btn.querySelector('.ch-card-sub');
+          if (sub && sub.innerText.indexOf('Section D') === -1) {
+            sub.innerText = sub.innerText.replace('• 🤖 AI:', '• Section D: 10 Qs • 🤖 AI:');
+          }
+        }
+      });
+    } catch(e) {}
   }
-
-  // Ensure tabD hidden initially on load
-  document.addEventListener('DOMContentLoaded', function() {
-    setTimeout(function() {
-      var tabD = document.getElementById('tab-sectionD');
-      if (tabD && !currentChapter) tabD.style.display = 'none';
-    }, 300);
+  window.addEventListener('load', function() {
+    setTimeout(updateCh7Card, 700);
+    setTimeout(updateCh7Card, 1800);
   });
 })();
 </script>
