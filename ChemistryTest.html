@@ -2719,6 +2719,42 @@ tailwind.config = {
   }
 
 </style>
+
+<style id="chat-bubble-fix-css">
+/* Chat bubble text layout fix */
+.chat-bubble-user, .chat-bubble-admin {
+  box-sizing: border-box !important;
+  max-width: 78% !important;
+  min-width: 48px !important;
+  padding: 10px 14px 22px 14px !important;
+  position: relative !important;
+  display: block !important;
+  overflow-wrap: break-word !important;
+  word-wrap: break-word !important;
+  word-break: break-word !important;
+}
+.chat-bubble-user > div:first-child,
+.chat-bubble-admin > div:first-child {
+  display: block !important;
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+  white-space: pre-wrap !important;
+  overflow-wrap: break-word !important;
+}
+.chat-bubble-user .chat-meta,
+.chat-bubble-admin .chat-meta {
+  position: absolute !important;
+  bottom: 4px !important;
+  right: 10px !important;
+  font-size: 10px !important;
+  white-space: nowrap !important;
+  line-height: 1 !important;
+}
+#user-chat-messages {
+  overflow-x: hidden !important;
+}
+</style>
+
 </head>
 <body class="pb-24">
 
@@ -2924,8 +2960,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798028699"></script>
-<script src="ai_questions.js?v=1798028699"></script>
+<script src="questions.js?v=1798028835"></script>
+<script src="ai_questions.js?v=1798028835"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -9100,6 +9136,33 @@ window.addEventListener('load', function(){
   // Override submit button handler if it's inline onclick="promptSubmitSection()"
   // Ensure that even if some other function gets called, our submitCurrentSection is invoked.
   console.log('✅ Daily/Custom Submit Fix loaded');
+})();
+</script>
+
+
+<script>
+(function() {
+  function bindSendButton() {
+    var modal = document.getElementById('user-chat-modal');
+    if (!modal) return;
+    var input = document.getElementById('user-chat-input');
+    if (input && !input.__enterBound) {
+      input.__enterBound = true;
+      input.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter' && !e.shiftKey) {
+          e.preventDefault();
+          if (typeof window.sendUserReply === 'function') window.sendUserReply();
+        }
+      });
+    }
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', bindSendButton);
+  } else {
+    bindSendButton();
+  }
+  window.addEventListener('load', bindSendButton);
+  setTimeout(bindSendButton, 800);
 })();
 </script>
 
