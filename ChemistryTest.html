@@ -2960,8 +2960,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798028835"></script>
-<script src="ai_questions.js?v=1798028835"></script>
+<script src="questions.js?v=1798028877"></script>
+<script src="ai_questions.js?v=1798028877"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -4353,14 +4353,29 @@ function loadUserChat() {
   });
 }
 function sendUserReply() {
-  const input = document.getElementById('user-chat-input');
-  const text = input.value.trim();
-  if (!text || !window._db || !window._userId) return;
-  const payload = { from: 'user', text: text, ts: Date.now(), seenByUser: true, seenByAdmin: false };
-  if (_userReplyTo) payload.replyTo = _userReplyTo;
-  window._db.ref('studycare_physics/chats/' + window._userId + '/messages').push(payload)
-    .then(() => { input.value = ''; cancelUserReply(); })
-    .catch(err => console.error(err));
+  try {
+    var inp = document.getElementById('user-chat-input');
+    var text = inp ? inp.value.trim() : '';
+    if (!text) return;
+    if (!window._db || !window._userId) {
+      alert('Chat offline — try again later');
+      return;
+    }
+    var payload = { from: 'user', text: text, ts: Date.now(), seenByUser: true, seenByAdmin: false };
+    if (window._userReplyTo) payload.replyTo = window._userReplyTo;
+    window._db.ref('studycare_physics/chats/' + window._userId + '/messages').push(payload)
+      .then(function() {
+        inp.value = '';
+        if (typeof window.cancelUserReply === 'function') window.cancelUserReply();
+      })
+      .catch(function(err) {
+        console.error('sendUserReply error:', err);
+        alert('Message not sent: ' + (err && err.message ? err.message : 'unknown'));
+      });
+  } catch(e) {
+    console.error('sendUserReply exception:', e);
+    alert('Send error: ' + e.message);
+  }
 }
 function replyToUserMsg(id, text) {
   _userReplyTo = { id, text: text };
@@ -8422,29 +8437,53 @@ window.aiQuickAction = function(type) {
   // Override sendUserReply to handle group chat too
   var _origSend = window.sendUserReply;
   window.sendUserReply = function() {
-    if (window._waCurrentMode === 'groupchat' && window._waCurrentGroupId) {
+    try {
       var inp = document.getElementById('user-chat-input');
       var text = inp ? inp.value.trim() : '';
       if (!text) return;
-      var gid = window._waCurrentGroupId;
-      var msg = {
-        id: 'gm_' + Date.now() + '_' + Math.random().toString(36).substr(2,4),
-        fromId: window._userId,
-        fromName: userName || 'Anonymous',
-        text: text,
-        ts: Date.now()
-      };
-      var msgs = getGroupMessages(gid);
-      msgs.push(msg);
-      saveGroupMessages(gid, msgs);
-      if (window._db && navigator.onLine) {
-        window._db.ref('studycare_physics/groups/' + gid + '/messages/' + msg.id).set(msg).catch(function(){});
+
+      // Group chat mode
+      if (window._waCurrentMode === 'groupchat' && window._waCurrentGroupId) {
+        var gid = window._waCurrentGroupId;
+        var msg = {
+          id: 'gm_' + Date.now() + '_' + Math.random().toString(36).substr(2,4),
+          fromId: window._userId,
+          fromName: (typeof userName !== 'undefined' && userName) ? userName : 'Anonymous',
+          text: text,
+          ts: Date.now()
+        };
+        var msgs = [];
+        try { msgs = JSON.parse(localStorage.getItem('studycare_chem_group_msgs_' + gid) || '[]'); } catch(_) {}
+        msgs.push(msg);
+        try { localStorage.setItem('studycare_chem_group_msgs_' + gid, JSON.stringify(msgs)); } catch(_) {}
+        if (window._db && navigator.onLine) {
+          window._db.ref('studycare_physics/groups/' + gid + '/messages/' + msg.id).set(msg).catch(function(){});
+        }
+        inp.value = '';
+        if (typeof window.renderGroupMessages === 'function') window.renderGroupMessages(gid);
+        return;
       }
-      inp.value = '';
-      renderGroupMessages(gid);
-      return;
+
+      // Admin chat mode
+      if (!window._db || !window._userId) {
+        alert('Chat offline — try again later');
+        return;
+      }
+      var payload = { from: 'user', text: text, ts: Date.now(), seenByUser: true, seenByAdmin: false };
+      if (window._userReplyTo) payload.replyTo = window._userReplyTo;
+      window._db.ref('studycare_physics/chats/' + window._userId + '/messages').push(payload)
+        .then(function() {
+          inp.value = '';
+          if (typeof window.cancelUserReply === 'function') window.cancelUserReply();
+        })
+        .catch(function(err) {
+          console.error('sendUserReply error:', err);
+          alert('Message not sent: ' + (err && err.message ? err.message : 'unknown'));
+        });
+    } catch(e) {
+      console.error('sendUserReply exception:', e);
+      alert('Send error: ' + e.message);
     }
-    return _origSend.apply(this, arguments);
   };
   try { sendUserReply = window.sendUserReply; } catch(e){}
 
