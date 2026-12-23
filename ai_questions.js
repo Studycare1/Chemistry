@@ -8236,42 +8236,21 @@ const aiData = {
     ]
   },
   "ch9": {
+    "title": "Ch 9 – Coordination Compounds",
     "questions": [
       {
-        "q": "[Placeholder] Coordination Compounds — AI Q1: Real question yahan aayega (photo se replace karna)",
+        "q": "The coordination number of Co in [Co(NH₃)₆]³⁺ is",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "D",
-        "e": "Placeholder explanation for Coordination Compounds — AI Q1."
-      },
-      {
-        "q": "[Placeholder] Coordination Compounds — AI Q2: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "A",
-        "e": "Placeholder explanation for Coordination Compounds — AI Q2."
-      },
-      {
-        "q": "The coordination number of central metal in [Co(NH3)6]3+ is",
-        "o": [
+          "6",
           "3",
           "4",
-          "6",
           "8"
         ],
-        "a": "C",
-        "e": "Six NH3 ligands -> CN 6."
+        "a": "A",
+        "e": "Six NH₃ ligands -> CN 6."
       },
       {
-        "q": "The IUPAC name of [Co(NH3)6]Cl3 is",
+        "q": "The IUPAC name of [Co(NH₃)₆]Cl₃ is",
         "o": [
           "Hexaamminecobalt(III) chloride",
           "Hexaamminecobalt(II) chloride",
@@ -8279,98 +8258,98 @@ const aiData = {
           "Hexamminecobalt chloride"
         ],
         "a": "A",
-        "e": "Co is +3, 6 NH3 -> hexaamminecobalt(III) chloride."
+        "e": "[Co(NH₃)₆]Cl₃ -> hexaamminecobalt(III) chloride."
       },
       {
-        "q": "The oxidation state of Fe in K3[Fe(CN)6] is",
+        "q": "The oxidation state of Fe in K₃[Fe(CN)₆] is",
         "o": [
-          "+2",
           "+3",
+          "+2",
           "+4",
           "0"
         ],
-        "a": "B",
-        "e": "K3 gives +3 charge to complex; Fe is +3."
+        "a": "A",
+        "e": "K₃[Fe(CN)₆]: Fe is +3."
       },
       {
         "q": "Which of the following is a chelating ligand?",
         "o": [
-          "NH3",
           "EDTA",
-          "Cl−",
-          "H2O"
+          "NH₃",
+          "Cl⁻",
+          "H₂O"
         ],
-        "a": "B",
+        "a": "A",
         "e": "EDTA is a polydentate chelating ligand."
       },
       {
-        "q": "The shape of [Ni(CN)4]2− is",
+        "q": "The shape of [Ni(CN)₄]²⁻ is",
         "o": [
-          "Tetrahedral",
           "Square planar",
+          "Tetrahedral",
           "Octahedral",
           "Linear"
         ],
-        "a": "B",
-        "e": "Ni2+ with CN− (strong field) -> dsp2, square planar."
+        "a": "A",
+        "e": "Ni²⁺ + CN⁻ (strong field) -> dsp², square planar."
       },
       {
         "q": "Which of the following is paramagnetic?",
         "o": [
-          "[Fe(CN)6]3−",
-          "[Fe(CN)6]4−",
-          "[Ni(CN)4]2−",
-          "[Co(NH3)6]3+"
+          "[Fe(CN)₆]³⁻",
+          "[Fe(CN)₆]⁴⁻",
+          "[Ni(CN)₄]²⁻",
+          "[Co(NH₃)₆]³⁺"
         ],
         "a": "A",
-        "e": "[Fe(CN)6]3− has 1 unpaired electron."
+        "e": "[Fe(CN)₆]³⁻ has 1 unpaired e⁻."
       },
       {
-        "q": "The hybridisation of Fe in [Fe(CN)6]3− is",
+        "q": "The hybridisation of Fe in [Fe(CN)₆]³⁻ is",
         "o": [
-          "sp3",
-          "d2sp3",
-          "sp3d2",
-          "dsp2"
-        ],
-        "a": "B",
-        "e": "Fe3+ (d5) with strong field CN− -> d2sp3 (inner orbital)."
-      },
-      {
-        "q": "Which of the following is an example of ionization isomerism?",
-        "o": [
-          "[Co(NH3)5Br]SO4 and [Co(NH3)5SO4]Br",
-          "[Co(NH3)5Cl]Cl2 and [Co(NH3)5Cl]Cl2",
-          "cis and trans [PtCl2(NH3)2]",
-          "[Co(NH3)6]3+ and [Cr(NH3)6]3+"
+          "d²sp³",
+          "sp³",
+          "sp³d²",
+          "dsp²"
         ],
         "a": "A",
-        "e": "Exchange of Br− and SO4^2− between spheres = ionisation isomerism."
+        "e": "Fe³⁺ (d⁵) + strong field CN⁻ -> d²sp³ (low spin)."
       },
       {
-        "q": "The EAN of Co in [Co(NH3)6]3+ is",
+        "q": "Which is an example of ionization isomerism?",
         "o": [
+          "[Co(NH₃)₅Br]SO₄ and [Co(NH₃)₅SO₄]Br",
+          "cis and trans [PtCl₂(NH₃)₂]",
+          "[Co(NH₃)₆]³⁺ and [Cr(NH₃)₆]³⁺",
+          "[Ni(CN)₄]²⁻"
+        ],
+        "a": "A",
+        "e": "Exchange of Br⁻ and SO₄²⁻ between spheres."
+      },
+      {
+        "q": "The EAN of Co in [Co(NH₃)₆]³⁺ is",
+        "o": [
+          "36",
           "27",
           "33",
-          "36",
           "35"
         ],
-        "a": "C",
+        "a": "A",
         "e": "27 − 3 + 2×6 = 36."
       },
       {
-        "q": "Which of the following ligands is ambidentate?",
+        "q": "Which ligand is ambidentate?",
         "o": [
-          "NO2−",
-          "NH3",
-          "H2O",
-          "Cl−"
+          "NO₂⁻",
+          "NH₃",
+          "H₂O",
+          "Cl⁻"
         ],
         "a": "A",
-        "e": "NO2− can bind via N or O."
+        "e": "NO₂⁻ can bind via N or O."
       },
       {
-        "q": "The colour of [Cu(NH3)4]2+ is",
+        "q": "The colour of [Cu(NH₃)₄]²⁺ is",
         "o": [
           "Deep blue",
           "Green",
@@ -8381,37 +8360,873 @@ const aiData = {
         "e": "Tetraamminecopper(II) is deep blue."
       },
       {
-        "q": "Which of the following is a low-spin complex?",
+        "q": "Which is a low-spin complex?",
         "o": [
-          "[Fe(CN)6]3−",
-          "[Fe(H2O)6]3+",
-          "[FeF6]3−",
-          "[Mn(H2O)6]2+"
+          "[Fe(CN)₆]³⁻",
+          "[Fe(H₂O)₆]³⁺",
+          "[FeF₆]³⁻",
+          "[Mn(H₂O)₆]²⁺"
         ],
         "a": "A",
-        "e": "CN− is strong field -> low spin."
+        "e": "CN⁻ is strong field -> low spin."
       },
       {
-        "q": "The number of ions produced by [Co(NH3)5Cl]Cl2 in aqueous solution is",
+        "q": "The number of ions from [Co(NH₃)₅Cl]Cl₂ is",
         "o": [
-          "2",
           "3",
+          "2",
           "4",
           "5"
         ],
-        "a": "B",
-        "e": "[Co(NH3)5Cl]2+ + 2Cl− -> 3 ions."
+        "a": "A",
+        "e": "[Co(NH₃)₅Cl]²⁺ + 2Cl⁻ -> 3 ions."
       },
       {
         "q": "Werner's primary valence corresponds to",
         "o": [
-          "Oxidation state of central metal",
+          "Oxidation state",
           "Coordination number",
           "Number of ligands",
           "Number of ions"
         ],
         "a": "A",
         "e": "Primary valence = oxidation state (ionisable)."
+      },
+      {
+        "q": "The geometry of [Co(NH₃)₆]³⁺ is",
+        "o": [
+          "Octahedral",
+          "Tetrahedral",
+          "Square planar",
+          "Linear"
+        ],
+        "a": "A",
+        "e": "Octahedral."
+      },
+      {
+        "q": "The geometry of [Ni(CO)₄] is",
+        "o": [
+          "Tetrahedral",
+          "Square planar",
+          "Octahedral",
+          "Linear"
+        ],
+        "a": "A",
+        "e": "[Ni(CO)₄] is tetrahedral (sp³)."
+      },
+      {
+        "q": "The oxidation state of Ni in [Ni(CO)₄] is",
+        "o": [
+          "0",
+          "+2",
+          "+4",
+          "−2"
+        ],
+        "a": "A",
+        "e": "CO is neutral; Ni is 0."
+      },
+      {
+        "q": "The oxidation state of Fe in [Fe(CO)₅] is",
+        "o": [
+          "0",
+          "+2",
+          "+3",
+          "−2"
+        ],
+        "a": "A",
+        "e": "CO neutral; Fe is 0."
+      },
+      {
+        "q": "The hybridisation of Ni in [Ni(CO)₄] is",
+        "o": [
+          "sp³",
+          "dsp²",
+          "d²sp³",
+          "sp³d²"
+        ],
+        "a": "A",
+        "e": "sp³."
+      },
+      {
+        "q": "The hybridisation of Ni in [Ni(CN)₄]²⁻ is",
+        "o": [
+          "dsp²",
+          "sp³",
+          "d²sp³",
+          "sp³d²"
+        ],
+        "a": "A",
+        "e": "dsp²."
+      },
+      {
+        "q": "The hybridisation of Co in [Co(NH₃)₆]³⁺ is",
+        "o": [
+          "d²sp³",
+          "sp³",
+          "sp³d²",
+          "dsp²"
+        ],
+        "a": "A",
+        "e": "d²sp³."
+      },
+      {
+        "q": "The hybridisation of Co in [CoF₆]³⁻ is",
+        "o": [
+          "sp³d²",
+          "d²sp³",
+          "sp³",
+          "dsp²"
+        ],
+        "a": "A",
+        "e": "F⁻ weak field -> sp³d² (high spin)."
+      },
+      {
+        "q": "The number of unpaired electrons in [Fe(CN)₆]³⁻ is",
+        "o": [
+          "1",
+          "5",
+          "0",
+          "2"
+        ],
+        "a": "A",
+        "e": "Low spin d⁵ -> 1 unpaired e⁻."
+      },
+      {
+        "q": "The number of unpaired electrons in [Fe(H₂O)₆]³⁺ is",
+        "o": [
+          "5",
+          "1",
+          "0",
+          "2"
+        ],
+        "a": "A",
+        "e": "High spin d⁵ -> 5 unpaired e⁻."
+      },
+      {
+        "q": "The number of unpaired electrons in [Co(NH₃)₆]³⁺ is",
+        "o": [
+          "0",
+          "2",
+          "4",
+          "6"
+        ],
+        "a": "A",
+        "e": "Low spin d⁶ -> 0 unpaired e⁻ (diamagnetic)."
+      },
+      {
+        "q": "The number of unpaired electrons in [Ni(CN)₄]²⁻ is",
+        "o": [
+          "0",
+          "2",
+          "1",
+          "3"
+        ],
+        "a": "A",
+        "e": "dsp² -> 0 unpaired e⁻ (diamagnetic)."
+      },
+      {
+        "q": "Which of the following is diamagnetic?",
+        "o": [
+          "[Ni(CN)₄]²⁻",
+          "[Fe(CN)₆]³⁻",
+          "[Fe(H₂O)₆]³⁺",
+          "[Mn(H₂O)₆]²⁺"
+        ],
+        "a": "A",
+        "e": "[Ni(CN)₄]²⁻: dsp², 0 unpaired e⁻."
+      },
+      {
+        "q": "The oxidation state of Co in [Co(NH₃)₆]Cl₃ is",
+        "o": [
+          "+3",
+          "+2",
+          "+4",
+          "0"
+        ],
+        "a": "A",
+        "e": "Co is +3."
+      },
+      {
+        "q": "The oxidation state of Cr in [Cr(H₂O)₆]³⁺ is",
+        "o": [
+          "+3",
+          "+2",
+          "+4",
+          "+6"
+        ],
+        "a": "A",
+        "e": "Cr is +3."
+      },
+      {
+        "q": "The oxidation state of Pt in [PtCl₆]²⁻ is",
+        "o": [
+          "+4",
+          "+2",
+          "+6",
+          "0"
+        ],
+        "a": "A",
+        "e": "Pt is +4."
+      },
+      {
+        "q": "The oxidation state of Pt in [Pt(NH₃)₂Cl₂] is",
+        "o": [
+          "+2",
+          "+4",
+          "0",
+          "+6"
+        ],
+        "a": "A",
+        "e": "Pt is +2."
+      },
+      {
+        "q": "The oxidation state of Ag in [Ag(NH₃)₂]⁺ is",
+        "o": [
+          "+1",
+          "+2",
+          "0",
+          "−1"
+        ],
+        "a": "A",
+        "e": "Ag is +1."
+      },
+      {
+        "q": "The oxidation state of Cu in [Cu(NH₃)₄]²⁺ is",
+        "o": [
+          "+2",
+          "+1",
+          "+3",
+          "0"
+        ],
+        "a": "A",
+        "e": "Cu is +2."
+      },
+      {
+        "q": "The oxidation state of Zn in [Zn(NH₃)₄]²⁺ is",
+        "o": [
+          "+2",
+          "+1",
+          "+3",
+          "0"
+        ],
+        "a": "A",
+        "e": "Zn is +2."
+      },
+      {
+        "q": "The oxidation state of Ni in [Ni(NH₃)₆]²⁺ is",
+        "o": [
+          "+2",
+          "+1",
+          "+3",
+          "0"
+        ],
+        "a": "A",
+        "e": "Ni is +2."
+      },
+      {
+        "q": "The oxidation state of Fe in [Fe(CN)₆]⁴⁻ is",
+        "o": [
+          "+2",
+          "+3",
+          "+4",
+          "0"
+        ],
+        "a": "A",
+        "e": "Fe is +2."
+      },
+      {
+        "q": "Which of the following is a chelate?",
+        "o": [
+          "[Cu(en)₂]²⁺",
+          "[Cu(NH₃)₄]²⁺",
+          "[Co(NH₃)₆]³⁺",
+          "[Ni(CN)₄]²⁻"
+        ],
+        "a": "A",
+        "e": "[Cu(en)₂]²⁺ has chelate rings."
+      },
+      {
+        "q": "The denticity of EDTA is",
+        "o": [
+          "6",
+          "4",
+          "2",
+          "1"
+        ],
+        "a": "A",
+        "e": "EDTA is hexadentate."
+      },
+      {
+        "q": "The denticity of en is",
+        "o": [
+          "2",
+          "4",
+          "6",
+          "1"
+        ],
+        "a": "A",
+        "e": "en is bidentate."
+      },
+      {
+        "q": "The denticity of oxalate is",
+        "o": [
+          "2",
+          "4",
+          "6",
+          "1"
+        ],
+        "a": "A",
+        "e": "Oxalate is bidentate."
+      },
+      {
+        "q": "The denticity of NH₃ is",
+        "o": [
+          "1",
+          "2",
+          "4",
+          "6"
+        ],
+        "a": "A",
+        "e": "NH₃ is monodentate."
+      },
+      {
+        "q": "The denticity of CN⁻ is",
+        "o": [
+          "1",
+          "2",
+          "4",
+          "6"
+        ],
+        "a": "A",
+        "e": "CN⁻ is monodentate."
+      },
+      {
+        "q": "The denticity of H₂O is",
+        "o": [
+          "1",
+          "2",
+          "4",
+          "6"
+        ],
+        "a": "A",
+        "e": "H₂O is monodentate."
+      },
+      {
+        "q": "The coordination number of Pt in [PtCl₆]²⁻ is",
+        "o": [
+          "6",
+          "4",
+          "2",
+          "8"
+        ],
+        "a": "A",
+        "e": "CN 6."
+      },
+      {
+        "q": "The coordination number of Pt in [Pt(NH₃)₂Cl₂] is",
+        "o": [
+          "4",
+          "2",
+          "6",
+          "8"
+        ],
+        "a": "A",
+        "e": "CN 4."
+      },
+      {
+        "q": "The coordination number of Cu in [Cu(NH₃)₄]²⁺ is",
+        "o": [
+          "4",
+          "2",
+          "6",
+          "8"
+        ],
+        "a": "A",
+        "e": "CN 4."
+      },
+      {
+        "q": "The geometry of [Pt(NH₃)₂Cl₂] is",
+        "o": [
+          "Square planar",
+          "Tetrahedral",
+          "Octahedral",
+          "Linear"
+        ],
+        "a": "A",
+        "e": "Square planar."
+      },
+      {
+        "q": "The geometry of [Zn(NH₃)₄]²⁺ is",
+        "o": [
+          "Tetrahedral",
+          "Square planar",
+          "Octahedral",
+          "Linear"
+        ],
+        "a": "A",
+        "e": "Tetrahedral."
+      },
+      {
+        "q": "Which of the following shows cis-trans isomerism?",
+        "o": [
+          "[Pt(NH₃)₂Cl₂]",
+          "[Ni(CO)₄]",
+          "[Ag(NH₃)₂]⁺",
+          "[Zn(NH₃)₄]²⁺"
+        ],
+        "a": "A",
+        "e": "[Pt(NH₃)₂Cl₂] shows cis-trans isomerism."
+      },
+      {
+        "q": "Which of the following shows optical isomerism?",
+        "o": [
+          "[Co(en)₃]³⁺",
+          "[Ni(CO)₄]",
+          "[Ag(NH₃)₂]⁺",
+          "[Zn(NH₃)₄]²⁺"
+        ],
+        "a": "A",
+        "e": "[Co(en)₃]³⁺ shows optical isomerism (d and l forms)."
+      },
+      {
+        "q": "Which of the following shows linkage isomerism?",
+        "o": [
+          "[Co(NH₃)₅NO₂]²⁺",
+          "[Ni(CO)₄]",
+          "[Ag(NH₃)₂]⁺",
+          "[Zn(NH₃)₄]²⁺"
+        ],
+        "a": "A",
+        "e": "NO₂⁻ can bind via N or O -> linkage isomerism."
+      },
+      {
+        "q": "Which of the following shows coordination isomerism?",
+        "o": [
+          "[Co(NH₃)₆][Cr(CN)₆]",
+          "[Ni(CO)₄]",
+          "[Ag(NH₃)₂]⁺",
+          "[Zn(NH₃)₄]²⁺"
+        ],
+        "a": "A",
+        "e": "Exchange of ligands between cationic and anionic complexes."
+      },
+      {
+        "q": "Which of the following is a homoleptic complex?",
+        "o": [
+          "[Co(NH₃)₆]³⁺",
+          "[Co(NH₃)₄Cl₂]⁺",
+          "[Pt(NH₃)₂Cl₂]",
+          "[Co(NH₃)₅Cl]²⁺"
+        ],
+        "a": "A",
+        "e": "Same ligand (NH₃) six times -> homoleptic."
+      },
+      {
+        "q": "Which of the following is a heteroleptic complex?",
+        "o": [
+          "[Co(NH₃)₄Cl₂]⁺",
+          "[Co(NH₃)₆]³⁺",
+          "[Ni(CO)₄]",
+          "[Zn(NH₃)₄]²⁺"
+        ],
+        "a": "A",
+        "e": "Two types of ligands (NH₃ and Cl⁻) -> heteroleptic."
+      },
+      {
+        "q": "The coordination number of Fe in [Fe(CO)₅] is",
+        "o": [
+          "5",
+          "4",
+          "6",
+          "2"
+        ],
+        "a": "A",
+        "e": "Five CO ligands -> CN 5."
+      },
+      {
+        "q": "The geometry of [Fe(CO)₅] is",
+        "o": [
+          "Trigonal bipyramidal",
+          "Square pyramidal",
+          "Octahedral",
+          "Tetrahedral"
+        ],
+        "a": "A",
+        "e": "Trigonal bipyramidal."
+      },
+      {
+        "q": "The magnetic behaviour of [Ni(CO)₄] is",
+        "o": [
+          "Diamagnetic",
+          "Paramagnetic",
+          "Ferromagnetic",
+          "Antiferromagnetic"
+        ],
+        "a": "A",
+        "e": "Ni(0) d¹⁰ -> diamagnetic."
+      },
+      {
+        "q": "The magnetic behaviour of [Fe(CO)₅] is",
+        "o": [
+          "Diamagnetic",
+          "Paramagnetic",
+          "Ferromagnetic",
+          "Antiferromagnetic"
+        ],
+        "a": "A",
+        "e": "Fe(0) d⁸ -> diamagnetic."
+      },
+      {
+        "q": "The hybridisation of Fe in [Fe(CO)₅] is",
+        "o": [
+          "dsp³",
+          "sp³",
+          "d²sp³",
+          "sp³d²"
+        ],
+        "a": "A",
+        "e": "dsp³ (trigonal bipyramidal)."
+      },
+      {
+        "q": "Which of the following is used in chemotherapy?",
+        "o": [
+          "cis-[Pt(NH₃)₂Cl₂]",
+          "trans-[Pt(NH₃)₂Cl₂]",
+          "[Ni(CO)₄]",
+          "[Ag(NH₃)₂]⁺"
+        ],
+        "a": "A",
+        "e": "Cisplatin is used in chemotherapy."
+      },
+      {
+        "q": "Which of the following is used as an antidote for metal poisoning?",
+        "o": [
+          "EDTA",
+          "NH₃",
+          "Cl⁻",
+          "H₂O"
+        ],
+        "a": "A",
+        "e": "EDTA is used as an antidote for metal poisoning."
+      },
+      {
+        "q": "Which of the following is used in the extraction of gold and silver?",
+        "o": [
+          "NaCN",
+          "NaCl",
+          "NaOH",
+          "Na₂CO₃"
+        ],
+        "a": "A",
+        "e": "NaCN is used in the cyanide process."
+      },
+      {
+        "q": "Which of the following is used in the treatment of cancer?",
+        "o": [
+          "cis-[Pt(NH₃)₂Cl₂]",
+          "trans-[Pt(NH₃)₂Cl₂]",
+          "[Ni(CO)₄]",
+          "[Ag(NH₃)₂]⁺"
+        ],
+        "a": "A",
+        "e": "Cisplatin is used in cancer treatment."
+      },
+      {
+        "q": "Which of the following is used as a photographic fixer?",
+        "o": [
+          "Na₂S₂O₃",
+          "NaCl",
+          "NaOH",
+          "Na₂CO₃"
+        ],
+        "a": "A",
+        "e": "Sodium thiosulphate is used as a fixer."
+      },
+      {
+        "q": "Which of the following is used in the silvering of mirrors?",
+        "o": [
+          "[Ag(NH₃)₂]⁺",
+          "[Ag(CN)₂]⁻",
+          "AgCl",
+          "AgBr"
+        ],
+        "a": "A",
+        "e": "Tollens' reagent [Ag(NH₃)₂]⁺ is used in silvering mirrors."
+      },
+      {
+        "q": "Which of the following is used in the extraction of nickel?",
+        "o": [
+          "Ni(CO)₄",
+          "NiCl₂",
+          "NiSO₄",
+          "NiO"
+        ],
+        "a": "A",
+        "e": "Mond process uses volatile Ni(CO)₄."
+      },
+      {
+        "q": "Which of the following is used in the manufacture of chlorophyll?",
+        "o": [
+          "Mg²⁺",
+          "Fe²⁺",
+          "Co²⁺",
+          "Zn²⁺"
+        ],
+        "a": "A",
+        "e": "Chlorophyll contains Mg²⁺."
+      },
+      {
+        "q": "Which of the following is present in haemoglobin?",
+        "o": [
+          "Fe²⁺",
+          "Mg²⁺",
+          "Co²⁺",
+          "Zn²⁺"
+        ],
+        "a": "A",
+        "e": "Haemoglobin contains Fe²⁺."
+      },
+      {
+        "q": "Which of the following is present in vitamin B₁₂?",
+        "o": [
+          "Co",
+          "Mg",
+          "Fe",
+          "Zn"
+        ],
+        "a": "A",
+        "e": "Vitamin B₁₂ contains cobalt."
+      },
+      {
+        "q": "Which of the following is present in carbonic anhydrase?",
+        "o": [
+          "Zn",
+          "Mg",
+          "Fe",
+          "Co"
+        ],
+        "a": "A",
+        "e": "Carbonic anhydrase contains Zn."
+      },
+      {
+        "q": "Which of the following is present in cytochrome oxidase?",
+        "o": [
+          "Cu",
+          "Mg",
+          "Fe",
+          "Co"
+        ],
+        "a": "A",
+        "e": "Cytochrome oxidase contains Cu."
+      },
+      {
+        "q": "The colour of [Co(NH₃)₆]³⁺ is",
+        "o": [
+          "Yellow-orange",
+          "Blue",
+          "Green",
+          "Purple"
+        ],
+        "a": "A",
+        "e": "Hexaamminecobalt(III) is yellow-orange."
+      },
+      {
+        "q": "The colour of [Co(H₂O)₆]²⁺ is",
+        "o": [
+          "Pink",
+          "Blue",
+          "Green",
+          "Yellow"
+        ],
+        "a": "A",
+        "e": "Hexaaquacobalt(II) is pink."
+      },
+      {
+        "q": "The colour of [Fe(H₂O)₆]³⁺ is",
+        "o": [
+          "Yellow",
+          "Blue",
+          "Green",
+          "Purple"
+        ],
+        "a": "A",
+        "e": "Hexaaquairon(III) is yellow."
+      },
+      {
+        "q": "The colour of [Fe(H₂O)₆]²⁺ is",
+        "o": [
+          "Pale green",
+          "Deep blue",
+          "Yellow",
+          "Purple"
+        ],
+        "a": "A",
+        "e": "Hexaaquairon(II) is pale green."
+      },
+      {
+        "q": "The colour of [Ni(H₂O)₆]²⁺ is",
+        "o": [
+          "Green",
+          "Blue",
+          "Yellow",
+          "Purple"
+        ],
+        "a": "A",
+        "e": "Hexaaquanickel(II) is green."
+      },
+      {
+        "q": "The colour of [Cu(H₂O)₄]²⁺ is",
+        "o": [
+          "Blue",
+          "Green",
+          "Yellow",
+          "Purple"
+        ],
+        "a": "A",
+        "e": "Tetraaquacopper(II) is blue."
+      },
+      {
+        "q": "Which of the following is the correct IUPAC name of [Pt(NH₃)₂Cl₂]?",
+        "o": [
+          "Diamminedichloridoplatinum(II)",
+          "Dichloridodiammineplatinum(II)",
+          "Diamminedichloridoplatinum(IV)",
+          "Platinum diammine dichloride"
+        ],
+        "a": "A",
+        "e": "Diamminedichloridoplatinum(II)."
+      },
+      {
+        "q": "Which of the following is the correct IUPAC name of K₄[Fe(CN)₆]?",
+        "o": [
+          "Potassium hexacyanoferrate(II)",
+          "Potassium hexacyanoferrate(III)",
+          "Potassium ferrocyanide(III)",
+          "Potassium ferricyanide(II)"
+        ],
+        "a": "A",
+        "e": "Potassium hexacyanoferrate(II)."
+      },
+      {
+        "q": "Which of the following is the correct IUPAC name of K₃[Fe(CN)₆]?",
+        "o": [
+          "Potassium hexacyanoferrate(III)",
+          "Potassium hexacyanoferrate(II)",
+          "Potassium ferricyanide(II)",
+          "Potassium ferrocyanide(III)"
+        ],
+        "a": "A",
+        "e": "Potassium hexacyanoferrate(III)."
+      },
+      {
+        "q": "Which of the following is the correct IUPAC name of [Co(NH₃)₅Cl]Cl₂?",
+        "o": [
+          "Pentaamminechloridocobalt(III) chloride",
+          "Pentaamminechloridocobalt(II) chloride",
+          "Cobalt pentaammine chloride",
+          "Pentaamminecobalt chloride"
+        ],
+        "a": "A",
+        "e": "Pentaamminechloridocobalt(III) chloride."
+      },
+      {
+        "q": "Which of the following is the correct IUPAC name of [Ni(CO)₄]?",
+        "o": [
+          "Tetracarbonylnickel(0)",
+          "Tetracarbonylnickel(II)",
+          "Nickel tetracarbonyl(0)",
+          "Nickel carbonyl"
+        ],
+        "a": "A",
+        "e": "Tetracarbonylnickel(0)."
+      },
+      {
+        "q": "Which of the following is the correct IUPAC name of [Co(en)₃]³⁺?",
+        "o": [
+          "Tris(ethane-1,2-diamine)cobalt(III)",
+          "Tris(ethylenediamine)cobalt(III)",
+          "Triethylenediaminecobalt(III)",
+          "Tris(ethane-1,2-diamine)cobalt(II)"
+        ],
+        "a": "A",
+        "e": "Tris(ethane-1,2-diamine)cobalt(III)."
+      },
+      {
+        "q": "Which of the following is the correct IUPAC name of [Ag(NH₃)₂]⁺?",
+        "o": [
+          "Diamminesilver(I)",
+          "Diamminesilver(II)",
+          "Silver diammine",
+          "Diamminesilver(0)"
+        ],
+        "a": "A",
+        "e": "Diamminesilver(I)."
+      },
+      {
+        "q": "Which of the following is the correct IUPAC name of [Cu(NH₃)₄]²⁺?",
+        "o": [
+          "Tetraamminecopper(II)",
+          "Tetraamminecopper(I)",
+          "Copper tetraammine",
+          "Tetraamminecuprate(II)"
+        ],
+        "a": "A",
+        "e": "Tetraamminecopper(II)."
+      },
+      {
+        "q": "Which of the following is the correct IUPAC name of [Zn(NH₃)₄]²⁺?",
+        "o": [
+          "Tetraamminezinc(II)",
+          "Tetraamminezinc(I)",
+          "Zinc tetraammine",
+          "Tetraamminezincate(II)"
+        ],
+        "a": "A",
+        "e": "Tetraamminezinc(II)."
+      },
+      {
+        "q": "Which of the following is the correct IUPAC name of [Fe(CN)₆]³⁻?",
+        "o": [
+          "Hexacyanoferrate(III)",
+          "Hexacyanoferrate(II)",
+          "Hexacyanoferrate(I)",
+          "Hexacyanoferrate(0)"
+        ],
+        "a": "A",
+        "e": "Hexacyanoferrate(III)."
+      },
+      {
+        "q": "Which of the following is the correct IUPAC name of [Fe(CN)₆]⁴⁻?",
+        "o": [
+          "Hexacyanoferrate(II)",
+          "Hexacyanoferrate(III)",
+          "Hexacyanoferrate(I)",
+          "Hexacyanoferrate(0)"
+        ],
+        "a": "A",
+        "e": "Hexacyanoferrate(II)."
+      },
+      {
+        "q": "Which of the following is the correct IUPAC name of [Cr(H₂O)₆]³⁺?",
+        "o": [
+          "Hexaaquachromium(III)",
+          "Hexaaquachromium(II)",
+          "Hexaaquachromate(III)",
+          "Chromium hexaaqua"
+        ],
+        "a": "A",
+        "e": "Hexaaquachromium(III)."
+      },
+      {
+        "q": "Which of the following is the correct IUPAC name of [Co(H₂O)₆]²⁺?",
+        "o": [
+          "Hexaaquacobalt(II)",
+          "Hexaaquacobalt(III)",
+          "Hexaaquacobaltate(II)",
+          "Cobalt hexaaqua"
+        ],
+        "a": "A",
+        "e": "Hexaaquacobalt(II)."
       }
     ]
   },
