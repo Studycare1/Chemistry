@@ -13235,6 +13235,28 @@ const aiData = {
         ],
         "a": "A",
         "e": "Benzoic acid."
+      },
+      {
+        "q": "The reaction of an aldehyde with a primary amine gives",
+        "o": [
+          "Schiff's base",
+          "Amide",
+          "Ester",
+          "Alcohol"
+        ],
+        "a": "A",
+        "e": "Aldehyde + 1° amine -> Schiff's base (R-CH=N-R')."
+      },
+      {
+        "q": "The reaction of a ketone with NH₂OH gives",
+        "o": [
+          "Oxime",
+          "Hydrazone",
+          "Semicarbazone",
+          "Imine"
+        ],
+        "a": "A",
+        "e": "Ketone + NH₂OH -> oxime."
       }
     ]
   },
@@ -14285,6 +14307,61 @@ const aiData = {
         ],
         "a": "A",
         "e": "Aniline."
+      },
+      {
+        "q": "The reaction of a primary amine with CS₂ and HgCl₂ gives",
+        "o": [
+          "Isothiocyanate",
+          "Isocyanide",
+          "Amide",
+          "Nitrile"
+        ],
+        "a": "A",
+        "e": "RNH₂ + CS₂ + HgCl₂ -> R-NCS (isothiocyanate)."
+      },
+      {
+        "q": "The reaction of a primary amine with phenyl isothiocyanate gives",
+        "o": [
+          "Thiourea derivative",
+          "Urea derivative",
+          "Amide",
+          "Nitrile"
+        ],
+        "a": "A",
+        "e": "RNH₂ + PhNCS -> RNH-CS-NHPh (thiourea)."
+      },
+      {
+        "q": "The reaction of a primary amine with an acid chloride gives",
+        "o": [
+          "Amide",
+          "Imine",
+          "Nitrile",
+          "Ester"
+        ],
+        "a": "A",
+        "e": "R-NH₂ + R'COCl -> R'CONHR (amide)."
+      },
+      {
+        "q": "The reaction of a primary amine with an acid anhydride gives",
+        "o": [
+          "Amide",
+          "Imine",
+          "Nitrile",
+          "Ester"
+        ],
+        "a": "A",
+        "e": "R-NH₂ + (R'CO)₂O -> R'CONHR (amide)."
+      },
+      {
+        "q": "The reaction of a primary amine with an aldehyde followed by reduction gives",
+        "o": [
+          "Secondary amine",
+          "Tertiary amine",
+          "Amide",
+          "Nitrile"
+        ],
+        "a": "A",
+        "e": "Reductive amination -> secondary amine."
       }
     ]
   },
@@ -15027,6 +15104,270 @@ const aiData = {
         ],
         "a": "A",
         "e": "Vitamin B₁."
+      },
+      {
+        "q": "Which of the following is a trisaccharide?",
+        "o": [
+          "Raffinose",
+          "Sucrose",
+          "Glucose",
+          "Starch"
+        ],
+        "a": "A",
+        "e": "Raffinose is a trisaccharide."
+      },
+      {
+        "q": "Which of the following is a reducing disaccharide?",
+        "o": [
+          "Maltose",
+          "Sucrose",
+          "Trehalose",
+          "Raffinose"
+        ],
+        "a": "A",
+        "e": "Maltose is reducing (free anomeric carbon)."
+      },
+      {
+        "q": "Which of the following is a non-reducing disaccharide?",
+        "o": [
+          "Sucrose",
+          "Maltose",
+          "Lactose",
+          "Cellobiose"
+        ],
+        "a": "A",
+        "e": "Sucrose is non-reducing."
+      },
+      {
+        "q": "The glycosidic linkage in sucrose is",
+        "o": [
+          "α-1,2",
+          "β-1,4",
+          "α-1,4",
+          "β-1,2"
+        ],
+        "a": "A",
+        "e": "Sucrose has α-1,2 linkage."
+      },
+      {
+        "q": "The glycosidic linkage in maltose is",
+        "o": [
+          "α-1,4",
+          "β-1,4",
+          "α-1,2",
+          "β-1,2"
+        ],
+        "a": "A",
+        "e": "Maltose has α-1,4 linkage."
+      },
+      {
+        "q": "The glycosidic linkage in lactose is",
+        "o": [
+          "β-1,4",
+          "α-1,4",
+          "α-1,2",
+          "β-1,2"
+        ],
+        "a": "A",
+        "e": "Lactose has β-1,4 linkage."
+      },
+      {
+        "q": "The glycosidic linkage in cellulose is",
+        "o": [
+          "β-1,4",
+          "α-1,4",
+          "α-1,2",
+          "β-1,2"
+        ],
+        "a": "A",
+        "e": "Cellulose has β-1,4 linkage."
+      },
+      {
+        "q": "Which of the following is an aldohexose?",
+        "o": [
+          "Glucose",
+          "Fructose",
+          "Ribose",
+          "Deoxyribose"
+        ],
+        "a": "A",
+        "e": "Glucose is aldohexose."
+      },
+      {
+        "q": "The number of chiral carbons in glucose is",
+        "o": [
+          "4",
+          "3",
+          "2",
+          "5"
+        ],
+        "a": "A",
+        "e": "Glucose has 4 chiral carbons."
+      },
+      {
+        "q": "The number of chiral carbons in fructose is",
+        "o": [
+          "3",
+          "4",
+          "2",
+          "5"
+        ],
+        "a": "A",
+        "e": "Fructose has 3 chiral carbons."
+      },
+      {
+        "q": "Which of the following is a pentose sugar?",
+        "o": [
+          "Ribose",
+          "Glucose",
+          "Fructose",
+          "Galactose"
+        ],
+        "a": "A",
+        "e": "Ribose is a pentose."
+      },
+      {
+        "q": "Which of the following is a hexose sugar?",
+        "o": [
+          "Galactose",
+          "Ribose",
+          "Deoxyribose",
+          "Erythrose"
+        ],
+        "a": "A",
+        "e": "Galactose is a hexose."
+      },
+      {
+        "q": "Which of the following is a ketopentose?",
+        "o": [
+          "Ribulose",
+          "Glucose",
+          "Fructose",
+          "Galactose"
+        ],
+        "a": "A",
+        "e": "Ribulose is ketopentose."
+      },
+      {
+        "q": "The product of hydrolysis of sucrose is",
+        "o": [
+          "Glucose + Fructose",
+          "Glucose + Glucose",
+          "Fructose + Fructose",
+          "Glucose + Galactose"
+        ],
+        "a": "A",
+        "e": "Sucrose -> glucose + fructose."
+      },
+      {
+        "q": "The product of hydrolysis of maltose is",
+        "o": [
+          "2 Glucose",
+          "Glucose + Fructose",
+          "Glucose + Galactose",
+          "2 Fructose"
+        ],
+        "a": "A",
+        "e": "Maltose -> 2 glucose."
+      },
+      {
+        "q": "The product of hydrolysis of lactose is",
+        "o": [
+          "Glucose + Galactose",
+          "2 Glucose",
+          "Glucose + Fructose",
+          "2 Fructose"
+        ],
+        "a": "A",
+        "e": "Lactose -> glucose + galactose."
+      },
+      {
+        "q": "The product of hydrolysis of starch is",
+        "o": [
+          "Glucose",
+          "Fructose",
+          "Galactose",
+          "Maltose only"
+        ],
+        "a": "A",
+        "e": "Starch -> glucose."
+      },
+      {
+        "q": "The product of hydrolysis of cellulose is",
+        "o": [
+          "Glucose",
+          "Fructose",
+          "Galactose",
+          "Maltose"
+        ],
+        "a": "A",
+        "e": "Cellulose -> glucose."
+      },
+      {
+        "q": "Which of the following is an essential amino acid?",
+        "o": [
+          "Valine",
+          "Alanine",
+          "Glycine",
+          "Aspartic acid"
+        ],
+        "a": "A",
+        "e": "Valine is essential (not synthesised by body)."
+      },
+      {
+        "q": "Which of the following is a non-essential amino acid?",
+        "o": [
+          "Glycine",
+          "Valine",
+          "Leucine",
+          "Methionine"
+        ],
+        "a": "A",
+        "e": "Glycine is non-essential."
+      },
+      {
+        "q": "The number of amino acids that are essential for humans is",
+        "o": [
+          "10",
+          "5",
+          "20",
+          "15"
+        ],
+        "a": "A",
+        "e": "10 essential amino acids."
+      },
+      {
+        "q": "The number of amino acids that are non-essential for humans is",
+        "o": [
+          "10",
+          "5",
+          "20",
+          "15"
+        ],
+        "a": "A",
+        "e": "10 non-essential amino acids."
+      },
+      {
+        "q": "The helical structure of proteins is stabilised by",
+        "o": [
+          "Hydrogen bonds",
+          "Ionic bonds",
+          "Covalent bonds",
+          "Van der Waals forces"
+        ],
+        "a": "A",
+        "e": "α-helix is stabilised by H-bonds."
+      },
+      {
+        "q": "The β-pleated sheet structure of proteins is stabilised by",
+        "o": [
+          "Hydrogen bonds",
+          "Ionic bonds",
+          "Covalent bonds",
+          "Van der Waals forces"
+        ],
+        "a": "A",
+        "e": "β-pleated sheet is stabilised by H-bonds."
       }
     ]
   },
@@ -16962,6 +17303,138 @@ const aiData = {
         ],
         "a": "A",
         "e": "Tartrazine is a food colour."
+      },
+      {
+        "q": "The drug used to reduce fever is called",
+        "o": [
+          "antipyretic",
+          "analgesic",
+          "antibiotic",
+          "antiseptic"
+        ],
+        "a": "A",
+        "e": "Antipyretic."
+      },
+      {
+        "q": "The drug used to relieve pain is called",
+        "o": [
+          "analgesic",
+          "antipyretic",
+          "antibiotic",
+          "antiseptic"
+        ],
+        "a": "A",
+        "e": "Analgesic."
+      },
+      {
+        "q": "The drug used to kill or inhibit microorganisms is called",
+        "o": [
+          "antibiotic",
+          "analgesic",
+          "antipyretic",
+          "antiseptic"
+        ],
+        "a": "A",
+        "e": "Antibiotic."
+      },
+      {
+        "q": "The drug applied to living tissues to kill microorganisms is called",
+        "o": [
+          "antiseptic",
+          "disinfectant",
+          "antibiotic",
+          "analgesic"
+        ],
+        "a": "A",
+        "e": "Antiseptic."
+      },
+      {
+        "q": "The chemical applied to inanimate objects to kill microorganisms is called",
+        "o": [
+          "disinfectant",
+          "antiseptic",
+          "antibiotic",
+          "analgesic"
+        ],
+        "a": "A",
+        "e": "Disinfectant."
+      },
+      {
+        "q": "The drug used to neutralise excess stomach acid is called",
+        "o": [
+          "antacid",
+          "antibiotic",
+          "antiseptic",
+          "analgesic"
+        ],
+        "a": "A",
+        "e": "Antacid."
+      },
+      {
+        "q": "The drug used to treat allergic reactions is called",
+        "o": [
+          "antihistamine",
+          "antibiotic",
+          "antiseptic",
+          "analgesic"
+        ],
+        "a": "A",
+        "e": "Antihistamine."
+      },
+      {
+        "q": "The drug used to treat depression is called",
+        "o": [
+          "antidepressant",
+          "antibiotic",
+          "antiseptic",
+          "analgesic"
+        ],
+        "a": "A",
+        "e": "Antidepressant."
+      },
+      {
+        "q": "The drug used to treat malaria is called",
+        "o": [
+          "antimalarial",
+          "antibiotic",
+          "antiseptic",
+          "analgesic"
+        ],
+        "a": "A",
+        "e": "Antimalarial."
+      },
+      {
+        "q": "The drug used to treat tuberculosis is called",
+        "o": [
+          "antitubercular",
+          "antibiotic",
+          "antiseptic",
+          "analgesic"
+        ],
+        "a": "A",
+        "e": "Antitubercular."
+      },
+      {
+        "q": "The drug used to treat anxiety is called",
+        "o": [
+          "tranquilizer",
+          "antibiotic",
+          "antiseptic",
+          "analgesic"
+        ],
+        "a": "A",
+        "e": "Tranquilizer."
+      },
+      {
+        "q": "The substance used to prevent oxidation in food is called",
+        "o": [
+          "antioxidant",
+          "antibiotic",
+          "antiseptic",
+          "analgesic"
+        ],
+        "a": "A",
+        "e": "Antioxidant."
       }
     ]
   }
