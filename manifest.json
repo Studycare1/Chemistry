@@ -1,0 +1,25 @@
+{
+  "name": "Studycare Chemistry PYQ MCQ",
+  "short_name": "Chemistry",
+  "description": "Chapter-wise Physics tests for Class 12 - 2110 questions",
+  "start_url": "ChemistryTest.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b5cff",
+  "theme_color": "#0b5cff",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
