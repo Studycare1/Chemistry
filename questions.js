@@ -1,4 +1,4 @@
-// Chemistry PYQ data — real questions for Ch 1–13 + placeholders for ch14–ch16
+// Chemistry PYQ data — real questions for Ch 1–15 + placeholders for ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -5893,85 +5893,200 @@ const pyqData = {
     "title": "Ch 15 – Polymers",
     "formulas": [
       {
-        "name": "Addition vs Condensation",
-        "formula": "Addition: no by-product · Condensation: small molecule (H₂O etc.) released"
+        "name": "Addition Polymerisation",
+        "formula": "n CH2=CH2 --catalyst--> -(CH2-CH2)n- (Polyethene)"
+      },
+      {
+        "name": "Condensation Polymerisation",
+        "formula": "n HOOC-(CH2)4-COOH + n H2N-(CH2)6-NH2 -> Nylon 6,6 + 2n H2O"
+      },
+      {
+        "name": "Teflon",
+        "formula": "n CF2=CF2 --peroxide--> -(CF2-CF2)n-"
+      },
+      {
+        "name": "Bakelite",
+        "formula": "Phenol + HCHO (acid/alkali) -> cross-linked thermosetting resin"
+      },
+      {
+        "name": "Buna-S",
+        "formula": "n CH2=CH-CH=CH2 + n C6H5CH=CH2 -> copolymer (styrene-butadiene rubber)"
+      },
+      {
+        "name": "Buna-N",
+        "formula": "n CH2=CH-CH=CH2 + n CH2=CH-CN -> copolymer (nitrile rubber)"
       }
     ],
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] Polymers — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Which one of the following is natural polymer ?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Protein",
+            "Nylon-6",
+            "Buna-S",
+            "Terylene"
           ],
-          "a": "C",
-          "e": "Placeholder explanation for Polymers — Section A Q1."
+          "a": "A",
+          "e": "Protein is a natural polymer; others are synthetic."
         },
         {
-          "q": "[Placeholder] Polymers — Section A Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Buna-N and Buna-S are—",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Natural Rubber",
+            "Synthetic rubber",
+            "Latex",
+            "Polyethene"
           ],
-          "a": "D",
-          "e": "Placeholder explanation for Polymers — Section A Q2."
+          "a": "B",
+          "e": "Buna-N and Buna-S are synthetic rubbers (copolymers)."
+        },
+        {
+          "q": "Polyethene is a polymer of—",
+          "o": [
+            "Ethane",
+            "Ethene",
+            "Propene",
+            "Ethyne"
+          ],
+          "a": "B",
+          "e": "Polyethene = polymer of ethene (CH2=CH2)."
+        },
+        {
+          "q": "F2C=CF2 is a monomer of which of the following?",
+          "o": [
+            "Teflon",
+            "Glyptal",
+            "Nylon-6",
+            "Buna-6"
+          ],
+          "a": "A",
+          "e": "Tetrafluoroethylene polymerises to Teflon (PTFE)."
+        },
+        {
+          "q": "Which of the following contains ester linkages?",
+          "o": [
+            "Terylene",
+            "Nylon",
+            "Teflon",
+            "Bakelite"
+          ],
+          "a": "A",
+          "e": "Terylene (PET) is a polyester with ester linkages."
+        },
+        {
+          "q": "Which of the following is a thermosetting plastic?",
+          "o": [
+            "Nylon 6",
+            "Nylon 6,6",
+            "Bakelite",
+            "P.V.C."
+          ],
+          "a": "C",
+          "e": "Bakelite is a thermosetting polymer (cross-linked)."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] Polymers — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Bakelite is obtained from phenol by reacting it with",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Acetaldehyde",
+            "Acetal",
+            "Formaldehyde",
+            "Chlorobenzene"
           ],
-          "a": "D",
-          "e": "Placeholder explanation for Polymers — Section B Q1."
+          "a": "C",
+          "e": "Phenol + formaldehyde (HCHO) -> Bakelite (thermosetting)."
         },
         {
-          "q": "[Placeholder] Polymers — Section B Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Natural Rubber is a polymer of",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "A",
-          "e": "Placeholder explanation for Polymers — Section B Q2."
-        }
-      ]
-    },
-    "sectionC": {
-      "questions": [
-        {
-          "q": "[Placeholder] Polymers — Section C Q1: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "A",
-          "e": "Placeholder explanation for Polymers — Section C Q1."
-        },
-        {
-          "q": "[Placeholder] Polymers — Section C Q2: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Styrene",
+            "Isoprene",
+            "Chloroprene",
+            "Butadiene"
           ],
           "a": "B",
-          "e": "Placeholder explanation for Polymers — Section C Q2."
+          "e": "Natural rubber is cis-1,4-polyisoprene."
+        },
+        {
+          "q": "Which of the following is a biodegradable polymer?",
+          "o": [
+            "Cellulose",
+            "Polyethene",
+            "PVC",
+            "Nylon-6,6"
+          ],
+          "a": "A",
+          "e": "Cellulose is a natural biodegradable polymer."
+        },
+        {
+          "q": "Which of the following is an addition polymer ?",
+          "o": [
+            "Nylon-6",
+            "Nylon-6,6",
+            "High density polyethene",
+            "Dacron"
+          ],
+          "a": "C",
+          "e": "HDPE is an addition polymer of ethene."
+        },
+        {
+          "q": "Which of the following is a polyamide ?",
+          "o": [
+            "Teflon",
+            "Nylon 6,6",
+            "Bakelite",
+            "Dacron"
+          ],
+          "a": "B",
+          "e": "Nylon 6,6 is a polyamide (adipic acid + hexamethylenediamine)."
+        },
+        {
+          "q": "A raw material used in making nylon is",
+          "o": [
+            "ethylene",
+            "butadiene",
+            "adipic acid",
+            "isoprene"
+          ],
+          "a": "C",
+          "e": "Adipic acid + hexamethylenediamine -> nylon 6,6."
+        },
+        {
+          "q": "F2C=CF2 is a monomer of which of the following?",
+          "o": [
+            "Teflon",
+            "Glyptal",
+            "Nylon-6",
+            "Buna-S"
+          ],
+          "a": "A",
+          "e": "Tetrafluoroethylene -> Teflon."
+        },
+        {
+          "q": "The product of addition polymerisation is",
+          "o": [
+            "PVC",
+            "Nylon",
+            "Terylene",
+            "Polyamide"
+          ],
+          "a": "A",
+          "e": "PVC is formed by addition polymerisation of vinyl chloride."
+        },
+        {
+          "q": "Which of the following is used as antioxidant?",
+          "o": [
+            "Citric acid",
+            "EDTA",
+            "Sodium nitrite",
+            "Sodium gluconate"
+          ],
+          "a": "C",
+          "e": "Sodium nitrite is used as an antioxidant/preservative."
         }
       ]
     }
