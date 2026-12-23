@@ -9363,7 +9363,7 @@ const aiData = {
           "CH₂=CHCl"
         ],
         "a": "A",
-        "e": "Allyl chloride has halogen on sp³ carbon next to C=C."
+        "e": "Allyl chloride."
       },
       {
         "q": "Which of the following is a vinylic halide?",
@@ -9374,7 +9374,7 @@ const aiData = {
           "C₆H₅Cl"
         ],
         "a": "A",
-        "e": "Vinyl chloride has halogen on sp² carbon."
+        "e": "Vinyl chloride."
       },
       {
         "q": "Which of the following is a benzylic halide?",
@@ -9385,7 +9385,7 @@ const aiData = {
           "CH₂=CHCl"
         ],
         "a": "A",
-        "e": "Benzyl chloride: halogen on carbon next to benzene ring."
+        "e": "Benzyl chloride."
       },
       {
         "q": "Which of the following is an aryl halide?",
@@ -9396,10 +9396,10 @@ const aiData = {
           "CH₂=CHCl"
         ],
         "a": "A",
-        "e": "Aryl halide: halogen directly on aromatic ring."
+        "e": "Aryl halide."
       },
       {
-        "q": "The reaction of an alkyl halide with alcoholic KOH gives",
+        "q": "Alkyl halide with alcoholic KOH gives",
         "o": [
           "Alkene",
           "Alkane",
@@ -9410,7 +9410,7 @@ const aiData = {
         "e": "Dehydrohalogenation -> alkene."
       },
       {
-        "q": "The reaction of an alkyl halide with aqueous KOH gives",
+        "q": "Alkyl halide with aqueous KOH gives",
         "o": [
           "Alcohol",
           "Alkene",
@@ -9421,7 +9421,7 @@ const aiData = {
         "e": "Nucleophilic substitution -> alcohol."
       },
       {
-        "q": "The reaction of an alkyl halide with KCN gives",
+        "q": "Alkyl halide with KCN gives",
         "o": [
           "Nitrile",
           "Isocyanide",
@@ -9432,7 +9432,7 @@ const aiData = {
         "e": "R-X + KCN -> R-CN."
       },
       {
-        "q": "The reaction of an alkyl halide with AgCN gives",
+        "q": "Alkyl halide with AgCN gives",
         "o": [
           "Isocyanide",
           "Nitrile",
@@ -9443,7 +9443,7 @@ const aiData = {
         "e": "R-X + AgCN -> R-NC."
       },
       {
-        "q": "The reaction of an alkyl halide with Mg in dry ether gives",
+        "q": "Alkyl halide with Mg in dry ether gives",
         "o": [
           "Grignard reagent",
           "Alkane",
@@ -9451,10 +9451,10 @@ const aiData = {
           "Alcohol"
         ],
         "a": "A",
-        "e": "R-X + Mg -> R-Mg-X."
+        "e": "Grignard reagent."
       },
       {
-        "q": "The reaction of an alkyl halide with Na in dry ether gives",
+        "q": "Alkyl halide with Na in dry ether gives",
         "o": [
           "Alkane",
           "Alkene",
@@ -9462,10 +9462,10 @@ const aiData = {
           "Nitrile"
         ],
         "a": "A",
-        "e": "Wurtz reaction -> R-R."
+        "e": "Wurtz reaction."
       },
       {
-        "q": "The reaction of an alkyl halide with Zn gives",
+        "q": "Alkyl halide with Zn gives",
         "o": [
           "Alkane",
           "Alkene",
@@ -9476,7 +9476,7 @@ const aiData = {
         "e": "R-X + Zn -> R-R."
       },
       {
-        "q": "The reaction of an alkyl halide with NaOMe gives",
+        "q": "Alkyl halide with NaOMe gives",
         "o": [
           "Ether",
           "Alcohol",
@@ -9484,10 +9484,10 @@ const aiData = {
           "Alkane"
         ],
         "a": "A",
-        "e": "Williamson ether synthesis."
+        "e": "Williamson synthesis."
       },
       {
-        "q": "The reaction of an alkyl halide with NH₃ gives",
+        "q": "Alkyl halide with NH₃ gives",
         "o": [
           "Amine",
           "Alcohol",
@@ -9498,7 +9498,7 @@ const aiData = {
         "e": "Ammonolysis -> amine."
       },
       {
-        "q": "The reaction of an alkyl halide with KNO₂ gives",
+        "q": "Alkyl halide with KNO₂ gives",
         "o": [
           "Nitroalkane",
           "Nitrile",
@@ -9509,7 +9509,7 @@ const aiData = {
         "e": "R-X + KNO₂ -> R-NO₂."
       },
       {
-        "q": "The reaction of an alkyl halide with AgNO₂ gives",
+        "q": "Alkyl halide with AgNO₂ gives",
         "o": [
           "Nitroalkane",
           "Nitrile",
@@ -9517,10 +9517,10 @@ const aiData = {
           "Alkene"
         ],
         "a": "A",
-        "e": "R-X + AgNO₂ -> R-NO₂ (with some R-ONO)."
+        "e": "R-X + AgNO₂ -> R-NO₂."
       },
       {
-        "q": "The reaction of an alkyl halide with Na₂CO₃ gives",
+        "q": "Alkyl halide with Na₂CO₃ gives",
         "o": [
           "Alcohol",
           "Alkene",
@@ -9528,29 +9528,7 @@ const aiData = {
           "Ether"
         ],
         "a": "A",
-        "e": "Hydrolysis to alcohol."
-      },
-      {
-        "q": "The reaction of an alkyl halide with alc. KOH gives",
-        "o": [
-          "Alkene",
-          "Alcohol",
-          "Alkane",
-          "Ether"
-        ],
-        "a": "A",
-        "e": "Dehydrohalogenation."
-      },
-      {
-        "q": "The reaction of an alkyl halide with aq. NaOH gives",
-        "o": [
-          "Alcohol",
-          "Alkene",
-          "Alkane",
-          "Ether"
-        ],
-        "a": "A",
-        "e": "Nucleophilic substitution."
+        "e": "Hydrolysis -> alcohol."
       },
       {
         "q": "Which of the following is a gem-dihalide?",
@@ -9561,7 +9539,7 @@ const aiData = {
           "CCl₄"
         ],
         "a": "A",
-        "e": "Both halogens on same carbon."
+        "e": "Gem-dihalide."
       },
       {
         "q": "Which of the following is a vic-dihalide?",
@@ -9572,7 +9550,7 @@ const aiData = {
           "CHCl₃"
         ],
         "a": "A",
-        "e": "Halogens on adjacent carbons."
+        "e": "Vic-dihalide."
       },
       {
         "q": "Which of the following is a gem-trihalide?",
@@ -9583,7 +9561,7 @@ const aiData = {
           "CH₃Cl"
         ],
         "a": "A",
-        "e": "Three halogens on same carbon."
+        "e": "Gem-trihalide."
       },
       {
         "q": "Which of the following is a tetrahalide?",
@@ -9594,10 +9572,10 @@ const aiData = {
           "CH₃Cl"
         ],
         "a": "A",
-        "e": "Four halogens on same carbon."
+        "e": "Tetrahalide."
       },
       {
-        "q": "The IUPAC name of CHCl₃ is",
+        "q": "IUPAC name of CHCl₃ is",
         "o": [
           "Trichloromethane",
           "Chloroform",
@@ -9605,10 +9583,10 @@ const aiData = {
           "None"
         ],
         "a": "A",
-        "e": "CHCl₃ = trichloromethane (chloroform)."
+        "e": "CHCl₃ = trichloromethane."
       },
       {
-        "q": "The IUPAC name of CCl₄ is",
+        "q": "IUPAC name of CCl₄ is",
         "o": [
           "Tetrachloromethane",
           "Carbon tetrachloride",
@@ -9619,7 +9597,7 @@ const aiData = {
         "e": "CCl₄ = tetrachloromethane."
       },
       {
-        "q": "The IUPAC name of CH₂Cl₂ is",
+        "q": "IUPAC name of CH₂Cl₂ is",
         "o": [
           "Dichloromethane",
           "Methylene chloride",
@@ -9630,7 +9608,7 @@ const aiData = {
         "e": "CH₂Cl₂ = dichloromethane."
       },
       {
-        "q": "The IUPAC name of CH₃Cl is",
+        "q": "IUPAC name of CH₃Cl is",
         "o": [
           "Chloromethane",
           "Methyl chloride",
@@ -9641,7 +9619,7 @@ const aiData = {
         "e": "CH₃Cl = chloromethane."
       },
       {
-        "q": "The IUPAC name of C₂H₅Cl is",
+        "q": "IUPAC name of C₂H₅Cl is",
         "o": [
           "Chloroethane",
           "Ethyl chloride",
@@ -9652,7 +9630,7 @@ const aiData = {
         "e": "C₂H₅Cl = chloroethane."
       },
       {
-        "q": "Which of the following is used as an anaesthetic?",
+        "q": "Which is used as an anaesthetic?",
         "o": [
           "CHCl₃",
           "CCl₄",
@@ -9660,10 +9638,10 @@ const aiData = {
           "CH₂Cl₂"
         ],
         "a": "A",
-        "e": "CHCl₃ was used as anaesthetic."
+        "e": "CHCl₃."
       },
       {
-        "q": "Which of the following is used as a solvent?",
+        "q": "Which is used as a solvent?",
         "o": [
           "CCl₄",
           "CHCl₃",
@@ -9671,10 +9649,10 @@ const aiData = {
           "None"
         ],
         "a": "A",
-        "e": "CCl₄ and CHCl₃ are used as solvents."
+        "e": "CCl₄ and CHCl₃."
       },
       {
-        "q": "Which of the following is used as a refrigerant?",
+        "q": "Which is used as a refrigerant?",
         "o": [
           "Freon",
           "CCl₄",
@@ -9685,7 +9663,7 @@ const aiData = {
         "e": "Freon (CFC)."
       },
       {
-        "q": "Which of the following is used in the production of Teflon?",
+        "q": "Which is used in the production of Teflon?",
         "o": [
           "Tetrafluoroethylene",
           "Vinyl chloride",
@@ -9696,7 +9674,7 @@ const aiData = {
         "e": "CF₂=CF₂ -> Teflon."
       },
       {
-        "q": "Which of the following is used in the production of PVC?",
+        "q": "Which is used in the production of PVC?",
         "o": [
           "Vinyl chloride",
           "Tetrafluoroethylene",
@@ -9707,7 +9685,7 @@ const aiData = {
         "e": "CH₂=CHCl -> PVC."
       },
       {
-        "q": "Which of the following is used in the production of Buna-S?",
+        "q": "Which is used in the production of Buna-S?",
         "o": [
           "Butadiene + styrene",
           "Vinyl chloride",
@@ -9715,10 +9693,10 @@ const aiData = {
           "Isoprene"
         ],
         "a": "A",
-        "e": "Buna-S = butadiene + styrene."
+        "e": "Buna-S."
       },
       {
-        "q": "Which of the following is used in the production of Neoprene?",
+        "q": "Which is used in the production of Neoprene?",
         "o": [
           "Chloroprene",
           "Vinyl chloride",
@@ -9726,10 +9704,10 @@ const aiData = {
           "Styrene"
         ],
         "a": "A",
-        "e": "Neoprene = polymer of chloroprene."
+        "e": "Neoprene."
       },
       {
-        "q": "Which of the following is used in the production of natural rubber?",
+        "q": "Which is used in the production of natural rubber?",
         "o": [
           "Isoprene",
           "Chloroprene",
@@ -9737,10 +9715,10 @@ const aiData = {
           "Styrene"
         ],
         "a": "A",
-        "e": "Natural rubber = polyisoprene."
+        "e": "Natural rubber."
       },
       {
-        "q": "Which of the following is a chlorofluorocarbon?",
+        "q": "Which is a chlorofluorocarbon?",
         "o": [
           "Freon",
           "CHCl₃",
@@ -9748,10 +9726,10 @@ const aiData = {
           "CH₃Cl"
         ],
         "a": "A",
-        "e": "Freon is a CFC."
+        "e": "Freon."
       },
       {
-        "q": "Which of the following is a haloarene?",
+        "q": "Which is a haloarene?",
         "o": [
           "C₆H₅Cl",
           "CH₃Cl",
@@ -9762,7 +9740,7 @@ const aiData = {
         "e": "Chlorobenzene."
       },
       {
-        "q": "Which of the following is a haloalkane?",
+        "q": "Which is a haloalkane?",
         "o": [
           "CH₃Cl",
           "C₆H₅Cl",
@@ -9773,7 +9751,7 @@ const aiData = {
         "e": "Chloromethane."
       },
       {
-        "q": "The reaction of benzene with Cl₂ in presence of UV light gives",
+        "q": "Benzene + Cl₂ in UV light gives",
         "o": [
           "Benzene hexachloride",
           "Chlorobenzene",
@@ -9781,21 +9759,10 @@ const aiData = {
           "p-Dichlorobenzene"
         ],
         "a": "A",
-        "e": "Addition in UV -> BHC."
+        "e": "Addition -> BHC."
       },
       {
-        "q": "The reaction of benzene with Cl₂ in presence of FeCl₃ gives",
-        "o": [
-          "Chlorobenzene",
-          "Benzene hexachloride",
-          "Hexachlorobenzene",
-          "p-Dichlorobenzene"
-        ],
-        "a": "A",
-        "e": "Electrophilic substitution."
-      },
-      {
-        "q": "The reaction of benzene with Cl₂ in presence of AlCl₃ gives",
+        "q": "Benzene + Cl₂/FeCl₃ gives",
         "o": [
           "Chlorobenzene",
           "Benzene hexachloride",
@@ -9806,7 +9773,18 @@ const aiData = {
         "e": "Electrophilic substitution."
       },
       {
-        "q": "Which of the following is an example of an aryl halide?",
+        "q": "Benzene + Cl₂/AlCl₃ gives",
+        "o": [
+          "Chlorobenzene",
+          "Benzene hexachloride",
+          "Hexachlorobenzene",
+          "p-Dichlorobenzene"
+        ],
+        "a": "A",
+        "e": "Electrophilic substitution."
+      },
+      {
+        "q": "Which is an example of an aryl halide?",
         "o": [
           "Chlorobenzene",
           "Chloroethane",
@@ -9814,10 +9792,10 @@ const aiData = {
           "Chloroform"
         ],
         "a": "A",
-        "e": "Aryl halide = halogen on aromatic ring."
+        "e": "Aryl halide."
       },
       {
-        "q": "Which of the following is an example of an alkyl halide?",
+        "q": "Which is an example of an alkyl halide?",
         "o": [
           "Chloroethane",
           "Chlorobenzene",
@@ -9825,10 +9803,10 @@ const aiData = {
           "Chlorophenol"
         ],
         "a": "A",
-        "e": "Alkyl halide = halogen on sp³ carbon."
+        "e": "Alkyl halide."
       },
       {
-        "q": "Which of the following is an example of a benzylic halide?",
+        "q": "Which is an example of a benzylic halide?",
         "o": [
           "Benzyl chloride",
           "Chlorobenzene",
@@ -9836,10 +9814,10 @@ const aiData = {
           "Chloroform"
         ],
         "a": "A",
-        "e": "C₆H₅CH₂Cl is benzylic."
+        "e": "Benzylic halide."
       },
       {
-        "q": "Which of the following is an example of an allylic halide?",
+        "q": "Which is an example of an allylic halide?",
         "o": [
           "Allyl chloride",
           "Chlorobenzene",
@@ -9847,10 +9825,10 @@ const aiData = {
           "Chloroform"
         ],
         "a": "A",
-        "e": "CH₂=CH-CH₂Cl is allylic."
+        "e": "Allylic halide."
       },
       {
-        "q": "Which of the following is an example of a vinylic halide?",
+        "q": "Which is an example of a vinylic halide?",
         "o": [
           "Vinyl chloride",
           "Chlorobenzene",
@@ -9858,10 +9836,10 @@ const aiData = {
           "Chloroform"
         ],
         "a": "A",
-        "e": "CH₂=CHCl is vinylic."
+        "e": "Vinylic halide."
       },
       {
-        "q": "Which of the following undergoes SN1 reaction fastest?",
+        "q": "Which undergoes SN1 fastest?",
         "o": [
           "(CH₃)₃CCl",
           "CH₃CH₂Cl",
@@ -9869,10 +9847,10 @@ const aiData = {
           "CH₃CH₂CH₂Cl"
         ],
         "a": "A",
-        "e": "Tertiary halide forms stable carbocation."
+        "e": "Tertiary halide -> stable carbocation."
       },
       {
-        "q": "Which of the following undergoes SN2 reaction fastest?",
+        "q": "Which undergoes SN2 fastest?",
         "o": [
           "CH₃Cl",
           "(CH₃)₂CHCl",
@@ -9880,10 +9858,10 @@ const aiData = {
           "C₆H₅Cl"
         ],
         "a": "A",
-        "e": "Primary methyl halide: least steric hindrance -> fastest SN2."
+        "e": "Primary methyl halide: least steric hindrance."
       },
       {
-        "q": "The SN1 mechanism proceeds via",
+        "q": "SN1 proceeds via",
         "o": [
           "Carbocation intermediate",
           "Carbanion intermediate",
@@ -9891,10 +9869,10 @@ const aiData = {
           "Concerted mechanism"
         ],
         "a": "A",
-        "e": "SN1: carbocation intermediate."
+        "e": "SN1: carbocation."
       },
       {
-        "q": "The SN2 mechanism proceeds via",
+        "q": "SN2 proceeds via",
         "o": [
           "Concerted transition state",
           "Carbocation intermediate",
@@ -9902,10 +9880,10 @@ const aiData = {
           "Carbanion intermediate"
         ],
         "a": "A",
-        "e": "SN2: concerted (one step)."
+        "e": "SN2: concerted."
       },
       {
-        "q": "Which of the following shows inversion of configuration?",
+        "q": "Which shows inversion of configuration?",
         "o": [
           "SN2 reaction",
           "SN1 reaction",
@@ -9916,7 +9894,7 @@ const aiData = {
         "e": "SN2 -> Walden inversion."
       },
       {
-        "q": "Which of the following shows racemisation?",
+        "q": "Which shows racemisation?",
         "o": [
           "SN1 reaction",
           "SN2 reaction",
@@ -9924,10 +9902,10 @@ const aiData = {
           "E1cb reaction"
         ],
         "a": "A",
-        "e": "SN1 proceeds via planar carbocation -> racemisation."
+        "e": "SN1 -> racemisation."
       },
       {
-        "q": "The E1 mechanism proceeds via",
+        "q": "E1 proceeds via",
         "o": [
           "Carbocation intermediate",
           "Carbanion intermediate",
@@ -9935,10 +9913,10 @@ const aiData = {
           "Concerted mechanism"
         ],
         "a": "A",
-        "e": "E1: carbocation intermediate."
+        "e": "E1: carbocation."
       },
       {
-        "q": "The E2 mechanism proceeds via",
+        "q": "E2 proceeds via",
         "o": [
           "Concerted transition state",
           "Carbocation intermediate",
@@ -9946,32 +9924,32 @@ const aiData = {
           "Carbanion intermediate"
         ],
         "a": "A",
-        "e": "E2: concerted (one step)."
+        "e": "E2: concerted."
       },
       {
-        "q": "The Saytzeff rule predicts",
+        "q": "Saytzeff rule predicts",
         "o": [
-          "More substituted alkene as major product",
-          "Less substituted alkene as major product",
-          "Carbocation intermediate",
-          "Free radical intermediate"
+          "More substituted alkene",
+          "Less substituted alkene",
+          "Carbocation",
+          "Free radical"
         ],
         "a": "A",
-        "e": "Saytzeff: more substituted (more stable) alkene."
+        "e": "Saytzeff: more substituted alkene."
       },
       {
-        "q": "The Hofmann rule predicts",
+        "q": "Hofmann rule predicts",
         "o": [
-          "Less substituted alkene as major product",
-          "More substituted alkene as major product",
-          "Carbocation intermediate",
-          "Free radical intermediate"
+          "Less substituted alkene",
+          "More substituted alkene",
+          "Carbocation",
+          "Free radical"
         ],
         "a": "A",
         "e": "Hofmann: less substituted alkene."
       },
       {
-        "q": "The reaction of an alkyl halide with sodium alkoxide gives",
+        "q": "Alkyl halide + sodium alkoxide gives",
         "o": [
           "Ether",
           "Alkene",
@@ -9982,7 +9960,7 @@ const aiData = {
         "e": "Williamson ether synthesis."
       },
       {
-        "q": "The reaction of an alkyl halide with Li in dry ether gives",
+        "q": "Alkyl halide + Li in dry ether gives",
         "o": [
           "Organolithium",
           "Grignard reagent",
@@ -9993,18 +9971,18 @@ const aiData = {
         "e": "R-X + Li -> R-Li."
       },
       {
-        "q": "The reaction of an alkyl halide with Na/dry ether gives",
+        "q": "Alkyl halide + alc. KOH gives",
         "o": [
-          "Alkane",
           "Alkene",
           "Alcohol",
+          "Alkane",
           "Ether"
         ],
         "a": "A",
-        "e": "Wurtz reaction."
+        "e": "Dehydrohalogenation."
       },
       {
-        "q": "The reaction of an alkyl halide with aq. KOH gives",
+        "q": "Alkyl halide + aq. NaOH gives",
         "o": [
           "Alcohol",
           "Alkene",
@@ -10015,7 +9993,7 @@ const aiData = {
         "e": "Nucleophilic substitution."
       },
       {
-        "q": "Which of the following is a better nucleophile?",
+        "q": "Which is a better nucleophile?",
         "o": [
           "I⁻",
           "F⁻",
@@ -10023,10 +10001,10 @@ const aiData = {
           "Br⁻"
         ],
         "a": "A",
-        "e": "I⁻ is best among halides due to larger size/polarizability."
+        "e": "I⁻ is best due to larger size/polarizability."
       },
       {
-        "q": "Which of the following is a better leaving group?",
+        "q": "Which is a better leaving group?",
         "o": [
           "TosO⁻",
           "F⁻",
@@ -10034,7 +10012,117 @@ const aiData = {
           "OH⁻"
         ],
         "a": "A",
-        "e": "TosO⁻ is an excellent leaving group."
+        "e": "TosO⁻ is excellent."
+      },
+      {
+        "q": "Which compound is used as refrigerant?",
+        "o": [
+          "Freon",
+          "CCl₄",
+          "CHCl₃",
+          "CH₃Cl"
+        ],
+        "a": "A",
+        "e": "Freon (CFC)."
+      },
+      {
+        "q": "Which compound is a chlorofluorocarbon?",
+        "o": [
+          "Freon",
+          "CHCl₃",
+          "CCl₄",
+          "CH₃Cl"
+        ],
+        "a": "A",
+        "e": "Freon."
+      },
+      {
+        "q": "Which compound is a haloarene?",
+        "o": [
+          "C₆H₅Cl",
+          "CH₃Cl",
+          "CH₂Cl₂",
+          "CCl₄"
+        ],
+        "a": "A",
+        "e": "Chlorobenzene."
+      },
+      {
+        "q": "Which compound is a haloalkane?",
+        "o": [
+          "CH₃Cl",
+          "C₆H₅Cl",
+          "C₆H₅Br",
+          "C₆H₅I"
+        ],
+        "a": "A",
+        "e": "Chloromethane."
+      },
+      {
+        "q": "Benzene + Cl₂ (UV) gives",
+        "o": [
+          "Benzene hexachloride",
+          "Chlorobenzene",
+          "Hexachlorobenzene",
+          "p-Dichlorobenzene"
+        ],
+        "a": "A",
+        "e": "BHC."
+      },
+      {
+        "q": "Which is an aryl halide?",
+        "o": [
+          "Chlorobenzene",
+          "Chloroethane",
+          "Chloromethane",
+          "Chloroform"
+        ],
+        "a": "A",
+        "e": "Chlorobenzene."
+      },
+      {
+        "q": "Which is an alkyl halide?",
+        "o": [
+          "Chloroethane",
+          "Chlorobenzene",
+          "Benzyl chloride",
+          "Chlorophenol"
+        ],
+        "a": "A",
+        "e": "Chloroethane."
+      },
+      {
+        "q": "Which is a benzylic halide?",
+        "o": [
+          "Benzyl chloride",
+          "Chlorobenzene",
+          "Chloroethane",
+          "Chloroform"
+        ],
+        "a": "A",
+        "e": "Benzyl chloride."
+      },
+      {
+        "q": "Which is an allylic halide?",
+        "o": [
+          "Allyl chloride",
+          "Chlorobenzene",
+          "Chloroethane",
+          "Chloroform"
+        ],
+        "a": "A",
+        "e": "Allyl chloride."
+      },
+      {
+        "q": "Which is a vinylic halide?",
+        "o": [
+          "Vinyl chloride",
+          "Chlorobenzene",
+          "Chloroethane",
+          "Chloroform"
+        ],
+        "a": "A",
+        "e": "Vinyl chloride."
       }
     ]
   },
