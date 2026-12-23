@@ -5511,6 +5511,17 @@ const aiData = {
         ],
         "a": "A",
         "e": "All are types of colloids."
+      },
+      {
+        "q": "Which of the following is an example of a solid sol?",
+        "o": [
+          "Coloured glass",
+          "Fog",
+          "Milk",
+          "Smoke"
+        ],
+        "a": "A",
+        "e": "Coloured glass is a solid sol."
       }
     ]
   },
@@ -7699,6 +7710,28 @@ const aiData = {
         ],
         "a": "A",
         "e": "HClO."
+      },
+      {
+        "q": "Which of the following is the strongest oxidising agent among halogens?",
+        "o": [
+          "F₂",
+          "Cl₂",
+          "Br₂",
+          "I₂"
+        ],
+        "a": "A",
+        "e": "F₂."
+      },
+      {
+        "q": "Which of the following is the least reactive noble gas?",
+        "o": [
+          "He",
+          "Ne",
+          "Ar",
+          "Xe"
+        ],
+        "a": "A",
+        "e": "He is least reactive."
       }
     ]
   },
@@ -9876,6 +9909,17 @@ const aiData = {
         ],
         "a": "A",
         "e": "NO₂⁻."
+      },
+      {
+        "q": "The coordination number of Fe in [Fe(CN)₆]³⁻ is",
+        "o": [
+          "6",
+          "4",
+          "2",
+          "8"
+        ],
+        "a": "A",
+        "e": "CN 6."
       }
     ]
   },
@@ -10915,6 +10959,17 @@ const aiData = {
         ],
         "a": "A",
         "e": "Chlorobenzene."
+      },
+      {
+        "q": "Which of the following is a haloalkane?",
+        "o": [
+          "Chloromethane",
+          "Chlorobenzene",
+          "Bromobenzene",
+          "Iodobenzene"
+        ],
+        "a": "A",
+        "e": "Chloromethane."
       }
     ]
   },
