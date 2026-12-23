@@ -2924,8 +2924,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798020835"></script>
-<script src="ai_questions.js?v=1798020835"></script>
+<script src="questions.js?v=1798020866"></script>
+<script src="ai_questions.js?v=1798020866"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -7857,7 +7857,11 @@ window.aiQuickAction = function(type) {
       var old = document.getElementById('wa-msg-overlay');
       if (old) old.remove();
 
-      var text = (rawText != null && rawText !== '') ? rawText : (window._chatMsgCache[msgId] || '');
+      var text = (rawText != null && rawText !== '') ? rawText : (window._chatMsgCache && window._chatMsgCache[msgId] || '');
+      if (!text) {
+        var bub = document.querySelector('[data-msgid="' + msgId + '"]');
+        if (bub) text = (bub.innerText || '').replace(/\n+/g,' ').trim().substring(0, 200);
+      }
       var isImageOnly = (text === '[image]');
       var canCopy = !isImageOnly && !!text;
       var canEdit = isUser && !isImageOnly && !isResultCard && !!text;
@@ -8444,6 +8448,9 @@ window.aiQuickAction = function(type) {
         box.innerHTML = '<div style="text-align:center;padding:28px 14px;background:rgba(255,255,255,.72);border-radius:18px;color:#475569;font-weight:700;font-size:13px;">💬 No messages yet.<br>Admin ko message bhejo!</div>';
         return;
       }
+
+      window._chatMsgCache = window._chatMsgCache || {};
+      arr.forEach(function(m) { window._chatMsgCache[m.id] = m.text || ''; });
 
       var html = '';
       arr.forEach(function(m) {
