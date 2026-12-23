@@ -9330,42 +9330,76 @@ const aiData = {
     ]
   },
   "ch10": {
+    "title": "Ch 10 – Haloalkanes and Haloarenes",
     "questions": [
-      {
-        "q": "[Placeholder] Haloalkanes and Haloarenes — AI Q1: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "A",
-        "e": "Placeholder explanation for Haloalkanes and Haloarenes — AI Q1."
-      },
-      {
-        "q": "[Placeholder] Haloalkanes and Haloarenes — AI Q2: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "B",
-        "e": "Placeholder explanation for Haloalkanes and Haloarenes — AI Q2."
-      },
       {
         "q": "Which of the following is a primary alkyl halide?",
         "o": [
-          "CH3CH2Cl",
-          "(CH3)2CHCl",
-          "(CH3)3CCl",
-          "C6H5Cl"
+          "CH₃CH₂Cl",
+          "(CH₃)₂CHCl",
+          "(CH₃)₃CCl",
+          "C₆H₅Cl"
         ],
         "a": "A",
-        "e": "CH3CH2Cl is a primary alkyl halide."
+        "e": "CH₃CH₂Cl is primary."
       },
       {
-        "q": "The reaction of alkyl halide with alcoholic KOH gives",
+        "q": "Which of the following is a tertiary alkyl halide?",
+        "o": [
+          "(CH₃)₃CCl",
+          "CH₃CH₂Cl",
+          "(CH₃)₂CHCl",
+          "CH₃Cl"
+        ],
+        "a": "A",
+        "e": "tert-Butyl chloride is tertiary."
+      },
+      {
+        "q": "Which of the following is an allylic halide?",
+        "o": [
+          "CH₂=CH-CH₂Cl",
+          "CH₃CH₂Cl",
+          "C₆H₅Cl",
+          "CH₂=CHCl"
+        ],
+        "a": "A",
+        "e": "Allyl chloride has halogen on sp³ carbon next to C=C."
+      },
+      {
+        "q": "Which of the following is a vinylic halide?",
+        "o": [
+          "CH₂=CHCl",
+          "CH₃CH₂Cl",
+          "CH₂=CH-CH₂Cl",
+          "C₆H₅Cl"
+        ],
+        "a": "A",
+        "e": "Vinyl chloride has halogen on sp² carbon."
+      },
+      {
+        "q": "Which of the following is a benzylic halide?",
+        "o": [
+          "C₆H₅CH₂Cl",
+          "C₆H₅Cl",
+          "CH₃CH₂Cl",
+          "CH₂=CHCl"
+        ],
+        "a": "A",
+        "e": "Benzyl chloride: halogen on carbon next to benzene ring."
+      },
+      {
+        "q": "Which of the following is an aryl halide?",
+        "o": [
+          "C₆H₅Cl",
+          "C₆H₅CH₂Cl",
+          "CH₃CH₂Cl",
+          "CH₂=CHCl"
+        ],
+        "a": "A",
+        "e": "Aryl halide: halogen directly on aromatic ring."
+      },
+      {
+        "q": "The reaction of an alkyl halide with alcoholic KOH gives",
         "o": [
           "Alkene",
           "Alkane",
@@ -9373,73 +9407,40 @@ const aiData = {
           "Ether"
         ],
         "a": "A",
-        "e": "Alcoholic KOH -> dehydrohalogenation -> alkene."
+        "e": "Dehydrohalogenation -> alkene."
       },
       {
-        "q": "The reaction of alkyl halide with aqueous KOH gives",
+        "q": "The reaction of an alkyl halide with aqueous KOH gives",
         "o": [
-          "Alkene",
           "Alcohol",
+          "Alkene",
           "Alkane",
           "Ether"
         ],
-        "a": "B",
-        "e": "Aqueous KOH -> substitution -> alcohol."
+        "a": "A",
+        "e": "Nucleophilic substitution -> alcohol."
       },
       {
-        "q": "Which of the following undergoes SN1 reaction fastest?",
+        "q": "The reaction of an alkyl halide with KCN gives",
         "o": [
-          "(CH3)3CCl",
-          "CH3CH2Cl",
-          "CH3Cl",
-          "CH3CH2CH2Cl"
+          "Nitrile",
+          "Isocyanide",
+          "Alcohol",
+          "Alkene"
         ],
         "a": "A",
-        "e": "Tertiary halide forms stable carbocation -> fastest SN1."
+        "e": "R-X + KCN -> R-CN."
       },
       {
-        "q": "The order of reactivity of alkyl halides in SN2 reaction is",
+        "q": "The reaction of an alkyl halide with AgCN gives",
         "o": [
-          "1° > 2° > 3°",
-          "3° > 2° > 1°",
-          "2° > 1° > 3°",
-          "All equal"
+          "Isocyanide",
+          "Nitrile",
+          "Alcohol",
+          "Alkene"
         ],
         "a": "A",
-        "e": "SN2 prefers less sterically hindered -> 1° > 2° > 3°."
-      },
-      {
-        "q": "Which of the following is a vinyl halide?",
-        "o": [
-          "CH2=CHCl",
-          "CH3CH2Cl",
-          "CH3CHCl2",
-          "CCl4"
-        ],
-        "a": "A",
-        "e": "CH2=CHCl has halogen on sp2 carbon."
-      },
-      {
-        "q": "The IUPAC name of CH3-CH(Cl)-CH3 is",
-        "o": [
-          "2-chloropropane",
-          "1-chloropropane",
-          "Chloropropane",
-          "3-chloropropane"
-        ],
-        "a": "A",
-        "e": "Cl on C2 -> 2-chloropropane."
-      },
-      {
-        "q": "Which of the following is used as a refrigerant?",
-        "o": [
-          "Freon",
-          "CHCl3",
-          "CCl4",
-          "CH3Cl"
-        ],
-        "a": "A",
-        "e": "Freon (CFC) is used as refrigerant."
+        "e": "R-X + AgCN -> R-NC."
       },
       {
         "q": "The reaction of an alkyl halide with Mg in dry ether gives",
@@ -9450,73 +9451,590 @@ const aiData = {
           "Alcohol"
         ],
         "a": "A",
-        "e": "R-X + Mg -> R-Mg-X (Grignard)."
+        "e": "R-X + Mg -> R-Mg-X."
       },
       {
-        "q": "Which of the following is an example of Wurtz reaction?",
+        "q": "The reaction of an alkyl halide with Na in dry ether gives",
         "o": [
-          "2R-X + 2Na -> R-R",
-          "R-X + Mg -> R-Mg-X",
-          "R-X + NaOH -> R-OH",
-          "R-X + KCN -> R-CN"
+          "Alkane",
+          "Alkene",
+          "Alcohol",
+          "Nitrile"
         ],
         "a": "A",
-        "e": "Wurtz coupling: 2R-X + 2Na -> R-R."
+        "e": "Wurtz reaction -> R-R."
       },
       {
-        "q": "Which of the following is a chiral molecule?",
+        "q": "The reaction of an alkyl halide with Zn gives",
         "o": [
-          "CH3CHClCH2CH3",
-          "CH3CH2Cl",
-          "CH2Cl2",
-          "CCl4"
+          "Alkane",
+          "Alkene",
+          "Alcohol",
+          "Nitrile"
         ],
         "a": "A",
-        "e": "2-chlorobutane has asymmetric carbon -> chiral."
+        "e": "R-X + Zn -> R-R."
       },
       {
-        "q": "The reaction of chloroform with acetone in presence of base gives",
+        "q": "The reaction of an alkyl halide with NaOMe gives",
         "o": [
-          "Chloretone",
-          "Chloral",
-          "Phosgene",
-          "Acetone cyanohydrin"
+          "Ether",
+          "Alcohol",
+          "Alkene",
+          "Alkane"
         ],
         "a": "A",
-        "e": "Chloretone (acetone chloroform)."
+        "e": "Williamson ether synthesis."
       },
       {
-        "q": "Which of the following is used as a fire extinguisher?",
+        "q": "The reaction of an alkyl halide with NH₃ gives",
         "o": [
-          "CCl4",
-          "CHCl3",
-          "CH2Cl2",
-          "CH3Cl"
+          "Amine",
+          "Alcohol",
+          "Alkene",
+          "Alkane"
         ],
         "a": "A",
-        "e": "CCl4 is used in fire extinguishers."
+        "e": "Ammonolysis -> amine."
       },
       {
-        "q": "The reaction of benzene with Cl2 in presence of FeCl3 gives",
+        "q": "The reaction of an alkyl halide with KNO₂ gives",
         "o": [
+          "Nitroalkane",
+          "Nitrile",
+          "Alcohol",
+          "Alkene"
+        ],
+        "a": "A",
+        "e": "R-X + KNO₂ -> R-NO₂."
+      },
+      {
+        "q": "The reaction of an alkyl halide with AgNO₂ gives",
+        "o": [
+          "Nitroalkane",
+          "Nitrile",
+          "Alcohol",
+          "Alkene"
+        ],
+        "a": "A",
+        "e": "R-X + AgNO₂ -> R-NO₂ (with some R-ONO)."
+      },
+      {
+        "q": "The reaction of an alkyl halide with Na₂CO₃ gives",
+        "o": [
+          "Alcohol",
+          "Alkene",
+          "Alkane",
+          "Ether"
+        ],
+        "a": "A",
+        "e": "Hydrolysis to alcohol."
+      },
+      {
+        "q": "The reaction of an alkyl halide with alc. KOH gives",
+        "o": [
+          "Alkene",
+          "Alcohol",
+          "Alkane",
+          "Ether"
+        ],
+        "a": "A",
+        "e": "Dehydrohalogenation."
+      },
+      {
+        "q": "The reaction of an alkyl halide with aq. NaOH gives",
+        "o": [
+          "Alcohol",
+          "Alkene",
+          "Alkane",
+          "Ether"
+        ],
+        "a": "A",
+        "e": "Nucleophilic substitution."
+      },
+      {
+        "q": "Which of the following is a gem-dihalide?",
+        "o": [
+          "CH₃CHCl₂",
+          "CH₂Cl₂",
+          "CH₂ClCH₂Cl",
+          "CCl₄"
+        ],
+        "a": "A",
+        "e": "Both halogens on same carbon."
+      },
+      {
+        "q": "Which of the following is a vic-dihalide?",
+        "o": [
+          "CH₂ClCH₂Cl",
+          "CH₂Cl₂",
+          "CH₃CHCl₂",
+          "CHCl₃"
+        ],
+        "a": "A",
+        "e": "Halogens on adjacent carbons."
+      },
+      {
+        "q": "Which of the following is a gem-trihalide?",
+        "o": [
+          "CHCl₃",
+          "CH₂Cl₂",
+          "CCl₄",
+          "CH₃Cl"
+        ],
+        "a": "A",
+        "e": "Three halogens on same carbon."
+      },
+      {
+        "q": "Which of the following is a tetrahalide?",
+        "o": [
+          "CCl₄",
+          "CHCl₃",
+          "CH₂Cl₂",
+          "CH₃Cl"
+        ],
+        "a": "A",
+        "e": "Four halogens on same carbon."
+      },
+      {
+        "q": "The IUPAC name of CHCl₃ is",
+        "o": [
+          "Trichloromethane",
+          "Chloroform",
+          "Both",
+          "None"
+        ],
+        "a": "A",
+        "e": "CHCl₃ = trichloromethane (chloroform)."
+      },
+      {
+        "q": "The IUPAC name of CCl₄ is",
+        "o": [
+          "Tetrachloromethane",
+          "Carbon tetrachloride",
+          "Both",
+          "None"
+        ],
+        "a": "A",
+        "e": "CCl₄ = tetrachloromethane."
+      },
+      {
+        "q": "The IUPAC name of CH₂Cl₂ is",
+        "o": [
+          "Dichloromethane",
+          "Methylene chloride",
+          "Both",
+          "None"
+        ],
+        "a": "A",
+        "e": "CH₂Cl₂ = dichloromethane."
+      },
+      {
+        "q": "The IUPAC name of CH₃Cl is",
+        "o": [
+          "Chloromethane",
+          "Methyl chloride",
+          "Both",
+          "None"
+        ],
+        "a": "A",
+        "e": "CH₃Cl = chloromethane."
+      },
+      {
+        "q": "The IUPAC name of C₂H₅Cl is",
+        "o": [
+          "Chloroethane",
+          "Ethyl chloride",
+          "Both",
+          "None"
+        ],
+        "a": "A",
+        "e": "C₂H₅Cl = chloroethane."
+      },
+      {
+        "q": "Which of the following is used as an anaesthetic?",
+        "o": [
+          "CHCl₃",
+          "CCl₄",
+          "CH₃Cl",
+          "CH₂Cl₂"
+        ],
+        "a": "A",
+        "e": "CHCl₃ was used as anaesthetic."
+      },
+      {
+        "q": "Which of the following is used as a solvent?",
+        "o": [
+          "CCl₄",
+          "CHCl₃",
+          "Both",
+          "None"
+        ],
+        "a": "A",
+        "e": "CCl₄ and CHCl₃ are used as solvents."
+      },
+      {
+        "q": "Which of the following is used as a refrigerant?",
+        "o": [
+          "Freon",
+          "CCl₄",
+          "CHCl₃",
+          "CH₃Cl"
+        ],
+        "a": "A",
+        "e": "Freon (CFC)."
+      },
+      {
+        "q": "Which of the following is used in the production of Teflon?",
+        "o": [
+          "Tetrafluoroethylene",
+          "Vinyl chloride",
+          "Chloroprene",
+          "Isoprene"
+        ],
+        "a": "A",
+        "e": "CF₂=CF₂ -> Teflon."
+      },
+      {
+        "q": "Which of the following is used in the production of PVC?",
+        "o": [
+          "Vinyl chloride",
+          "Tetrafluoroethylene",
+          "Chloroprene",
+          "Isoprene"
+        ],
+        "a": "A",
+        "e": "CH₂=CHCl -> PVC."
+      },
+      {
+        "q": "Which of the following is used in the production of Buna-S?",
+        "o": [
+          "Butadiene + styrene",
+          "Vinyl chloride",
+          "Chloroprene",
+          "Isoprene"
+        ],
+        "a": "A",
+        "e": "Buna-S = butadiene + styrene."
+      },
+      {
+        "q": "Which of the following is used in the production of Neoprene?",
+        "o": [
+          "Chloroprene",
+          "Vinyl chloride",
+          "Isoprene",
+          "Styrene"
+        ],
+        "a": "A",
+        "e": "Neoprene = polymer of chloroprene."
+      },
+      {
+        "q": "Which of the following is used in the production of natural rubber?",
+        "o": [
+          "Isoprene",
+          "Chloroprene",
+          "Vinyl chloride",
+          "Styrene"
+        ],
+        "a": "A",
+        "e": "Natural rubber = polyisoprene."
+      },
+      {
+        "q": "Which of the following is a chlorofluorocarbon?",
+        "o": [
+          "Freon",
+          "CHCl₃",
+          "CCl₄",
+          "CH₃Cl"
+        ],
+        "a": "A",
+        "e": "Freon is a CFC."
+      },
+      {
+        "q": "Which of the following is a haloarene?",
+        "o": [
+          "C₆H₅Cl",
+          "CH₃Cl",
+          "CH₂Cl₂",
+          "CCl₄"
+        ],
+        "a": "A",
+        "e": "Chlorobenzene."
+      },
+      {
+        "q": "Which of the following is a haloalkane?",
+        "o": [
+          "CH₃Cl",
+          "C₆H₅Cl",
+          "C₆H₅Br",
+          "C₆H₅I"
+        ],
+        "a": "A",
+        "e": "Chloromethane."
+      },
+      {
+        "q": "The reaction of benzene with Cl₂ in presence of UV light gives",
+        "o": [
+          "Benzene hexachloride",
           "Chlorobenzene",
           "Hexachlorobenzene",
-          "Benzene hexachloride",
           "p-Dichlorobenzene"
         ],
         "a": "A",
-        "e": "Electrophilic substitution -> chlorobenzene."
+        "e": "Addition in UV -> BHC."
       },
       {
-        "q": "Which of the following undergoes SN1 reaction via racemisation?",
+        "q": "The reaction of benzene with Cl₂ in presence of FeCl₃ gives",
         "o": [
-          "Optically active 2-bromobutane",
-          "CH3Cl",
-          "CH3CH2Cl",
-          "CH2Cl2"
+          "Chlorobenzene",
+          "Benzene hexachloride",
+          "Hexachlorobenzene",
+          "p-Dichlorobenzene"
+        ],
+        "a": "A",
+        "e": "Electrophilic substitution."
+      },
+      {
+        "q": "The reaction of benzene with Cl₂ in presence of AlCl₃ gives",
+        "o": [
+          "Chlorobenzene",
+          "Benzene hexachloride",
+          "Hexachlorobenzene",
+          "p-Dichlorobenzene"
+        ],
+        "a": "A",
+        "e": "Electrophilic substitution."
+      },
+      {
+        "q": "Which of the following is an example of an aryl halide?",
+        "o": [
+          "Chlorobenzene",
+          "Chloroethane",
+          "Chloromethane",
+          "Chloroform"
+        ],
+        "a": "A",
+        "e": "Aryl halide = halogen on aromatic ring."
+      },
+      {
+        "q": "Which of the following is an example of an alkyl halide?",
+        "o": [
+          "Chloroethane",
+          "Chlorobenzene",
+          "Benzyl chloride",
+          "Chlorophenol"
+        ],
+        "a": "A",
+        "e": "Alkyl halide = halogen on sp³ carbon."
+      },
+      {
+        "q": "Which of the following is an example of a benzylic halide?",
+        "o": [
+          "Benzyl chloride",
+          "Chlorobenzene",
+          "Chloroethane",
+          "Chloroform"
+        ],
+        "a": "A",
+        "e": "C₆H₅CH₂Cl is benzylic."
+      },
+      {
+        "q": "Which of the following is an example of an allylic halide?",
+        "o": [
+          "Allyl chloride",
+          "Chlorobenzene",
+          "Chloroethane",
+          "Chloroform"
+        ],
+        "a": "A",
+        "e": "CH₂=CH-CH₂Cl is allylic."
+      },
+      {
+        "q": "Which of the following is an example of a vinylic halide?",
+        "o": [
+          "Vinyl chloride",
+          "Chlorobenzene",
+          "Chloroethane",
+          "Chloroform"
+        ],
+        "a": "A",
+        "e": "CH₂=CHCl is vinylic."
+      },
+      {
+        "q": "Which of the following undergoes SN1 reaction fastest?",
+        "o": [
+          "(CH₃)₃CCl",
+          "CH₃CH₂Cl",
+          "CH₃Cl",
+          "CH₃CH₂CH₂Cl"
+        ],
+        "a": "A",
+        "e": "Tertiary halide forms stable carbocation."
+      },
+      {
+        "q": "Which of the following undergoes SN2 reaction fastest?",
+        "o": [
+          "CH₃Cl",
+          "(CH₃)₂CHCl",
+          "(CH₃)₃CCl",
+          "C₆H₅Cl"
+        ],
+        "a": "A",
+        "e": "Primary methyl halide: least steric hindrance -> fastest SN2."
+      },
+      {
+        "q": "The SN1 mechanism proceeds via",
+        "o": [
+          "Carbocation intermediate",
+          "Carbanion intermediate",
+          "Free radical",
+          "Concerted mechanism"
+        ],
+        "a": "A",
+        "e": "SN1: carbocation intermediate."
+      },
+      {
+        "q": "The SN2 mechanism proceeds via",
+        "o": [
+          "Concerted transition state",
+          "Carbocation intermediate",
+          "Free radical",
+          "Carbanion intermediate"
+        ],
+        "a": "A",
+        "e": "SN2: concerted (one step)."
+      },
+      {
+        "q": "Which of the following shows inversion of configuration?",
+        "o": [
+          "SN2 reaction",
+          "SN1 reaction",
+          "E1 reaction",
+          "E2 reaction"
+        ],
+        "a": "A",
+        "e": "SN2 -> Walden inversion."
+      },
+      {
+        "q": "Which of the following shows racemisation?",
+        "o": [
+          "SN1 reaction",
+          "SN2 reaction",
+          "E2 reaction",
+          "E1cb reaction"
         ],
         "a": "A",
         "e": "SN1 proceeds via planar carbocation -> racemisation."
+      },
+      {
+        "q": "The E1 mechanism proceeds via",
+        "o": [
+          "Carbocation intermediate",
+          "Carbanion intermediate",
+          "Free radical",
+          "Concerted mechanism"
+        ],
+        "a": "A",
+        "e": "E1: carbocation intermediate."
+      },
+      {
+        "q": "The E2 mechanism proceeds via",
+        "o": [
+          "Concerted transition state",
+          "Carbocation intermediate",
+          "Free radical",
+          "Carbanion intermediate"
+        ],
+        "a": "A",
+        "e": "E2: concerted (one step)."
+      },
+      {
+        "q": "The Saytzeff rule predicts",
+        "o": [
+          "More substituted alkene as major product",
+          "Less substituted alkene as major product",
+          "Carbocation intermediate",
+          "Free radical intermediate"
+        ],
+        "a": "A",
+        "e": "Saytzeff: more substituted (more stable) alkene."
+      },
+      {
+        "q": "The Hofmann rule predicts",
+        "o": [
+          "Less substituted alkene as major product",
+          "More substituted alkene as major product",
+          "Carbocation intermediate",
+          "Free radical intermediate"
+        ],
+        "a": "A",
+        "e": "Hofmann: less substituted alkene."
+      },
+      {
+        "q": "The reaction of an alkyl halide with sodium alkoxide gives",
+        "o": [
+          "Ether",
+          "Alkene",
+          "Alcohol",
+          "Alkane"
+        ],
+        "a": "A",
+        "e": "Williamson ether synthesis."
+      },
+      {
+        "q": "The reaction of an alkyl halide with Li in dry ether gives",
+        "o": [
+          "Organolithium",
+          "Grignard reagent",
+          "Alkane",
+          "Alkene"
+        ],
+        "a": "A",
+        "e": "R-X + Li -> R-Li."
+      },
+      {
+        "q": "The reaction of an alkyl halide with Na/dry ether gives",
+        "o": [
+          "Alkane",
+          "Alkene",
+          "Alcohol",
+          "Ether"
+        ],
+        "a": "A",
+        "e": "Wurtz reaction."
+      },
+      {
+        "q": "The reaction of an alkyl halide with aq. KOH gives",
+        "o": [
+          "Alcohol",
+          "Alkene",
+          "Alkane",
+          "Ether"
+        ],
+        "a": "A",
+        "e": "Nucleophilic substitution."
+      },
+      {
+        "q": "Which of the following is a better nucleophile?",
+        "o": [
+          "I⁻",
+          "F⁻",
+          "Cl⁻",
+          "Br⁻"
+        ],
+        "a": "A",
+        "e": "I⁻ is best among halides due to larger size/polarizability."
+      },
+      {
+        "q": "Which of the following is a better leaving group?",
+        "o": [
+          "TosO⁻",
+          "F⁻",
+          "Cl⁻",
+          "OH⁻"
+        ],
+        "a": "A",
+        "e": "TosO⁻ is an excellent leaving group."
       }
     ]
   },
