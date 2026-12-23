@@ -1,4 +1,4 @@
-// Chemistry PYQ data — Ch 1–7 (Ch7 has 4 sections: A/B/C/D) + placeholders ch8–ch16
+// Chemistry PYQ data — real questions for Ch 1–8 + placeholders for ch9–ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -3138,88 +3138,525 @@ const pyqData = {
     "formulas": [
       {
         "name": "Spin-only magnetic moment",
-        "formula": "μ = √(n(n+2)) BM"
+        "formula": "μ = √(n(n+2)) B.M."
       },
       {
-        "name": "Effective atomic number",
-        "formula": "EAN = Z − oxidation state + 2 × CN"
+        "name": "Effective atomic number (EAN)",
+        "formula": "EAN = Z − ox. state + 2 × CN"
+      },
+      {
+        "name": "Molar mass / Eq. wt KMnO4 (acidic)",
+        "formula": "Eq. wt = 158 / 5 = 31.6 g/eq"
+      },
+      {
+        "name": "Eq. wt K2Cr2O7 (acidic)",
+        "formula": "Eq. wt = 294 / 6 = 49 g/eq"
       }
     ],
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] The d- and f-Block Elements — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "The element showing highest oxidation state among first transition series is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Ni",
+            "Cr",
+            "Fe",
+            "Mn"
           ],
           "a": "D",
-          "e": "Placeholder explanation for The d- and f-Block Elements — Section A Q1."
+          "e": "Mn shows highest +7 oxidation state in 3d series."
         },
         {
-          "q": "[Placeholder] The d- and f-Block Elements — Section A Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "The best way to protect iron from rusting is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "making iron cathode",
+            "putting it in saline water",
+            "both (A) and (B)",
+            "none of these"
           ],
           "a": "A",
-          "e": "Placeholder explanation for The d- and f-Block Elements — Section A Q2."
+          "e": "Cathodic protection: making iron the cathode prevents oxidation/rusting."
+        },
+        {
+          "q": "Photographic film plate has an essential ingredient of",
+          "o": [
+            "silver nitrate",
+            "silver bromide",
+            "sodium chloride",
+            "oleic acid"
+          ],
+          "a": "B",
+          "e": "AgBr is light-sensitive and used in photographic films."
+        },
+        {
+          "q": "Which of the following metals does not liberate hydrogen gas on reaction with acid?",
+          "o": [
+            "Fe",
+            "Zn",
+            "Cu",
+            "Mg"
+          ],
+          "a": "C",
+          "e": "Cu lies below hydrogen in electrochemical series, so it does not liberate H2 from dilute acids."
+        },
+        {
+          "q": "Transition elements are also known as—",
+          "o": [
+            "s-block elements",
+            "p-block elements",
+            "d-block elements",
+            "f-block elements"
+          ],
+          "a": "C",
+          "e": "Transition elements are d-block elements."
+        },
+        {
+          "q": "The general electronic configuration of transition metals is",
+          "o": [
+            "(n-1)d^5",
+            "(n-1)d^(1-10) ns^(0,1 or 2)",
+            "(n-1)d^(1-10) ns^1",
+            "None of these"
+          ],
+          "a": "B",
+          "e": "Transition metals have (n−1)d^(1-10) ns^(0,1,2) configuration."
+        },
+        {
+          "q": "The highest magnetic moment shown by the transition metal ion with the outermost electronic configuration is",
+          "o": [
+            "3d^5",
+            "3d^2",
+            "3d^7",
+            "3d^9"
+          ],
+          "a": "A",
+          "e": "3d^5 has 5 unpaired electrons -> maximum spin-only magnetic moment (√35 ≈ 5.92 BM)."
+        },
+        {
+          "q": "Oxidation number of gold metal is",
+          "o": [
+            "+1",
+            "0",
+            "-1",
+            "All of these"
+          ],
+          "a": "B",
+          "e": "In elemental free state, oxidation number of gold (Au) is 0."
+        },
+        {
+          "q": "Cinnabar is",
+          "o": [
+            "HgS",
+            "PbS",
+            "ZnS",
+            "H2S"
+          ],
+          "a": "A",
+          "e": "Cinnabar is HgS (ore of mercury)."
+        },
+        {
+          "q": "Which one of the following elements is liquid at normal temperature?",
+          "o": [
+            "Zinc",
+            "Mercury",
+            "Bromine",
+            "Both (B) and (C)"
+          ],
+          "a": "D",
+          "e": "Mercury (metal) and Bromine (non-metal) are both liquid at room temperature."
+        },
+        {
+          "q": "Which one of the following is called green vitriol ?",
+          "o": [
+            "FeSO4·7H2O",
+            "CuSO4·5H2O",
+            "CaSO4·2H2O",
+            "None of these"
+          ],
+          "a": "A",
+          "e": "FeSO4·7H2O is green vitriol."
+        },
+        {
+          "q": "Which of the following elements is found in free state in nature?",
+          "o": [
+            "Sodium",
+            "Iron",
+            "Zinc",
+            "Gold"
+          ],
+          "a": "D",
+          "e": "Gold is a noble metal found in native/free state."
+        },
+        {
+          "q": "Which one of the following is diamagnetic ion ?",
+          "o": [
+            "Co2+",
+            "Ni2+",
+            "Cu2+",
+            "Zn2+"
+          ],
+          "a": "D",
+          "e": "Zn2+ has fully filled 3d10 configuration (0 unpaired electrons) -> diamagnetic."
+        },
+        {
+          "q": "Which of the following metals on reacting with acid solution gives hydrogen gas ?",
+          "o": [
+            "Na",
+            "Cu",
+            "Al",
+            "Fe"
+          ],
+          "a": "A",
+          "e": "Na, Al and Fe all react with acids to liberate H2 gas; Cu does not."
+        },
+        {
+          "q": "The most abundant metal in the earth crust is",
+          "o": [
+            "Al",
+            "Fe",
+            "Ca",
+            "Na"
+          ],
+          "a": "A",
+          "e": "Aluminium (Al) is the most abundant metal in the earth's crust."
+        },
+        {
+          "q": "Which of the following is not an element of first row of transition series ?",
+          "o": [
+            "Fe",
+            "Cr",
+            "Mg",
+            "Ni"
+          ],
+          "a": "C",
+          "e": "Mg is an s-block alkaline earth metal, not a first-row transition element."
+        },
+        {
+          "q": "The most common oxidation state shown by 1st row of transition elements is",
+          "o": [
+            "(+ II)",
+            "(+ III)",
+            "(+ IV)",
+            "All"
+          ],
+          "a": "A",
+          "e": "+2 is the most common oxidation state shown by 3d transition elements."
+        },
+        {
+          "q": "The transition metal which shows the highest oxidation state is",
+          "o": [
+            "Mn",
+            "Pt",
+            "Fe",
+            "Ni"
+          ],
+          "a": "A",
+          "e": "Manganese shows the highest oxidation state (+7) in the first transition series."
+        },
+        {
+          "q": "The cause of variable oxidation state among transition elements is",
+          "o": [
+            "They all exist in more than one oxidation state",
+            "They all form complex compounds",
+            "The valence electrons of them are found in two different sub-shells",
+            "They all have paired sub-shells."
+          ],
+          "a": "C",
+          "e": "Unpaired electrons in ns and (n−1)d sub-shells with close energies allow variable oxidation states."
+        },
+        {
+          "q": "In which of the following is the oxidation state of Mn lowest ?",
+          "o": [
+            "MnSO4",
+            "MnO2",
+            "Mn3O4",
+            "Mn2O7"
+          ],
+          "a": "A",
+          "e": "In MnSO4, Mn is in +2 oxidation state (lowest among the given options)."
+        },
+        {
+          "q": "Which of the following is not an actinide ?",
+          "o": [
+            "Curium",
+            "Californium",
+            "Uranium",
+            "Terbium"
+          ],
+          "a": "D",
+          "e": "Terbium (Tb) is a lanthanide (4f series), not an actinide."
+        },
+        {
+          "q": "Which of the following ions is colourless ?",
+          "o": [
+            "Cu+",
+            "Co+2",
+            "Ni+2",
+            "Fe+3"
+          ],
+          "a": "A",
+          "e": "Cu+ has 3d10 configuration (no unpaired electrons, no d-d transition) -> colourless."
+        },
+        {
+          "q": "Which of the following ion is diamagnetic ?",
+          "o": [
+            "Cr3+",
+            "V2+",
+            "Sc3+",
+            "Ti3+"
+          ],
+          "a": "C",
+          "e": "Sc3+ has 3d0 configuration (empty d-subshell) -> diamagnetic."
+        },
+        {
+          "q": "Which of the following ions of transition elements is paramagnetic?",
+          "o": [
+            "Ag+",
+            "Cu2+",
+            "Zn2+",
+            "Au3+"
+          ],
+          "a": "B",
+          "e": "Cu2+ has 3d9 configuration (1 unpaired electron) -> paramagnetic."
+        },
+        {
+          "q": "Which of the following is called coinage metals?",
+          "o": [
+            "Fe, Co and Ni",
+            "Cu and Zn",
+            "Cu, Ag and Au",
+            "Au and Pt"
+          ],
+          "a": "C",
+          "e": "Cu, Ag and Au are known as coinage metals."
+        },
+        {
+          "q": "Which of the following is a member of first transition series ?",
+          "o": [
+            "Ni",
+            "Ac",
+            "Cd",
+            "Au"
+          ],
+          "a": "A",
+          "e": "Ni (Z=28) belongs to the 3d first transition series."
+        },
+        {
+          "q": "The electronic configuration of Cu2+ (Z = 29) is",
+          "o": [
+            "[18Ar]3d^8 4s^1",
+            "[18Ar]3d^7 4s^2",
+            "[18Ar]3d^9",
+            "[18Ar]3d^4 s^2 4p^1"
+          ],
+          "a": "C",
+          "e": "Cu is [Ar]3d10 4s1; losing 2 electrons gives Cu2+ = [Ar]3d9."
+        },
+        {
+          "q": "Which of the following has maximum number of unpaired electrons?",
+          "o": [
+            "Mg2+",
+            "Ti3+",
+            "V3+",
+            "Fe3+"
+          ],
+          "a": "D",
+          "e": "Fe3+ has 3d5 configuration with 5 unpaired electrons (maximum among options)."
+        },
+        {
+          "q": "The maximum oxidation state of chromium is",
+          "o": [
+            "+2",
+            "+3",
+            "+4",
+            "+6"
+          ],
+          "a": "D",
+          "e": "Chromium shows a maximum oxidation state of +6 (e.g., Cr2O7^2-)."
+        },
+        {
+          "q": "The number of unpaired electrons in Cu2+ ion (Z = 29) is",
+          "o": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "a": "B",
+          "e": "Cu2+ is [Ar]3d9 -> 1 unpaired electron."
+        },
+        {
+          "q": "Elements of which atomic numbers belong to 3d transition series?",
+          "o": [
+            "22 to 30",
+            "21 to 30",
+            "21 to 31",
+            "21 to 29"
+          ],
+          "a": "B",
+          "e": "3d series spans atomic numbers 21 (Sc) to 30 (Zn)."
+        },
+        {
+          "q": "The electronic configuration of copper (Z = 29) is",
+          "o": [
+            "[Ar]3d^9 4s^2",
+            "[Ar]3d^10 4s^1",
+            "[Ar]3d^8 4s^2",
+            "[Ar]3d^10 4s^2"
+          ],
+          "a": "B",
+          "e": "Cu has exceptional configuration [Ar]3d10 4s1 due to extra stability of fully filled d-orbital."
+        },
+        {
+          "q": "Which of the following compounds can be coloured ?",
+          "o": [
+            "Ag2SO4",
+            "CuF2",
+            "Cu2Cl2",
+            "MgF2"
+          ],
+          "a": "B",
+          "e": "CuF2 contains Cu2+ (d9, 1 unpaired e-) -> coloured due to d-d transition."
+        },
+        {
+          "q": "If the electronic configuration of a transition element in its +3 oxidation state is [Ar]3d^4, then its atomic number would be",
+          "o": [
+            "25",
+            "26",
+            "22",
+            "19"
+          ],
+          "a": "A",
+          "e": "Neutral atom has 3 more electrons: [Ar]3d5 4s2 -> total 25 (Mn)."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] The d- and f-Block Elements — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Copper sulphate solution on treatment with excess of KI gives whitish precipitate. The precipitate is—",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "A",
-          "e": "Placeholder explanation for The d- and f-Block Elements — Section B Q1."
-        },
-        {
-          "q": "[Placeholder] The d- and f-Block Elements — Section B Q2: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "CuI2",
+            "Cu2I2",
+            "Cu2SO4",
+            "I2"
           ],
           "a": "B",
-          "e": "Placeholder explanation for The d- and f-Block Elements — Section B Q2."
+          "e": "2CuSO4 + 4KI -> Cu2I2 (white ppt) + 2K2SO4 + I2 (brown solution)."
+        },
+        {
+          "q": "Statement I: To a solution of Potassium chromate, if a strong acid is added, it changes its colour from yellow to orange. Statement II: The colour change is due to the change in oxidation state of potassium chromate.",
+          "o": [
+            "Both the statements are true and Statement II is the correct explanation of Statement I.",
+            "Both the statements are true, but Statement II is not the correct explanation of Statement I.",
+            "Statement I is true, but Statement II is false.",
+            "Statement I is false, but Statement II is true."
+          ],
+          "a": "C",
+          "e": "CrO4^2- (yellow) converts to Cr2O7^2- (orange) on acidification; Cr stays in +6 oxidation state, so Statement II is false."
+        },
+        {
+          "q": "Statement I: Zn++ is diamagnetic. Statement II: The electrons are lost from 4s-orbital to form Zn++.",
+          "o": [
+            "Both the statements are true and Statement II is the correct explanation of Statement I.",
+            "Both the statements are true, but Statement II is not the correct explanation of Statement I.",
+            "Statement I is true, but Statement II is false.",
+            "Statement I is false, but Statement II is true."
+          ],
+          "a": "A",
+          "e": "Zn2+ is [Ar]3d10 (diamagnetic); electrons are lost from 4s orbital, leaving filled 3d10."
+        },
+        {
+          "q": "Passage: An orange solid (A) on heating gave a green residue (B), a colourless gas (C) and water vapour. The gas (C) on passing over heated Mg gave white solid (D) which on reaction with water gave a gas (E). The gas (E) forms white fumes with HCl. An orange solid (A) is",
+          "o": [
+            "Sodium dichromate",
+            "Potassium dichromate",
+            "Potassium chromate",
+            "Ammonium dichromate"
+          ],
+          "a": "D",
+          "e": "(NH4)2Cr2O7 on heating decomposes to green Cr2O3, N2 gas and H2O."
+        },
+        {
+          "q": "In the above passage, the green residue (B) has the formula",
+          "o": [
+            "Cr2O3",
+            "CrO2",
+            "CrO3",
+            "CrO5"
+          ],
+          "a": "A",
+          "e": "Green residue is Cr2O3 (chromium(III) oxide)."
+        },
+        {
+          "q": "In the above passage, the white solid (D) formed is",
+          "o": [
+            "NH4Cl",
+            "Mg3N2",
+            "NH4OH",
+            "(NH4)2OH3"
+          ],
+          "a": "B",
+          "e": "N2 + 3Mg -> Mg3N2 (white solid), which hydrolyses to give NH3."
         }
       ]
     },
     "sectionC": {
       "questions": [
         {
-          "q": "[Placeholder] The d- and f-Block Elements — Section C Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "In which of the following elements 4f energy level is gradually filled?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Lanthanides",
+            "Actinides",
+            "Transition metals",
+            "Coinage metals"
           ],
-          "a": "B",
-          "e": "Placeholder explanation for The d- and f-Block Elements — Section C Q1."
+          "a": "A",
+          "e": "In lanthanides (4f series), the 4f subshell is progressively filled."
         },
         {
-          "q": "[Placeholder] The d- and f-Block Elements — Section C Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Which of the following ions is diamagnetic?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Cr2+",
+            "V2+",
+            "Sc3+",
+            "Ti3+"
           ],
           "a": "C",
-          "e": "Placeholder explanation for The d- and f-Block Elements — Section C Q2."
+          "e": "Sc3+ (3d0) has no unpaired electrons -> diamagnetic."
+        },
+        {
+          "q": "Lutetium (Lu) is?",
+          "o": [
+            "a transition element",
+            "a lanthanide",
+            "an actinide",
+            "a p-block element"
+          ],
+          "a": "B",
+          "e": "Lutetium (Z=71) is the last lanthanide (4f14 5d1 6s2)."
+        },
+        {
+          "q": "Which of the following is the electronic configuration of Lanthanide elements?",
+          "o": [
+            "(n-2)f^(1-14) (n-1)s^2 p^6 d^(0,1) ns^2",
+            "(n-2)f^(0-14) (n-1)d^(0,10) ns^2",
+            "(n-2)f^(0-14) (n-1)d^(0,1) ns^2",
+            "(n-2)d^(0,1) (n-1)f^(0-14) ns^1"
+          ],
+          "a": "A",
+          "e": "Lanthanides have general configuration [Xe] 4f^(1-14) 5d^(0-1) 6s^2."
+        },
+        {
+          "q": "The most common oxidation state of lanthanide elements is",
+          "o": [
+            "+2",
+            "+3",
+            "+4",
+            "0"
+          ],
+          "a": "B",
+          "e": "+3 is the most common and stable oxidation state of lanthanides."
         }
       ]
     }
