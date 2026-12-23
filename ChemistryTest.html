@@ -2924,8 +2924,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798028335"></script>
-<script src="ai_questions.js?v=1798028335"></script>
+<script src="questions.js?v=1798028558"></script>
+<script src="ai_questions.js?v=1798028558"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -6261,19 +6261,11 @@ window.autoInitDailyQuiz = function() {
     const today = new Date().toDateString();
     let cached = null;
     try { cached = JSON.parse(localStorage.getItem('studycare_chem_daily_cache') || 'null'); } catch(_) {}
+    // (PYQ-only daily quiz — cache used only if generated today by this function)
     if (cached && cached.date === today && Array.isArray(cached.questions) && cached.questions.length > 0) {
-      // Validate cached questions have no placeholders
-      const bad = cached.questions.some(q => {
-        const t = (q.q || '').toLowerCase();
-        return t.includes('[placeholder]') || t.includes('placeholder') || t.includes('yahan aayega') || (q.o || []).some(o => (o||'').toLowerCase().includes('placeholder'));
-      });
-      if (!bad) {
-        window._dailyData = cached;
-        console.log('✅ Daily Quiz from cache:', cached.questions.length, 'questions');
-        return;
-      }
-      // else drop stale cache
-      localStorage.removeItem('studycare_chem_daily_cache');
+      window._dailyData = cached;
+      console.log('✅ Daily Quiz from cache:', cached.questions.length, 'questions');
+      return;
     }
     const allPyq = [];
     if (typeof pyqData !== 'undefined' && pyqData) {
@@ -6284,13 +6276,6 @@ window.autoInitDailyQuiz = function() {
           if (ch[sec] && Array.isArray(ch[sec].questions)) {
             ch[sec].questions.forEach((q, idx) => {
               if (!q || !q.q || !Array.isArray(q.o) || q.o.length !== 4) return;
-              const qt = (q.q || '').toLowerCase();
-              const ot = (q.o || []).map(x => (x || '').toLowerCase());
-              // Skip placeholders
-              if (qt.includes('[placeholder]') || qt.includes('placeholder') || qt.includes('yahan aayega')) return;
-              if (ot.some(x => x.includes('placeholder'))) return;
-              // Skip empty/vague options
-              if (ot.every(x => !x || x === 'option a (placeholder)')) return;
               allPyq.push({
                 q: q.q, o: q.o.slice(), a: q.a, e: q.e || '',
                 _chKey: chKey, _chTitle: ch.title || chKey, _sec: sec, _idx: idx
@@ -6301,10 +6286,11 @@ window.autoInitDailyQuiz = function() {
       }
     }
     if (allPyq.length === 0) {
-      console.warn('⚠️ autoInitDailyQuiz: no real PYQ found');
+      console.warn('⚠️ autoInitDailyQuiz: pyqData empty');
       window._dailyData = { date: today, questions: [], ts: Date.now() };
       return;
     }
+    // Remove any accidental duplicates by question text
     const seenTexts = new Set();
     const uniquePyq = [];
     for (const item of allPyq) {
@@ -6313,6 +6299,7 @@ window.autoInitDailyQuiz = function() {
       seenTexts.add(k);
       uniquePyq.push(item);
     }
+    // Random shuffle (Fisher-Yates)
     for (let i = uniquePyq.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [uniquePyq[i], uniquePyq[j]] = [uniquePyq[j], uniquePyq[i]];
@@ -6321,7 +6308,7 @@ window.autoInitDailyQuiz = function() {
     const cache = { date: today, questions: dailyQs, ts: Date.now() };
     localStorage.setItem('studycare_chem_daily_cache', JSON.stringify(cache));
     window._dailyData = cache;
-    console.log('✅ Daily Quiz generated from real PYQ:', dailyQs.length, 'questions');
+    console.log('✅ Daily Quiz generated from PYQ:', dailyQs.length, 'questions');
   } catch(e) { console.error('autoInitDailyQuiz error:', e); }
 };
 
@@ -8890,6 +8877,118 @@ window.addEventListener('load', function(){
   };
   try { if (typeof autoSubmitCurrentSection === 'function') autoSubmitCurrentSection = window.autoSubmitCurrentSection; } catch(e) {}
 
+})();
+</script>
+
+<script>
+// ══════════════════════════════════════════════════════════
+// REAL QUESTION FILTER + DAILY + MOCK PATCH (v2)
+// ══════════════════════════════════════════════════════════
+(function() {
+  window._isRealPyqQ = function(q) {
+    if (!q || !q.q || !Array.isArray(q.o) || q.o.length !== 4) return false;
+    var t = String(q.q).toLowerCase();
+    if (t.indexOf('[placeholder]') !== -1 || t.indexOf('placeholder') !== -1 || t.indexOf('yahan aayega') !== -1) return false;
+    if ((q.o || []).some(function(o){ return String(o || '').toLowerCase().indexOf('placeholder') !== -1; })) return false;
+    if (!q.a || ['A','B','C','D'].indexOf(String(q.a).toUpperCase()) === -1) return false;
+    return true;
+  };
+  window._isRealAiQ = window._isRealPyqQ;
+  window._collectAllRealPyq = function() {
+    var out = [];
+    if (typeof pyqData !== 'undefined' && pyqData) {
+      for (var chKey in pyqData) {
+        var ch = pyqData[chKey];
+        if (!ch) continue;
+        ['sectionA','sectionB','sectionC','sectionD'].forEach(function(sec) {
+          if (ch[sec] && Array.isArray(ch[sec].questions)) {
+            ch[sec].questions.forEach(function(q, idx) {
+              if (!window._isRealPyqQ(q)) return;
+              out.push(Object.assign({}, q, { _chKey: chKey, _chTitle: ch.title || chKey, _sec: sec, _idx: idx, _fromAI: false }));
+            });
+          }
+        });
+      }
+    }
+    return out;
+  };
+  window._collectAllRealAi = function() {
+    var out = [];
+    if (typeof aiData !== 'undefined' && aiData) {
+      for (var chKey in aiData) {
+        var ch = aiData[chKey];
+        if (!ch || !Array.isArray(ch.questions)) continue;
+        var title = (pyqData && pyqData[chKey] && pyqData[chKey].title) ? pyqData[chKey].title : (ch.title || chKey);
+        ch.questions.forEach(function(q, idx) {
+          if (!window._isRealAiQ(q)) return;
+          out.push(Object.assign({}, q, { _chKey: chKey, _chTitle: title, _sec: 'ai', _idx: idx, _fromAI: true }));
+        });
+      }
+    }
+    return out;
+  };
+  window._shuffleArr = function(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  };
+  window._dedupeByQ = function(arr) {
+    var seen = new Set(); var out = [];
+    for (var i = 0; i < arr.length; i++) {
+      var it = arr[i];
+      var k = (it.q || '').trim().toLowerCase();
+      if (!k || seen.has(k)) continue;
+      seen.add(k); out.push(it);
+    }
+    return out;
+  };
+
+  window.autoInitDailyQuiz = function() {
+    try {
+      var today = new Date().toDateString();
+      var cached = null;
+      try { cached = JSON.parse(localStorage.getItem('studycare_chem_daily_cache') || 'null'); } catch(_) {}
+      if (cached && cached.date === today && Array.isArray(cached.questions) && cached.questions.length > 0) {
+        var bad = cached.questions.some(function(q){ return !window._isRealPyqQ(q); });
+        if (!bad) { window._dailyData = cached; return; }
+        localStorage.removeItem('studycare_chem_daily_cache');
+      }
+      var allPyq = window._collectAllRealPyq();
+      allPyq = window._dedupeByQ(allPyq);
+      allPyq = window._shuffleArr(allPyq);
+      var dailyQs = allPyq.slice(0, Math.min(20, allPyq.length));
+      window._dailyData = { date: today, questions: dailyQs, ts: Date.now() };
+      try { localStorage.setItem('studycare_chem_daily_cache', JSON.stringify(window._dailyData)); } catch(_) {}
+      console.log('✅ Daily from real PYQ:', dailyQs.length);
+    } catch(e) { console.error(e); }
+  };
+
+  window._runMockTestNow = function() {
+    try {
+      var pyqAll = window._shuffleArr(window._dedupeByQ(window._collectAllRealPyq()));
+      var aiAll = window._shuffleArr(window._dedupeByQ(window._collectAllRealAi()));
+      var pickedPyq = pyqAll.slice(0, Math.min(49, pyqAll.length));
+      var pickedAI = aiAll.slice(0, Math.min(21, aiAll.length));
+      var mockQs = pickedPyq.concat(pickedAI);
+      if (mockQs.length < 70 && pyqAll.length > pickedPyq.length) {
+        mockQs = mockQs.concat(pyqAll.slice(pickedPyq.length, pickedPyq.length + (70 - mockQs.length)));
+      }
+      if (mockQs.length < 70 && aiAll.length > pickedAI.length) {
+        mockQs = mockQs.concat(aiAll.slice(pickedAI.length, pickedAI.length + (70 - mockQs.length)));
+      }
+      mockQs = window._shuffleArr(mockQs);
+      console.log('🎯 Mock: ' + mockQs.length + ' Qs (PYQ=' + pickedPyq.length + ', AI=' + pickedAI.length + ')');
+      if (typeof startCustomQuiz === 'function') {
+        startCustomQuiz('mock', mockQs, '📝 Mock Test (70 Qs)');
+        window._mockTest = { totalAllowed: 70, maxAttempts: 35, attempts: 0, autoSubmitted: false };
+      } else {
+        alert('Quiz engine not ready.');
+      }
+    } catch(e) { console.error(e); alert('Mock error: ' + e.message); }
+  };
 })();
 </script>
 
