@@ -5,7 +5,7 @@
 (function(){
   window.__studycareErrors = [];
   var DEBUG_KEY = 'studycare_chem_debug';
-  function isDebugOn(){ try { return localStorage.getItem(DEBUG_KEY) === '1'; } catch(_) { return false; } }
+  function isDebugOn(){ return false; } catch(_) { return false; } }
 
   function paintErrBox(){
     if (!isDebugOn()) return;
@@ -33,48 +33,9 @@
     logErr('Promise: ' + (e.reason && e.reason.message ? e.reason.message : e.reason));
   });
 
-  function showDebugModal(){
-    var info = [
-      'openAICoach: ' + typeof window.openAICoach,
-      'startDailyQuiz: ' + typeof window.startDailyQuiz,
-      'startCustomQuiz: ' + typeof window.startCustomQuiz,
-      'startMockTest: ' + typeof window.startMockTest,
-      'dailyData: ' + (window._dailyData && window._dailyData.questions ? window._dailyData.questions.length + ' Qs' : 'NONE'),
-      'pyqData: ' + (typeof pyqData !== 'undefined' ? Object.keys(pyqData).length + ' chapters' : 'MISSING'),
-      'aiData: ' + (typeof aiData !== 'undefined' ? 'loaded' : 'MISSING'),
-      'Errors: ' + (window.__studycareErrors.length ? '\n  - ' + window.__studycareErrors.join('\n  - ') : 'NONE')
-    ].join('\n');
-    var b = document.getElementById('sc-debug-modal');
-    if (b) b.remove();
-    b = document.createElement('div');
-    b.id = 'sc-debug-modal';
-    b.style.cssText = 'position:fixed;inset:12px;z-index:2147483647;background:#0f172a;color:#e2e8f0;padding:14px;border-radius:14px;font:12px/1.5 monospace;white-space:pre-wrap;overflow:auto;border:2px solid #10b981;';
-    b.textContent = '🔍 STUDYCARE DEBUG\n\n' + info + '\n\n(tap anywhere to close)';
-    b.onclick = function(){ b.remove(); };
-    document.body.appendChild(b);
-  }
+  function showDebugModal(){ return; }
 
-  function buildDebugButtons(){
-    if (!isDebugOn()) return;
-    if (document.getElementById('sc-debug-section')) return;
-    var host = document.getElementById('history-extras-wrap') || document.getElementById('start-screen') || document.body;
-    var wrap = document.createElement('div');
-    wrap.id = 'sc-debug-section';
-    wrap.style.cssText = 'text-align:center;margin-top:10px;margin-bottom:8px;display:flex;justify-content:center;gap:8px;flex-wrap:wrap;';
-    var btn = document.createElement('button');
-    btn.id = 'sc-debug-btn';
-    btn.innerHTML = '🐞 DEBUG';
-    btn.style.cssText = 'background:#111827;color:#facc15;border:2px solid #facc15;border-radius:12px;padding:8px 14px;font-weight:900;font-size:12px;box-shadow:0 4px 12px rgba(0,0,0,.35);';
-    btn.onclick = showDebugModal;
-    wrap.appendChild(btn);
-    var hc = document.createElement('button');
-    hc.id = 'health-check-btn';
-    hc.innerHTML = '🔍 Health Check';
-    hc.style.cssText = 'background:#0f172a;color:#7dd3fc;border:2px solid #38bdf8;border-radius:12px;padding:8px 14px;font-weight:900;font-size:12px;box-shadow:0 4px 12px rgba(0,0,0,.35);';
-    hc.onclick = function(){ if (typeof window._runHealthCheck === 'function') window._runHealthCheck(); };
-    wrap.appendChild(hc);
-    host.appendChild(wrap);
-  }
+  function buildDebugButtons(){ return; }
 
   function removeDebugUI(){
     var sec = document.getElementById('sc-debug-section'); if (sec) sec.remove();
@@ -2965,8 +2926,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798032038"></script>
-<script src="ai_questions.js?v=1798032038"></script>
+<script src="questions.js?v=1798032088"></script>
+<script src="ai_questions.js?v=1798032088"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
