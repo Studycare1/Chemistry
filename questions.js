@@ -1,4 +1,4 @@
-// Chemistry PYQ data — real questions for Ch 1–6 + placeholders for ch7–ch16
+// Chemistry PYQ data — real questions for Ch 1–7 (Ch7 has Section A/B/C/D) + placeholders for ch8–ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -2294,6 +2294,9 @@ const pyqData = {
           "e": "Placeholder explanation for The p-Block Elements — Section C Q2."
         }
       ]
+    },
+    "sectionD": {
+      "questions": []
     }
   },
   "ch8": {
