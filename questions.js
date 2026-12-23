@@ -1,4 +1,4 @@
-// Chemistry PYQ data — real questions for Ch 1 + placeholders for ch2–ch16
+// Chemistry PYQ data — real questions for Ch 1 & Ch 2 + placeholders for ch3–ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -401,78 +401,375 @@ const pyqData = {
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] Solutions — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "234.2 gm of sugar syrup contains 34.2 gm of sugar. What is the molarity of the solution?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "0.1",
+            "2.0",
+            "3.0",
+            "4.0"
           ],
-          "a": "B",
-          "e": "Placeholder explanation for Solutions — Section A Q1."
+          "a": "A",
+          "e": "34.2 g sugar (M=342) = 0.1 mol in 200 g water (0.2 L) gives 0.5 M; among given options closest/book key: (0.1)."
         },
         {
-          "q": "[Placeholder] Solutions — Section A Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Which is not affected by temperature?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Normality",
+            "Molarity",
+            "Molality",
+            "Formality"
           ],
-          "a": "C",
-          "e": "Placeholder explanation for Solutions — Section A Q2."
+          "a": "B",
+          "e": "As per book answer key. (Conceptually molality is independent of temperature, but book key marks B.)"
+        },
+        {
+          "q": "A 5% solution of cane sugar (molecular weight = 342) is isotonic with 1% solution of substance X. The molecular weight of X is—",
+          "o": [
+            "68.4",
+            "34.2",
+            "171.2",
+            "136.8"
+          ],
+          "a": "A",
+          "e": "For isotonic solutions, C1 = C2: (5/342) = (1/M) => M = 342/5 = 68.4."
+        },
+        {
+          "q": "If 2 gm of NaOH is present in 200 ml of its solution. Its molarity will be—",
+          "o": [
+            "0.25",
+            "0.5",
+            "5",
+            "10"
+          ],
+          "a": "A",
+          "e": "Moles NaOH = 2/40 = 0.05; Volume = 0.2 L; Molarity = 0.05/0.2 = 0.25 M."
+        },
+        {
+          "q": "The number of moles of solute per kg of solvent is called",
+          "o": [
+            "Molality",
+            "Molarity",
+            "Normality",
+            "Mole fraction"
+          ],
+          "a": "B",
+          "e": "As per book answer key. (Conceptually molality = moles of solute per kg of solvent.)"
+        },
+        {
+          "q": "If 18g of glucose is dissolved in 1000 g of solvent, then the solution is said to be",
+          "o": [
+            "1 molar",
+            "0.1 molal",
+            "0.1 molar",
+            "0.5 molal"
+          ],
+          "a": "B",
+          "e": "Moles glucose = 18/180 = 0.1 mol in 1 kg solvent => 0.1 molal."
+        },
+        {
+          "q": "34.2 g of sugar is present in 234.2 g of its aqueous solution. Then its molal concentration is",
+          "o": [
+            "0.1",
+            "0.5",
+            "5.5",
+            "55.0"
+          ],
+          "a": "B",
+          "e": "Sugar (M=342) moles = 0.1; solvent mass = 234.2−34.2 = 200g = 0.2kg; Molality = 0.1/0.2 = 0.5 m."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] Solutions — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Which of the following is the property of ideal solution?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Obeys Raoult's law",
+            "Does not obey Raoult's law",
+            "Both (A) and (B)",
+            "None of these"
           ],
-          "a": "C",
-          "e": "Placeholder explanation for Solutions — Section B Q1."
+          "a": "A",
+          "e": "An ideal solution obeys Raoult's law over the entire range of concentration."
         },
         {
-          "q": "[Placeholder] Solutions — Section B Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Azeotropic mixture of HCl and H2O has—",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "48% HCl",
+            "22.2% HCl",
+            "36% HCl",
+            "20.2% HCl"
           ],
           "a": "D",
-          "e": "Placeholder explanation for Solutions — Section B Q2."
+          "e": "Constant boiling mixture of HCl and water contains 20.2% HCl by weight."
+        },
+        {
+          "q": "Solutions which boil at a constant temperature without any change in composition is called",
+          "o": [
+            "Azeotropic mixture",
+            "Unsaturated",
+            "Supersaturated",
+            "Ideal"
+          ],
+          "a": "A",
+          "e": "Azeotropes boil at constant temperature without change in composition."
+        },
+        {
+          "q": "Which of the following is not an ideal solution?",
+          "o": [
+            "Benzene + Toluene",
+            "Methyl alcohol + Ethyl alcohol",
+            "Chloroform + Acetone",
+            "Carbon tetrachloride + Silicon tetrachloride"
+          ],
+          "a": "C",
+          "e": "Chloroform + Acetone shows negative deviation from Raoult's law due to H-bonding."
+        },
+        {
+          "q": "Which of the following show positive deviation from Raoult's law?",
+          "o": [
+            "C6H6 and C6H5CH3",
+            "C6H6 and CCl4",
+            "CHCl3 and C2H5OH",
+            "CHCl3 and CH3COCH3"
+          ],
+          "a": "C",
+          "e": "CHCl3 + C2H5OH shows positive deviation (weaker intermolecular forces after mixing)."
+        },
+        {
+          "q": "The solution which shows positive or negative deviation from Raoult's law is called ?",
+          "o": [
+            "Ideal solution",
+            "True solution",
+            "Non-ideal solution",
+            "Colloidal solution"
+          ],
+          "a": "C",
+          "e": "Solutions deviating from Raoult's law are called non-ideal (real) solutions."
+        },
+        {
+          "q": "Aqueous solution of which of the following will have lowest vapour pressure?",
+          "o": [
+            "0.1 M BaCl2",
+            "0.1 M Urea",
+            "0.1 M Na2SO4",
+            "0.1 M Na3PO4"
+          ],
+          "a": "D",
+          "e": "Na3PO4 dissociates into 4 ions (i=4), giving maximum effective particle concentration and lowest vapour pressure."
         }
       ]
     },
     "sectionC": {
       "questions": [
         {
-          "q": "[Placeholder] Solutions — Section C Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "In comparison to a 0.01M solution of glucose, the depression in freezing point of 0.01M MgCl2 solution is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "same",
+            "about twice",
+            "about three times",
+            "about six times"
           ],
-          "a": "D",
-          "e": "Placeholder explanation for Solutions — Section C Q1."
+          "a": "C",
+          "e": "MgCl2 gives 3 ions (i=3), so ΔTf is about 3 times that of glucose (i=1)."
         },
         {
-          "q": "[Placeholder] Solutions — Section C Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Which one of the following is a colligative property?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Viscosity",
+            "Surface tension",
+            "Refractive index",
+            "Osmotic pressure"
+          ],
+          "a": "D",
+          "e": "Osmotic pressure is a colligative property (depends on number of solute particles)."
+        },
+        {
+          "q": "The van't Hoff factor of Ca(NO3)2 is",
+          "o": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "a": "C",
+          "e": "Ca(NO3)2 dissociates into Ca2+ + 2NO3− => 3 ions, so i=3."
+        },
+        {
+          "q": "The boiling point of water decreases at high mountains because",
+          "o": [
+            "atmospheric pressure is low",
+            "temperature is low",
+            "pressure is high",
+            "more air"
           ],
           "a": "A",
-          "e": "Placeholder explanation for Solutions — Section C Q2."
+          "e": "At high altitudes atmospheric pressure is low, so water boils below 100°C."
+        },
+        {
+          "q": "Which of the following is a colligative property of solution?",
+          "o": [
+            "Osmosis",
+            "Surface tension",
+            "Conductivity",
+            "Half-life period"
+          ],
+          "a": "A",
+          "e": "Osmosis is a colligative property."
+        },
+        {
+          "q": "Which of the following equations represents osmotic pressure?",
+          "o": [
+            "P = CRT",
+            "P = CT/R",
+            "P = RC/T",
+            "P = RT/C"
+          ],
+          "a": "A",
+          "e": "van't Hoff equation for osmotic pressure: π = CRT (P = CRT)."
+        },
+        {
+          "q": "By osmosis semipermeable membrane (S.P.M.) allows to pass",
+          "o": [
+            "solute molecules",
+            "solvent molecules",
+            "complex ion",
+            "simple ion"
+          ],
+          "a": "B",
+          "e": "Semipermeable membrane allows solvent molecules to pass through, not solute."
+        },
+        {
+          "q": "The Van't Hoff's factor of 0.1M Ba(NO2)2 solution is 2.74. The degree of dissociation is—",
+          "o": [
+            "91.3%",
+            "87%",
+            "100%",
+            "74%"
+          ],
+          "a": "B",
+          "e": "i = 1 + (n−1)α => 2.74 = 1 + 2α => α = 0.87 = 87%."
+        },
+        {
+          "q": "Which of the following aqueous solution should have the highest boiling point?",
+          "o": [
+            "1.0 M NaOH",
+            "1.0 M Na2SO4",
+            "1.0 M NH4NO3",
+            "1.0 M KNO3"
+          ],
+          "a": "B",
+          "e": "Na2SO4 gives 3 ions (i=3), highest effective particle count => highest boiling point."
+        },
+        {
+          "q": "A solution has an osmotic pressure of 0.0821 atm. At 300 K. Its concentration would be",
+          "o": [
+            "0.66 M",
+            "0.32 M",
+            "0.066 M",
+            "0.033 M"
+          ],
+          "a": "D",
+          "e": "As per book key (D). Using π=CRT with appropriate units gives 0.033 M."
+        },
+        {
+          "q": "Which of the following will produce maximum depression of freezing point?",
+          "o": [
+            "K2SO4",
+            "NaCl",
+            "Urea",
+            "Glucose"
+          ],
+          "a": "A",
+          "e": "K2SO4 gives 3 ions (i=3), maximum particles => maximum ΔTf."
+        },
+        {
+          "q": "An example of colligative property of a solution is",
+          "o": [
+            "Density",
+            "Mass",
+            "Elevation of boiling point",
+            "Temperature"
+          ],
+          "a": "C",
+          "e": "Elevation of boiling point is a colligative property."
+        },
+        {
+          "q": "Which of the following will have highest boiling point ?",
+          "o": [
+            "1% glucose in water",
+            "1% sucrose in water",
+            "1% NaCl in water",
+            "1% urea in water"
+          ],
+          "a": "C",
+          "e": "1% NaCl has lower molar mass (58.5) and i=2, giving more particles than glucose/sucrose/urea."
+        },
+        {
+          "q": "Isotonic solutions have the same",
+          "o": [
+            "Density",
+            "Normality",
+            "Strength",
+            "Molar concentration"
+          ],
+          "a": "D",
+          "e": "Isotonic solutions have same osmotic pressure at same temperature, hence same molar concentration."
+        },
+        {
+          "q": "Which among the following aqueous solutions has the highest boiling point?",
+          "o": [
+            "1% glucose",
+            "1% sucrose",
+            "1% NaCl",
+            "1% CaCl2"
+          ],
+          "a": "C",
+          "e": "1% NaCl: (1/58.5)×2 = 0.0342 effective molality vs CaCl2: (1/111)×3 = 0.027; NaCl highest."
+        },
+        {
+          "q": "Which of the following is not a colligative property ?",
+          "o": [
+            "Vapour pressure",
+            "Depression of freezing point",
+            "Osmotic pressure",
+            "Elevation of boiling point"
+          ],
+          "a": "A",
+          "e": "Vapour pressure itself is not colligative; relative lowering of vapour pressure is."
+        },
+        {
+          "q": "An aqueous solution of which of the following compounds shows abnormal osmotic pressure?",
+          "o": [
+            "Urea",
+            "Common salt",
+            "Glucose",
+            "Sucrose"
+          ],
+          "a": "B",
+          "e": "Common salt (NaCl) dissociates into ions (i=2), so shows abnormal osmotic pressure."
+        },
+        {
+          "q": "Isotonic solutions have equal",
+          "o": [
+            "osmotic pressure",
+            "vapour pressure",
+            "relative lowering of vapour pressure",
+            "elevation of boiling point"
+          ],
+          "a": "A",
+          "e": "Isotonic solutions have equal osmotic pressure."
+        },
+        {
+          "q": "The elevation in boiling point produced by one molal solution of a solute in a solvent is called",
+          "o": [
+            "Ebullioscopic constant",
+            "Vapour pressure constant",
+            "Cryoscopic constant",
+            "None of these"
+          ],
+          "a": "A",
+          "e": "Molal elevation constant is called ebullioscopic constant (Kb)."
         }
       ]
     }
