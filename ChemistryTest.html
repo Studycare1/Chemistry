@@ -15,12 +15,12 @@
     logErr('Promise: ' + (e.reason && e.reason.message ? e.reason.message : e.reason));
   });
 
-  function showDebugModal(){ return; });
+  function showDebugModal(){ return; }
   }
 
   function init(){
     bindHeroToggle();
-    setTimeout(function(){ bindHeroToggle(); /*/*/*/*buildDebugButtons();*/*/*/*/ }, 1200);
+    setTimeout(function(){ bindHeroToggle(); /*/*/*/*/*buildDebugButtons();*/*/*/*/*/ }, 1200);
     setTimeout(buildDebugButtons, 2500);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
@@ -2882,8 +2882,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798035817"></script>
-<script src="ai_questions.js?v=1798035817"></script>
+<script src="questions.js?v=1798035939"></script>
+<script src="ai_questions.js?v=1798035939"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -9387,8 +9387,7 @@ window.addEventListener('load', function(){
 </style>
 
 <button id="sc-dbg-fab" title="Debug info">🐞</button>
-<div id="sc-dbg-panel">
-  <div class="dbg-head"><span>🔍 DEBUG INFO</span><button class="dbg-close" onclick="document.getElementById('sc-dbg-panel').style.display='none'">✕</button></div>
+
   <div id="sc-dbg-content">Loading...</div>
 </div>
 
