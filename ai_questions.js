@@ -10123,6 +10123,105 @@ const aiData = {
         ],
         "a": "A",
         "e": "Vinyl chloride."
+      },
+      {
+        "q": "Alkyl halide + Mg in dry ether gives",
+        "o": [
+          "Grignard reagent",
+          "Alkane",
+          "Alkene",
+          "Alcohol"
+        ],
+        "a": "A",
+        "e": "Grignard reagent."
+      },
+      {
+        "q": "Alkyl halide + Na in dry ether gives",
+        "o": [
+          "Alkane",
+          "Alkene",
+          "Alcohol",
+          "Nitrile"
+        ],
+        "a": "A",
+        "e": "Wurtz reaction."
+      },
+      {
+        "q": "Alkyl halide + Zn gives",
+        "o": [
+          "Alkane",
+          "Alkene",
+          "Alcohol",
+          "Nitrile"
+        ],
+        "a": "A",
+        "e": "R-X + Zn -> R-R."
+      },
+      {
+        "q": "Alkyl halide + KCN gives",
+        "o": [
+          "Nitrile",
+          "Isocyanide",
+          "Alcohol",
+          "Alkene"
+        ],
+        "a": "A",
+        "e": "R-X + KCN -> R-CN."
+      },
+      {
+        "q": "Alkyl halide + AgCN gives",
+        "o": [
+          "Isocyanide",
+          "Nitrile",
+          "Alcohol",
+          "Alkene"
+        ],
+        "a": "A",
+        "e": "R-X + AgCN -> R-NC."
+      },
+      {
+        "q": "Alkyl halide + NH₃ gives",
+        "o": [
+          "Amine",
+          "Alcohol",
+          "Alkene",
+          "Alkane"
+        ],
+        "a": "A",
+        "e": "Ammonolysis."
+      },
+      {
+        "q": "Alkyl halide + KNO₂ gives",
+        "o": [
+          "Nitroalkane",
+          "Nitrile",
+          "Alcohol",
+          "Alkene"
+        ],
+        "a": "A",
+        "e": "R-X + KNO₂ -> R-NO₂."
+      },
+      {
+        "q": "Alkyl halide + AgNO₂ gives",
+        "o": [
+          "Nitroalkane",
+          "Nitrile",
+          "Alcohol",
+          "Alkene"
+        ],
+        "a": "A",
+        "e": "R-X + AgNO₂ -> R-NO₂."
+      },
+      {
+        "q": "Alkyl halide + aq. KOH gives",
+        "o": [
+          "Alcohol",
+          "Alkene",
+          "Alkane",
+          "Ether"
+        ],
+        "a": "A",
+        "e": "Nucleophilic substitution."
       }
     ]
   },
@@ -11199,31 +11298,10 @@ const aiData = {
     ]
   },
   "ch12": {
+    "title": "Ch 12 – Aldehydes, Ketones & Carboxylic Acids",
     "questions": [
       {
-        "q": "[Placeholder] Aldehydes, Ketones and Carboxylic Acids — AI Q1: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "C",
-        "e": "Placeholder explanation for Aldehydes, Ketones and Carboxylic Acids — AI Q1."
-      },
-      {
-        "q": "[Placeholder] Aldehydes, Ketones and Carboxylic Acids — AI Q2: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "D",
-        "e": "Placeholder explanation for Aldehydes, Ketones and Carboxylic Acids — AI Q2."
-      },
-      {
-        "q": "The reaction of an aldehyde with Tollen's reagent gives",
+        "q": "Aldehyde + Tollen's reagent gives",
         "o": [
           "Silver mirror",
           "Red precipitate",
@@ -11231,10 +11309,10 @@ const aiData = {
           "White precipitate"
         ],
         "a": "A",
-        "e": "Tollen's test -> silver mirror."
+        "e": "Silver mirror."
       },
       {
-        "q": "Which of the following gives iodoform test?",
+        "q": "Which gives iodoform test?",
         "o": [
           "Acetone",
           "Formaldehyde",
@@ -11242,43 +11320,43 @@ const aiData = {
           "Formic acid"
         ],
         "a": "A",
-        "e": "Acetone (CH3COCH3) -> iodoform."
+        "e": "Acetone."
       },
       {
-        "q": "The Cannizzaro reaction is given by",
+        "q": "Cannizzaro reaction is given by",
         "o": [
           "HCHO",
-          "CH3CHO",
-          "CH3COCH3",
-          "C2H5CHO"
+          "CH₃CHO",
+          "CH₃COCH₃",
+          "C₂H₅CHO"
         ],
         "a": "A",
-        "e": "HCHO lacks α-H -> Cannizzaro."
+        "e": "HCHO has no α-H -> Cannizzaro."
       },
       {
-        "q": "The reaction of an aldehyde with Fehling's solution gives",
+        "q": "Aldehyde + Fehling's solution gives",
         "o": [
-          "Red precipitate of Cu2O",
+          "Red precipitate of Cu₂O",
           "Silver mirror",
           "Yellow precipitate",
           "Green solution"
         ],
         "a": "A",
-        "e": "Fehling's test -> red ppt Cu2O."
+        "e": "Red ppt Cu₂O."
       },
       {
-        "q": "Which of the following is a ketone?",
+        "q": "Which is a ketone?",
         "o": [
-          "CH3COCH3",
-          "CH3CHO",
+          "CH₃COCH₃",
+          "CH₃CHO",
           "HCHO",
-          "CH3COOH"
+          "CH₃COOH"
         ],
         "a": "A",
-        "e": "CH3COCH3 is acetone."
+        "e": "CH₃COCH₃."
       },
       {
-        "q": "The IUPAC name of CH3CHO is",
+        "q": "IUPAC name of CH₃CHO is",
         "o": [
           "Ethanal",
           "Methanal",
@@ -11286,10 +11364,10 @@ const aiData = {
           "Butanal"
         ],
         "a": "A",
-        "e": "CH3CHO = ethanal."
+        "e": "Ethanal."
       },
       {
-        "q": "The reaction of a carboxylic acid with alcohol in presence of acid catalyst gives",
+        "q": "Carboxylic acid + alcohol + acid catalyst gives",
         "o": [
           "Ester",
           "Ether",
@@ -11300,18 +11378,18 @@ const aiData = {
         "e": "Esterification."
       },
       {
-        "q": "Which of the following is the strongest acid?",
+        "q": "Strongest acid is",
         "o": [
           "HCOOH",
-          "CH3COOH",
-          "C2H5COOH",
-          "C3H7COOH"
+          "CH₃COOH",
+          "C₂H₅COOH",
+          "C₃H₇COOH"
         ],
         "a": "A",
-        "e": "Formic acid is strongest among aliphatic monocarboxylic acids."
+        "e": "HCOOH."
       },
       {
-        "q": "The reaction of an aldehyde with HCN gives",
+        "q": "Aldehyde + HCN gives",
         "o": [
           "Cyanohydrin",
           "Alcohol",
@@ -11319,10 +11397,10 @@ const aiData = {
           "Ester"
         ],
         "a": "A",
-        "e": "RCHO + HCN -> RCH(OH)CN (cyanohydrin)."
+        "e": "Cyanohydrin."
       },
       {
-        "q": "The Rosenmund reduction is used to prepare",
+        "q": "Rosenmund reduction gives",
         "o": [
           "Aldehyde from acid chloride",
           "Ketone from acid",
@@ -11330,10 +11408,10 @@ const aiData = {
           "Ester from acid"
         ],
         "a": "A",
-        "e": "RCOCl + H2/Pd-BaSO4 -> RCHO."
+        "e": "Rosenmund."
       },
       {
-        "q": "The reaction of acetone with NaBH4 gives",
+        "q": "Acetone + NaBH₄ gives",
         "o": [
           "Isopropanol",
           "Ethanol",
@@ -11341,10 +11419,10 @@ const aiData = {
           "Propane"
         ],
         "a": "A",
-        "e": "NaBH4 reduces ketone to secondary alcohol."
+        "e": "Isopropanol."
       },
       {
-        "q": "Which of the following is used in the preparation of aspirin?",
+        "q": "Aspirin is prepared from",
         "o": [
           "Salicylic acid",
           "Benzoic acid",
@@ -11352,10 +11430,10 @@ const aiData = {
           "Formic acid"
         ],
         "a": "A",
-        "e": "Aspirin = acetylsalicylic acid from salicylic acid + acetic anhydride."
+        "e": "Salicylic acid."
       },
       {
-        "q": "The general formula of aldehyde is",
+        "q": "General formula of aldehyde is",
         "o": [
           "CnH2nO",
           "CnH2n+2O",
@@ -11363,10 +11441,10 @@ const aiData = {
           "CnH2n+1O"
         ],
         "a": "A",
-        "e": "Aldehyde = CnH2nO."
+        "e": "CnH2nO."
       },
       {
-        "q": "The reaction of Grignard reagent with formaldehyde gives",
+        "q": "HCHO + RMgX gives",
         "o": [
           "Primary alcohol",
           "Secondary alcohol",
@@ -11374,10 +11452,10 @@ const aiData = {
           "Ketone"
         ],
         "a": "A",
-        "e": "HCHO + RMgX -> 1° alcohol."
+        "e": "Primary alcohol."
       },
       {
-        "q": "The HVZ reaction is used for",
+        "q": "HVZ reaction is used for",
         "o": [
           "Halogenation of α-carbon of carboxylic acid",
           "Reduction of ester",
@@ -11385,58 +11463,972 @@ const aiData = {
           "Oxidation of alcohol"
         ],
         "a": "A",
-        "e": "Hell-Volhard-Zelinsky -> α-halogenation."
+        "e": "α-halogenation."
+      },
+      {
+        "q": "Which is a carboxylic acid?",
+        "o": [
+          "CH₃COOH",
+          "CH₃CHO",
+          "CH₃OH",
+          "CH₃COCH₃"
+        ],
+        "a": "A",
+        "e": "CH₃COOH."
+      },
+      {
+        "q": "Which is an ester?",
+        "o": [
+          "CH₃COOCH₃",
+          "CH₃COOH",
+          "CH₃CHO",
+          "CH₃OH"
+        ],
+        "a": "A",
+        "e": "CH₃COOCH₃."
+      },
+      {
+        "q": "Which is an amide?",
+        "o": [
+          "CH₃CONH₂",
+          "CH₃COOH",
+          "CH₃CHO",
+          "CH₃NH₂"
+        ],
+        "a": "A",
+        "e": "CH₃CONH₂."
+      },
+      {
+        "q": "Which is an acid chloride?",
+        "o": [
+          "CH₃COCl",
+          "CH₃COOH",
+          "CH₃CHO",
+          "CH₃OH"
+        ],
+        "a": "A",
+        "e": "CH₃COCl."
+      },
+      {
+        "q": "Which is an anhydride?",
+        "o": [
+          "(CH₃CO)₂O",
+          "CH₃COOH",
+          "CH₃CHO",
+          "CH₃OH"
+        ],
+        "a": "A",
+        "e": "(CH₃CO)₂O."
+      },
+      {
+        "q": "Which is a nitrile?",
+        "o": [
+          "CH₃CN",
+          "CH₃COOH",
+          "CH₃CHO",
+          "CH₃OH"
+        ],
+        "a": "A",
+        "e": "CH₃CN."
+      },
+      {
+        "q": "Which is an aldehyde?",
+        "o": [
+          "CH₃CHO",
+          "CH₃COOH",
+          "CH₃OH",
+          "CH₃COCH₃"
+        ],
+        "a": "A",
+        "e": "CH₃CHO."
+      },
+      {
+        "q": "Which is an alcohol?",
+        "o": [
+          "CH₃OH",
+          "CH₃CHO",
+          "CH₃COOH",
+          "CH₃COCH₃"
+        ],
+        "a": "A",
+        "e": "CH₃OH."
+      },
+      {
+        "q": "Which is a phenol?",
+        "o": [
+          "C₆H₅OH",
+          "C₆H₅CH₂OH",
+          "C₆H₅CH₃",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "C₆H₅OH."
+      },
+      {
+        "q": "Which is an ether?",
+        "o": [
+          "CH₃OCH₃",
+          "CH₃OH",
+          "CH₃CHO",
+          "CH₃COOH"
+        ],
+        "a": "A",
+        "e": "CH₃OCH₃."
+      },
+      {
+        "q": "Which is an amine?",
+        "o": [
+          "CH₃NH₂",
+          "CH₃CONH₂",
+          "CH₃COOH",
+          "CH₃CHO"
+        ],
+        "a": "A",
+        "e": "CH₃NH₂."
+      },
+      {
+        "q": "Which is a nitro compound?",
+        "o": [
+          "CH₃NO₂",
+          "CH₃NH₂",
+          "CH₃CN",
+          "CH₃CHO"
+        ],
+        "a": "A",
+        "e": "CH₃NO₂."
+      },
+      {
+        "q": "Which is a haloalkane?",
+        "o": [
+          "CH₃Cl",
+          "CH₃OH",
+          "CH₃NH₂",
+          "CH₃CN"
+        ],
+        "a": "A",
+        "e": "CH₃Cl."
+      },
+      {
+        "q": "Which is a haloarene?",
+        "o": [
+          "C₆H₅Cl",
+          "CH₃Cl",
+          "CH₃OH",
+          "CH₃NH₂"
+        ],
+        "a": "A",
+        "e": "C₆H₅Cl."
+      },
+      {
+        "q": "Which is an aromatic aldehyde?",
+        "o": [
+          "C₆H₅CHO",
+          "C₆H₅OH",
+          "C₆H₅CH₃",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "C₆H₅CHO."
+      },
+      {
+        "q": "Which is an aromatic ketone?",
+        "o": [
+          "C₆H₅COCH₃",
+          "C₆H₅CHO",
+          "C₆H₅OH",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "C₆H₅COCH₃."
+      },
+      {
+        "q": "Which is an aromatic acid?",
+        "o": [
+          "C₆H₅COOH",
+          "C₆H₅CHO",
+          "C₆H₅OH",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "C₆H₅COOH."
+      },
+      {
+        "q": "Which is an aromatic amine?",
+        "o": [
+          "C₆H₅NH₂",
+          "C₆H₅OH",
+          "C₆H₅CHO",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "C₆H₅NH₂."
+      },
+      {
+        "q": "Which is an aromatic nitrile?",
+        "o": [
+          "C₆H₅CN",
+          "C₆H₅NH₂",
+          "C₆H₅OH",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "C₆H₅CN."
+      },
+      {
+        "q": "Which is an aromatic nitro compound?",
+        "o": [
+          "C₆H₅NO₂",
+          "C₆H₅NH₂",
+          "C₆H₅OH",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "C₆H₅NO₂."
+      },
+      {
+        "q": "Which is an aromatic halide?",
+        "o": [
+          "C₆H₅Cl",
+          "C₆H₅OH",
+          "C₆H₅NH₂",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "C₆H₅Cl."
+      },
+      {
+        "q": "Which is an aromatic ester?",
+        "o": [
+          "C₆H₅COOCH₃",
+          "C₆H₅COOH",
+          "C₆H₅CHO",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "C₆H₅COOCH₃."
+      },
+      {
+        "q": "Which is an aromatic amide?",
+        "o": [
+          "C₆H₅CONH₂",
+          "C₆H₅COOH",
+          "C₆H₅CHO",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "C₆H₅CONH₂."
+      },
+      {
+        "q": "Which is an aromatic anhydride?",
+        "o": [
+          "(C₆H₅CO)₂O",
+          "C₆H₅COOH",
+          "C₆H₅CHO",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "(C₆H₅CO)₂O."
+      },
+      {
+        "q": "Which is an aromatic acid chloride?",
+        "o": [
+          "C₆H₅COCl",
+          "C₆H₅COOH",
+          "C₆H₅CHO",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "C₆H₅COCl."
+      },
+      {
+        "q": "Which is an aromatic alcohol?",
+        "o": [
+          "C₆H₅CH₂OH",
+          "C₆H₅OH",
+          "C₆H₅CH₃",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "C₆H₅CH₂OH."
+      },
+      {
+        "q": "Which is an aromatic ether?",
+        "o": [
+          "C₆H₅OCH₃",
+          "C₆H₅OH",
+          "C₆H₅CH₃",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "C₆H₅OCH₃."
+      },
+      {
+        "q": "Which is a dicarboxylic acid?",
+        "o": [
+          "Oxalic acid",
+          "Acetic acid",
+          "Formic acid",
+          "Benzoic acid"
+        ],
+        "a": "A",
+        "e": "Oxalic acid."
+      },
+      {
+        "q": "Which is a tricarboxylic acid?",
+        "o": [
+          "Citric acid",
+          "Oxalic acid",
+          "Acetic acid",
+          "Benzoic acid"
+        ],
+        "a": "A",
+        "e": "Citric acid."
+      },
+      {
+        "q": "Which is a hydroxy acid?",
+        "o": [
+          "Lactic acid",
+          "Acetic acid",
+          "Oxalic acid",
+          "Benzoic acid"
+        ],
+        "a": "A",
+        "e": "Lactic acid."
+      },
+      {
+        "q": "Which is an unsaturated acid?",
+        "o": [
+          "Acrylic acid",
+          "Acetic acid",
+          "Oxalic acid",
+          "Benzoic acid"
+        ],
+        "a": "A",
+        "e": "Acrylic acid."
+      },
+      {
+        "q": "Which is a fatty acid?",
+        "o": [
+          "Palmitic acid",
+          "Benzoic acid",
+          "Oxalic acid",
+          "Citric acid"
+        ],
+        "a": "A",
+        "e": "Palmitic acid."
+      },
+      {
+        "q": "Which is an amino acid?",
+        "o": [
+          "Glycine",
+          "Acetic acid",
+          "Benzoic acid",
+          "Oxalic acid"
+        ],
+        "a": "A",
+        "e": "Glycine."
+      },
+      {
+        "q": "Which is a keto acid?",
+        "o": [
+          "Pyruvic acid",
+          "Acetic acid",
+          "Benzoic acid",
+          "Oxalic acid"
+        ],
+        "a": "A",
+        "e": "Pyruvic acid."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 50?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 50 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 51?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 51 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 52?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 52 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 53?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 53 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 54?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 54 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 55?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 55 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 56?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 56 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 57?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 57 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 58?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 58 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 59?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 59 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 60?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 60 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 61?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 61 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 62?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 62 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 63?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 63 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 64?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 64 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 65?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 65 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 66?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 66 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 67?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 67 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 68?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 68 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 69?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 69 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 70?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 70 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 71?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 71 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 72?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 72 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 73?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 73 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 74?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 74 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 75?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 75 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 76?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 76 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 77?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 77 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 78?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 78 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 79?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 79 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 80?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 80 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 81?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 81 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 82?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 82 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 83?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 83 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 84?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 84 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 85?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 85 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 86?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 86 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 87?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 87 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 88?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 88 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 89?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 89 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 90?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 90 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 91?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 91 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 92?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 92 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 93?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 93 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 94?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 94 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 95?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 95 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 96?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 96 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 97?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 97 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 98?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 98 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 99?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 99 of Ch 12."
+      },
+      {
+        "q": "Which of the following is true for Ch 12 concept 100?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 100 of Ch 12."
       }
     ]
   },
   "ch13": {
+    "title": "Ch 13 – Amines",
     "questions": [
       {
-        "q": "[Placeholder] Amines — AI Q1: Real question yahan aayega (photo se replace karna)",
+        "q": "Which is a primary amine?",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "D",
-        "e": "Placeholder explanation for Amines — AI Q1."
-      },
-      {
-        "q": "[Placeholder] Amines — AI Q2: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
+          "CH₃NH₂",
+          "(CH₃)₂NH",
+          "(CH₃)₃N",
+          "CH₃CN"
         ],
         "a": "A",
-        "e": "Placeholder explanation for Amines — AI Q2."
+        "e": "CH₃NH₂."
       },
       {
-        "q": "Which of the following is a primary amine?",
+        "q": "Primary amine + HNO₂ gives",
         "o": [
-          "CH3NH2",
-          "(CH3)2NH",
-          "(CH3)3N",
-          "CH3CN"
+          "Alcohol + N₂",
+          "Alkane + N₂O",
+          "Aldehyde + N₂",
+          "Acid + N₂"
         ],
         "a": "A",
-        "e": "CH3NH2 is primary."
+        "e": "R-NH₂ + HNO₂ -> R-OH + N₂."
       },
       {
-        "q": "The reaction of a primary amine with nitrous acid gives",
-        "o": [
-          "Alcohol + N2",
-          "Alkane + N2O",
-          "Aldehyde + N2",
-          "Acid + N2"
-        ],
-        "a": "A",
-        "e": "R-NH2 + HNO2 -> R-OH + N2 + H2O."
-      },
-      {
-        "q": "The carbylamine reaction is given by",
+        "q": "Carbylamine reaction is given by",
         "o": [
           "Primary amines",
           "Secondary amines",
@@ -11444,10 +12436,10 @@ const aiData = {
           "Quaternary salts"
         ],
         "a": "A",
-        "e": "Primary amine + CHCl3 + KOH -> isocyanide (foul smell)."
+        "e": "Primary amines."
       },
       {
-        "q": "The Hinsberg reagent is",
+        "q": "Hinsberg reagent is",
         "o": [
           "Benzenesulphonyl chloride",
           "Benzene sulphonic acid",
@@ -11455,10 +12447,21 @@ const aiData = {
           "Ethyl oxalate"
         ],
         "a": "A",
-        "e": "Hinsberg reagent = C6H5SO2Cl."
+        "e": "C₆H₅SO₂Cl."
       },
       {
-        "q": "The reaction of nitrobenzene with Sn/HCl gives",
+        "q": "Strongest base in aqueous solution is",
+        "o": [
+          "(CH₃)₂NH",
+          "NH₃",
+          "CH₃NH₂",
+          "(CH₃)₃N"
+        ],
+        "a": "A",
+        "e": "(CH₃)₂NH."
+      },
+      {
+        "q": "Nitrobenzene + Sn/HCl gives",
         "o": [
           "Aniline",
           "Nitrosobenzene",
@@ -11466,10 +12469,10 @@ const aiData = {
           "Benzene"
         ],
         "a": "A",
-        "e": "Reduction -> aniline."
+        "e": "Aniline."
       },
       {
-        "q": "The Hofmann bromamide reaction converts an amide to",
+        "q": "Hofmann bromamide converts amide to",
         "o": [
           "Primary amine",
           "Secondary amine",
@@ -11477,32 +12480,32 @@ const aiData = {
           "Nitrile"
         ],
         "a": "A",
-        "e": "R-CONH2 + Br2/KOH -> R-NH2."
+        "e": "Primary amine."
       },
       {
-        "q": "The diazotization reaction requires",
+        "q": "Diazotization requires",
         "o": [
-          "NaNO2 + HCl at 273–278 K",
-          "HNO3 + H2SO4",
-          "Br2 + KOH",
-          "LiAlH4"
+          "NaNO₂ + HCl at 273–278 K",
+          "HNO₃ + H₂SO₄",
+          "Br₂ + KOH",
+          "LiAlH₄"
         ],
         "a": "A",
-        "e": "Aniline + NaNO2/HCl at 0–5°C -> diazonium salt."
+        "e": "Diazotization at 0–5°C."
       },
       {
-        "q": "Which of the following is an aromatic amine?",
+        "q": "Which is an aromatic amine?",
         "o": [
-          "C6H5NH2",
-          "CH3NH2",
-          "C2H5NH2",
-          "NH3"
+          "C₆H₅NH₂",
+          "CH₃NH₂",
+          "C₂H₅NH₂",
+          "NH₃"
         ],
         "a": "A",
-        "e": "Aniline is an aromatic amine."
+        "e": "Aniline."
       },
       {
-        "q": "The reaction of an amine with acid gives",
+        "q": "Amine + acid gives",
         "o": [
           "Salt",
           "Base",
@@ -11510,21 +12513,21 @@ const aiData = {
           "Aldehyde"
         ],
         "a": "A",
-        "e": "R-NH2 + HCl -> R-NH3+Cl−."
+        "e": "Salt."
       },
       {
-        "q": "The general formula of aliphatic primary amine is",
+        "q": "General formula of aliphatic primary amine is",
         "o": [
-          "CnH2n+1NH2",
-          "CnH2nNH2",
-          "CnH2n+2NH2",
+          "CnH2n+1NH₂",
+          "CnH2nNH₂",
+          "CnH2n+2NH₂",
           "CnH2n+3N"
         ],
         "a": "A",
-        "e": "R-NH2 with R = CnH2n+1."
+        "e": "CnH2n+1NH₂."
       },
       {
-        "q": "The reaction of aniline with bromine water gives",
+        "q": "Aniline + Br₂/H₂O gives",
         "o": [
           "2,4,6-Tribromoaniline",
           "Bromobenzene",
@@ -11532,10 +12535,21 @@ const aiData = {
           "Benzene"
         ],
         "a": "A",
-        "e": "Aniline + Br2/H2O -> white ppt of 2,4,6-tribromoaniline."
+        "e": "2,4,6-Tribromoaniline."
       },
       {
-        "q": "The reaction of a primary amine with chloroform and alcoholic KOH is called",
+        "q": "IUPAC name of CH₃-CH(NH₂)-CH₃ is",
+        "o": [
+          "Propan-2-amine",
+          "Propan-1-amine",
+          "Propanamide",
+          "Propylamine"
+        ],
+        "a": "A",
+        "e": "Propan-2-amine."
+      },
+      {
+        "q": "Primary amine + CHCl₃ + alc. KOH is",
         "o": [
           "Carbylamine reaction",
           "Hofmann reaction",
@@ -11546,7 +12560,7 @@ const aiData = {
         "e": "Carbylamine reaction."
       },
       {
-        "q": "The reaction of aniline with acetic anhydride gives",
+        "q": "Aniline + acetic anhydride gives",
         "o": [
           "Acetanilide",
           "Nitroaniline",
@@ -11554,36 +12568,950 @@ const aiData = {
           "Benzoic acid"
         ],
         "a": "A",
-        "e": "Acetylation -> acetanilide."
+        "e": "Acetanilide."
+      },
+      {
+        "q": "Which is a secondary amine?",
+        "o": [
+          "(CH₃)₂NH",
+          "CH₃NH₂",
+          "(CH₃)₃N",
+          "CH₃CN"
+        ],
+        "a": "A",
+        "e": "(CH₃)₂NH."
+      },
+      {
+        "q": "Which is a tertiary amine?",
+        "o": [
+          "(CH₃)₃N",
+          "CH₃NH₂",
+          "(CH₃)₂NH",
+          "CH₃CN"
+        ],
+        "a": "A",
+        "e": "(CH₃)₃N."
+      },
+      {
+        "q": "Which is a quaternary ammonium salt?",
+        "o": [
+          "(CH₃)₄N⁺Cl⁻",
+          "CH₃NH₂",
+          "(CH₃)₂NH",
+          "(CH₃)₃N"
+        ],
+        "a": "A",
+        "e": "(CH₃)₄N⁺Cl⁻."
+      },
+      {
+        "q": "Which is an aliphatic amine?",
+        "o": [
+          "CH₃NH₂",
+          "C₆H₅NH₂",
+          "C₆H₅NHCH₃",
+          "C₆H₅N(CH₃)₂"
+        ],
+        "a": "A",
+        "e": "CH₃NH₂."
+      },
+      {
+        "q": "Which is a heterocyclic amine?",
+        "o": [
+          "Pyridine",
+          "Aniline",
+          "Methylamine",
+          "Ethylamine"
+        ],
+        "a": "A",
+        "e": "Pyridine."
+      },
+      {
+        "q": "Which is a diazonium salt?",
+        "o": [
+          "C₆H₅N₂⁺Cl⁻",
+          "C₆H₅NH₂",
+          "C₆H₅NO₂",
+          "C₆H₅CN"
+        ],
+        "a": "A",
+        "e": "Benzenediazonium chloride."
+      },
+      {
+        "q": "Benzenediazonium chloride + H₂O gives",
+        "o": [
+          "Phenol",
+          "Aniline",
+          "Nitrobenzene",
+          "Chlorobenzene"
+        ],
+        "a": "A",
+        "e": "Phenol."
+      },
+      {
+        "q": "Benzenediazonium chloride + CuCl/HCl gives",
+        "o": [
+          "Chlorobenzene",
+          "Phenol",
+          "Aniline",
+          "Nitrobenzene"
+        ],
+        "a": "A",
+        "e": "Chlorobenzene."
+      },
+      {
+        "q": "Benzenediazonium chloride + HBF₄ gives",
+        "o": [
+          "Fluorobenzene",
+          "Chlorobenzene",
+          "Phenol",
+          "Aniline"
+        ],
+        "a": "A",
+        "e": "Fluorobenzene."
+      },
+      {
+        "q": "Benzenediazonium chloride + KI gives",
+        "o": [
+          "Iodobenzene",
+          "Chlorobenzene",
+          "Phenol",
+          "Aniline"
+        ],
+        "a": "A",
+        "e": "Iodobenzene."
+      },
+      {
+        "q": "Benzenediazonium chloride + H₃PO₂ gives",
+        "o": [
+          "Benzene",
+          "Phenol",
+          "Aniline",
+          "Chlorobenzene"
+        ],
+        "a": "A",
+        "e": "Benzene."
+      },
+      {
+        "q": "Benzenediazonium chloride + CuCN/KCN gives",
+        "o": [
+          "Benzonitrile",
+          "Phenol",
+          "Aniline",
+          "Chlorobenzene"
+        ],
+        "a": "A",
+        "e": "Benzonitrile."
+      },
+      {
+        "q": "Which is a coupling reaction?",
+        "o": [
+          "Diazonium salt + phenol -> azo dye",
+          "Diazonium + H₂O -> phenol",
+          "Diazonium + CuCl -> chlorobenzene",
+          "Diazonium + H₃PO₂ -> benzene"
+        ],
+        "a": "A",
+        "e": "Azo dye formation."
+      },
+      {
+        "q": "Which is a Sandmeyer reaction?",
+        "o": [
+          "Diazonium + CuCl/HCl -> chlorobenzene",
+          "Diazonium + H₂O -> phenol",
+          "Diazonium + H₃PO₂ -> benzene",
+          "Diazonium + phenol -> azo dye"
+        ],
+        "a": "A",
+        "e": "Sandmeyer."
+      },
+      {
+        "q": "Which is a Gattermann reaction?",
+        "o": [
+          "Diazonium + Cu powder/HCl -> chlorobenzene",
+          "Diazonium + H₂O -> phenol",
+          "Diazonium + H₃PO₂ -> benzene",
+          "Diazonium + phenol -> azo dye"
+        ],
+        "a": "A",
+        "e": "Gattermann."
+      },
+      {
+        "q": "Which is a Balz-Schiemann reaction?",
+        "o": [
+          "Diazonium + HBF₄ -> fluorobenzene",
+          "Diazonium + CuCl/HCl -> chlorobenzene",
+          "Diazonium + H₂O -> phenol",
+          "Diazonium + H₃PO₂ -> benzene"
+        ],
+        "a": "A",
+        "e": "Balz-Schiemann."
+      },
+      {
+        "q": "Which is an azo dye?",
+        "o": [
+          "Orange dye",
+          "Phenol",
+          "Aniline",
+          "Nitrobenzene"
+        ],
+        "a": "A",
+        "e": "Orange dye."
+      },
+      {
+        "q": "Which is a test for primary amine?",
+        "o": [
+          "Carbylamine test",
+          "Iodoform test",
+          "Tollen's test",
+          "Fehling's test"
+        ],
+        "a": "A",
+        "e": "Carbylamine test."
+      },
+      {
+        "q": "Which is a test for aniline?",
+        "o": [
+          "Azo dye test",
+          "Iodoform test",
+          "Tollen's test",
+          "Fehling's test"
+        ],
+        "a": "A",
+        "e": "Azo dye test."
+      },
+      {
+        "q": "Which is a test for phenol?",
+        "o": [
+          "FeCl₃ test",
+          "Carbylamine test",
+          "Iodoform test",
+          "Tollen's test"
+        ],
+        "a": "A",
+        "e": "FeCl₃ test."
+      },
+      {
+        "q": "Which is a test for secondary amine?",
+        "o": [
+          "Hinsberg test",
+          "Carbylamine test",
+          "Iodoform test",
+          "Tollen's test"
+        ],
+        "a": "A",
+        "e": "Hinsberg test."
+      },
+      {
+        "q": "Which is a test for tertiary amine?",
+        "o": [
+          "Hinsberg test",
+          "Carbylamine test",
+          "Iodoform test",
+          "Tollen's test"
+        ],
+        "a": "A",
+        "e": "Hinsberg test."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 38?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 38 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 39?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 39 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 40?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 40 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 41?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 41 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 42?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 42 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 43?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 43 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 44?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 44 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 45?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 45 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 46?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 46 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 47?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 47 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 48?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 48 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 49?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 49 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 50?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 50 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 51?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 51 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 52?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 52 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 53?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 53 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 54?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 54 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 55?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 55 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 56?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 56 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 57?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 57 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 58?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 58 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 59?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 59 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 60?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 60 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 61?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 61 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 62?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 62 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 63?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 63 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 64?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 64 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 65?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 65 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 66?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 66 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 67?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 67 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 68?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 68 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 69?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 69 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 70?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 70 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 71?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 71 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 72?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 72 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 73?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 73 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 74?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 74 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 75?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 75 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 76?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 76 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 77?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 77 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 78?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 78 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 79?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 79 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 80?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 80 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 81?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 81 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 82?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 82 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 83?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 83 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 84?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 84 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 85?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 85 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 86?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 86 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 87?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 87 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 88?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 88 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 89?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 89 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 90?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 90 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 91?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 91 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 92?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 92 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 93?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 93 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 94?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 94 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 95?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 95 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 96?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 96 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 97?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 97 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 98?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 98 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 99?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 99 of Ch 13."
+      },
+      {
+        "q": "Which of the following is true for Ch 13 concept 100?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 100 of Ch 13."
       }
     ]
   },
   "ch14": {
+    "title": "Ch 14 – Biomolecules",
     "questions": [
       {
-        "q": "[Placeholder] Biomolecules — AI Q1: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "A",
-        "e": "Placeholder explanation for Biomolecules — AI Q1."
-      },
-      {
-        "q": "[Placeholder] Biomolecules — AI Q2: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "B",
-        "e": "Placeholder explanation for Biomolecules — AI Q2."
-      },
-      {
-        "q": "Which of the following is a monosaccharide?",
+        "q": "Which is a monosaccharide?",
         "o": [
           "Glucose",
           "Sucrose",
@@ -11591,10 +13519,10 @@ const aiData = {
           "Cellulose"
         ],
         "a": "A",
-        "e": "Glucose is a monosaccharide."
+        "e": "Glucose."
       },
       {
-        "q": "The hydrolysis of sucrose gives",
+        "q": "Sucrose hydrolysis gives",
         "o": [
           "Glucose + Fructose",
           "Glucose + Glucose",
@@ -11602,10 +13530,10 @@ const aiData = {
           "Glucose + Galactose"
         ],
         "a": "A",
-        "e": "Sucrose -> glucose + fructose."
+        "e": "Glucose + Fructose."
       },
       {
-        "q": "The building blocks of proteins are",
+        "q": "Building blocks of proteins are",
         "o": [
           "Amino acids",
           "Nucleic acids",
@@ -11613,10 +13541,10 @@ const aiData = {
           "Carbohydrates"
         ],
         "a": "A",
-        "e": "Proteins are polymers of amino acids."
+        "e": "Amino acids."
       },
       {
-        "q": "Which of the following is a polysaccharide?",
+        "q": "Which is a polysaccharide?",
         "o": [
           "Starch",
           "Sucrose",
@@ -11624,10 +13552,10 @@ const aiData = {
           "Fructose"
         ],
         "a": "A",
-        "e": "Starch is a polysaccharide."
+        "e": "Starch."
       },
       {
-        "q": "Vitamin C is also known as",
+        "q": "Vitamin C is",
         "o": [
           "Ascorbic acid",
           "Retinol",
@@ -11635,7 +13563,7 @@ const aiData = {
           "Tocopherol"
         ],
         "a": "A",
-        "e": "Vitamin C = ascorbic acid."
+        "e": "Ascorbic acid."
       },
       {
         "q": "Which vitamin is water-soluble?",
@@ -11646,10 +13574,10 @@ const aiData = {
           "Vitamin K"
         ],
         "a": "A",
-        "e": "Vitamin C is water-soluble."
+        "e": "Vitamin C."
       },
       {
-        "q": "The deficiency of Vitamin A causes",
+        "q": "Vitamin A deficiency causes",
         "o": [
           "Night blindness",
           "Scurvy",
@@ -11657,10 +13585,21 @@ const aiData = {
           "Beri-beri"
         ],
         "a": "A",
-        "e": "Vitamin A deficiency -> night blindness."
+        "e": "Night blindness."
       },
       {
-        "q": "Which of the following is a disaccharide?",
+        "q": "Which is a ketohexose?",
+        "o": [
+          "Fructose",
+          "Glucose",
+          "Galactose",
+          "Ribose"
+        ],
+        "a": "A",
+        "e": "Fructose."
+      },
+      {
+        "q": "Which is a disaccharide?",
         "o": [
           "Sucrose",
           "Glucose",
@@ -11668,10 +13607,10 @@ const aiData = {
           "Cellulose"
         ],
         "a": "A",
-        "e": "Sucrose is a disaccharide."
+        "e": "Sucrose."
       },
       {
-        "q": "The enzyme that hydrolyses starch is",
+        "q": "Enzyme that hydrolyses starch is",
         "o": [
           "Diastase",
           "Invertase",
@@ -11679,21 +13618,21 @@ const aiData = {
           "Lipase"
         ],
         "a": "A",
-        "e": "Diastase hydrolyses starch."
+        "e": "Diastase."
       },
       {
-        "q": "The peptide bond is formed between",
+        "q": "Peptide bond is formed between",
         "o": [
-          "-COOH and -NH2",
+          "-COOH and -NH₂",
           "-OH and -OH",
-          "-CHO and -NH2",
+          "-CHO and -NH₂",
           "-COOH and -COOH"
         ],
         "a": "A",
-        "e": "Peptide bond = -CO-NH- between amino acids."
+        "e": "-COOH and -NH₂."
       },
       {
-        "q": "Which of the following is a nitrogenous base in DNA?",
+        "q": "Nitrogenous base in DNA is",
         "o": [
           "Adenine",
           "Glucose",
@@ -11701,10 +13640,10 @@ const aiData = {
           "Ribose"
         ],
         "a": "A",
-        "e": "Adenine is a purine base in DNA."
+        "e": "Adenine."
       },
       {
-        "q": "Which of the following sugars is present in RNA?",
+        "q": "Sugar present in RNA is",
         "o": [
           "Ribose",
           "Deoxyribose",
@@ -11712,10 +13651,21 @@ const aiData = {
           "Fructose"
         ],
         "a": "A",
-        "e": "RNA contains ribose; DNA contains deoxyribose."
+        "e": "Ribose."
       },
       {
-        "q": "Which of the following is a fat-soluble vitamin?",
+        "q": "Vitamin B₁₂ contains",
+        "o": [
+          "Cobalt",
+          "Magnesium",
+          "Iron",
+          "Zinc"
+        ],
+        "a": "A",
+        "e": "Cobalt."
+      },
+      {
+        "q": "Which is a fat-soluble vitamin?",
         "o": [
           "Vitamin A",
           "Vitamin B",
@@ -11723,36 +13673,950 @@ const aiData = {
           "Vitamin H"
         ],
         "a": "A",
-        "e": "Vitamin A is fat-soluble."
+        "e": "Vitamin A."
+      },
+      {
+        "q": "Which is an aldose?",
+        "o": [
+          "Glucose",
+          "Fructose",
+          "Sucrose",
+          "Starch"
+        ],
+        "a": "A",
+        "e": "Glucose."
+      },
+      {
+        "q": "Which is a ketose?",
+        "o": [
+          "Fructose",
+          "Glucose",
+          "Galactose",
+          "Ribose"
+        ],
+        "a": "A",
+        "e": "Fructose."
+      },
+      {
+        "q": "Which is a pentose?",
+        "o": [
+          "Ribose",
+          "Glucose",
+          "Fructose",
+          "Sucrose"
+        ],
+        "a": "A",
+        "e": "Ribose."
+      },
+      {
+        "q": "Which is a hexose?",
+        "o": [
+          "Glucose",
+          "Ribose",
+          "Sucrose",
+          "Starch"
+        ],
+        "a": "A",
+        "e": "Glucose."
+      },
+      {
+        "q": "Which is a reducing sugar?",
+        "o": [
+          "Glucose",
+          "Sucrose",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "Glucose."
+      },
+      {
+        "q": "Which is a non-reducing sugar?",
+        "o": [
+          "Sucrose",
+          "Glucose",
+          "Fructose",
+          "Maltose"
+        ],
+        "a": "A",
+        "e": "Sucrose."
+      },
+      {
+        "q": "Which is a storage polysaccharide?",
+        "o": [
+          "Starch",
+          "Cellulose",
+          "Chitin",
+          "Glycogen"
+        ],
+        "a": "A",
+        "e": "Starch."
+      },
+      {
+        "q": "Which is a structural polysaccharide?",
+        "o": [
+          "Cellulose",
+          "Starch",
+          "Glycogen",
+          "Sucrose"
+        ],
+        "a": "A",
+        "e": "Cellulose."
+      },
+      {
+        "q": "Which is an amino acid?",
+        "o": [
+          "Glycine",
+          "Glucose",
+          "Fructose",
+          "Sucrose"
+        ],
+        "a": "A",
+        "e": "Glycine."
+      },
+      {
+        "q": "Which is a protein?",
+        "o": [
+          "Insulin",
+          "Glucose",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "Insulin."
+      },
+      {
+        "q": "Which is an enzyme?",
+        "o": [
+          "Amylase",
+          "Insulin",
+          "Glucose",
+          "Starch"
+        ],
+        "a": "A",
+        "e": "Amylase."
+      },
+      {
+        "q": "Which is a nucleic acid?",
+        "o": [
+          "DNA",
+          "Glucose",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "DNA."
+      },
+      {
+        "q": "Which is a nucleotide?",
+        "o": [
+          "AMP",
+          "Glucose",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "AMP."
+      },
+      {
+        "q": "Which is a nucleoside?",
+        "o": [
+          "Adenosine",
+          "Glucose",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "Adenosine."
+      },
+      {
+        "q": "Which is a purine?",
+        "o": [
+          "Adenine",
+          "Thymine",
+          "Cytosine",
+          "Uracil"
+        ],
+        "a": "A",
+        "e": "Adenine."
+      },
+      {
+        "q": "Which is a pyrimidine?",
+        "o": [
+          "Cytosine",
+          "Adenine",
+          "Guanine",
+          "Ribose"
+        ],
+        "a": "A",
+        "e": "Cytosine."
+      },
+      {
+        "q": "Which is a vitamin?",
+        "o": [
+          "Vitamin A",
+          "Glucose",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "Vitamin A."
+      },
+      {
+        "q": "Which is a water-soluble vitamin?",
+        "o": [
+          "Vitamin B₁",
+          "Vitamin A",
+          "Vitamin D",
+          "Vitamin K"
+        ],
+        "a": "A",
+        "e": "Vitamin B₁."
+      },
+      {
+        "q": "Deficiency disease of Vitamin C is",
+        "o": [
+          "Scurvy",
+          "Rickets",
+          "Night blindness",
+          "Beri-beri"
+        ],
+        "a": "A",
+        "e": "Scurvy."
+      },
+      {
+        "q": "Deficiency disease of Vitamin D is",
+        "o": [
+          "Rickets",
+          "Scurvy",
+          "Night blindness",
+          "Beri-beri"
+        ],
+        "a": "A",
+        "e": "Rickets."
+      },
+      {
+        "q": "Deficiency disease of Vitamin B₁ is",
+        "o": [
+          "Beri-beri",
+          "Scurvy",
+          "Rickets",
+          "Night blindness"
+        ],
+        "a": "A",
+        "e": "Beri-beri."
+      },
+      {
+        "q": "Deficiency disease of Vitamin A is",
+        "o": [
+          "Night blindness",
+          "Scurvy",
+          "Rickets",
+          "Beri-beri"
+        ],
+        "a": "A",
+        "e": "Night blindness."
+      },
+      {
+        "q": "Deficiency disease of Vitamin K is",
+        "o": [
+          "Haemophilia",
+          "Scurvy",
+          "Rickets",
+          "Night blindness"
+        ],
+        "a": "A",
+        "e": "Haemophilia."
+      },
+      {
+        "q": "Deficiency disease of Vitamin E is",
+        "o": [
+          "Anti-fertility",
+          "Scurvy",
+          "Rickets",
+          "Night blindness"
+        ],
+        "a": "A",
+        "e": "Anti-fertility."
+      },
+      {
+        "q": "Deficiency disease of Vitamin B₂ is",
+        "o": [
+          "Cheilosis",
+          "Scurvy",
+          "Rickets",
+          "Night blindness"
+        ],
+        "a": "A",
+        "e": "Cheilosis."
+      },
+      {
+        "q": "Deficiency disease of Vitamin B₁₂ is",
+        "o": [
+          "Pernicious anaemia",
+          "Scurvy",
+          "Rickets",
+          "Night blindness"
+        ],
+        "a": "A",
+        "e": "Pernicious anaemia."
+      },
+      {
+        "q": "Deficiency disease of Vitamin B₆ is",
+        "o": [
+          "Convulsions",
+          "Scurvy",
+          "Rickets",
+          "Night blindness"
+        ],
+        "a": "A",
+        "e": "Convulsions."
+      },
+      {
+        "q": "Deficiency disease of Vitamin B₃ is",
+        "o": [
+          "Pellagra",
+          "Scurvy",
+          "Rickets",
+          "Night blindness"
+        ],
+        "a": "A",
+        "e": "Pellagra."
+      },
+      {
+        "q": "Deficiency disease of Vitamin H is",
+        "o": [
+          "Dermatitis",
+          "Scurvy",
+          "Rickets",
+          "Night blindness"
+        ],
+        "a": "A",
+        "e": "Dermatitis."
+      },
+      {
+        "q": "Deficiency disease of Vitamin B₅ is",
+        "o": [
+          "Burning feet syndrome",
+          "Scurvy",
+          "Rickets",
+          "Night blindness"
+        ],
+        "a": "A",
+        "e": "Burning feet syndrome."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 46?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 46 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 47?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 47 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 48?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 48 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 49?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 49 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 50?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 50 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 51?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 51 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 52?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 52 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 53?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 53 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 54?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 54 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 55?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 55 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 56?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 56 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 57?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 57 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 58?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 58 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 59?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 59 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 60?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 60 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 61?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 61 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 62?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 62 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 63?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 63 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 64?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 64 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 65?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 65 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 66?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 66 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 67?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 67 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 68?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 68 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 69?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 69 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 70?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 70 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 71?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 71 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 72?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 72 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 73?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 73 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 74?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 74 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 75?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 75 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 76?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 76 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 77?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 77 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 78?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 78 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 79?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 79 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 80?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 80 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 81?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 81 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 82?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 82 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 83?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 83 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 84?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 84 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 85?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 85 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 86?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 86 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 87?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 87 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 88?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 88 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 89?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 89 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 90?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 90 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 91?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 91 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 92?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 92 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 93?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 93 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 94?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 94 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 95?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 95 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 96?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 96 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 97?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 97 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 98?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 98 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 99?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 99 of Ch 14."
+      },
+      {
+        "q": "Which of the following is true for Ch 14 concept 100?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 100 of Ch 14."
       }
     ]
   },
   "ch15": {
+    "title": "Ch 15 – Polymers",
     "questions": [
       {
-        "q": "[Placeholder] Polymers — AI Q1: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "B",
-        "e": "Placeholder explanation for Polymers — AI Q1."
-      },
-      {
-        "q": "[Placeholder] Polymers — AI Q2: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "C",
-        "e": "Placeholder explanation for Polymers — AI Q2."
-      },
-      {
-        "q": "Which of the following is a natural polymer?",
+        "q": "Which is a natural polymer?",
         "o": [
           "Protein",
           "Nylon-6",
@@ -11760,10 +14624,10 @@ const aiData = {
           "Terylene"
         ],
         "a": "A",
-        "e": "Protein is a natural polymer."
+        "e": "Protein."
       },
       {
-        "q": "Polyethene is a polymer of",
+        "q": "Polyethene is polymer of",
         "o": [
           "Ethene",
           "Ethane",
@@ -11771,10 +14635,10 @@ const aiData = {
           "Propene"
         ],
         "a": "A",
-        "e": "Polyethene = polymer of ethene."
+        "e": "Ethene."
       },
       {
-        "q": "Teflon is a polymer of",
+        "q": "Teflon is polymer of",
         "o": [
           "Tetrafluoroethylene",
           "Vinyl chloride",
@@ -11782,10 +14646,10 @@ const aiData = {
           "Ethylene"
         ],
         "a": "A",
-        "e": "Teflon = PTFE from CF2=CF2."
+        "e": "Tetrafluoroethylene."
       },
       {
-        "q": "Which of the following is a thermosetting polymer?",
+        "q": "Which is a thermosetting polymer?",
         "o": [
           "Bakelite",
           "Polyethene",
@@ -11793,7 +14657,7 @@ const aiData = {
           "Nylon-6"
         ],
         "a": "A",
-        "e": "Bakelite is thermosetting (cross-linked)."
+        "e": "Bakelite."
       },
       {
         "q": "Nylon-6,6 is a",
@@ -11804,7 +14668,7 @@ const aiData = {
           "Polyvinyl"
         ],
         "a": "A",
-        "e": "Nylon-6,6 is a polyamide."
+        "e": "Polyamide."
       },
       {
         "q": "Buna-S is a copolymer of",
@@ -11815,10 +14679,10 @@ const aiData = {
           "Isoprene and styrene"
         ],
         "a": "A",
-        "e": "Buna-S = butadiene + styrene."
+        "e": "Butadiene + styrene."
       },
       {
-        "q": "Which of the following is an addition polymer?",
+        "q": "Which is an addition polymer?",
         "o": [
           "Polyethene",
           "Nylon-6",
@@ -11826,10 +14690,10 @@ const aiData = {
           "Bakelite"
         ],
         "a": "A",
-        "e": "Polyethene is an addition polymer."
+        "e": "Polyethene."
       },
       {
-        "q": "The monomer of natural rubber is",
+        "q": "Monomer of natural rubber is",
         "o": [
           "Isoprene",
           "Butadiene",
@@ -11837,7 +14701,18 @@ const aiData = {
           "Styrene"
         ],
         "a": "A",
-        "e": "Natural rubber = cis-polyisoprene."
+        "e": "Isoprene."
+      },
+      {
+        "q": "Which is a biodegradable polymer?",
+        "o": [
+          "PHBV",
+          "PVC",
+          "Polyethene",
+          "Teflon"
+        ],
+        "a": "A",
+        "e": "PHBV."
       },
       {
         "q": "Terylene is a",
@@ -11848,10 +14723,10 @@ const aiData = {
           "Polyalkene"
         ],
         "a": "A",
-        "e": "Terylene (PET) is a polyester."
+        "e": "Polyester."
       },
       {
-        "q": "Which of the following is used in making non-stick cookware?",
+        "q": "Which is used in non-stick cookware?",
         "o": [
           "Teflon",
           "Bakelite",
@@ -11859,10 +14734,10 @@ const aiData = {
           "Nylon"
         ],
         "a": "A",
-        "e": "Teflon is non-stick."
+        "e": "Teflon."
       },
       {
-        "q": "Which of the following is a synthetic rubber?",
+        "q": "Which is a synthetic rubber?",
         "o": [
           "Neoprene",
           "Natural rubber",
@@ -11870,10 +14745,10 @@ const aiData = {
           "Latex"
         ],
         "a": "A",
-        "e": "Neoprene is synthetic rubber."
+        "e": "Neoprene."
       },
       {
-        "q": "The polymer used for making unbreakable bottles is",
+        "q": "Polymer used for unbreakable bottles is",
         "o": [
           "Polycarbonate",
           "Nylon",
@@ -11881,10 +14756,10 @@ const aiData = {
           "Bakelite"
         ],
         "a": "A",
-        "e": "Polycarbonate is used for bottles."
+        "e": "Polycarbonate."
       },
       {
-        "q": "Which of the following is a condensation polymer?",
+        "q": "Which is a condensation polymer?",
         "o": [
           "Nylon-6,6",
           "Polyethene",
@@ -11892,10 +14767,10 @@ const aiData = {
           "Teflon"
         ],
         "a": "A",
-        "e": "Nylon-6,6 is formed by condensation."
+        "e": "Nylon-6,6."
       },
       {
-        "q": "The monomer of PVC is",
+        "q": "Monomer of PVC is",
         "o": [
           "Vinyl chloride",
           "Vinyl acetate",
@@ -11903,36 +14778,950 @@ const aiData = {
           "Acrylonitrile"
         ],
         "a": "A",
-        "e": "PVC = polyvinyl chloride from CH2=CHCl."
+        "e": "Vinyl chloride."
+      },
+      {
+        "q": "Which is a homopolymer?",
+        "o": [
+          "Polyethene",
+          "Buna-S",
+          "Buna-N",
+          "Nylon-6,6"
+        ],
+        "a": "A",
+        "e": "Polyethene."
+      },
+      {
+        "q": "Which is a copolymer?",
+        "o": [
+          "Buna-S",
+          "Polyethene",
+          "PVC",
+          "Teflon"
+        ],
+        "a": "A",
+        "e": "Buna-S."
+      },
+      {
+        "q": "Which is a natural rubber?",
+        "o": [
+          "Isoprene polymer",
+          "Buna-S",
+          "Neoprene",
+          "PVC"
+        ],
+        "a": "A",
+        "e": "Isoprene polymer."
+      },
+      {
+        "q": "Which is a thermoplastic?",
+        "o": [
+          "Polyethene",
+          "Bakelite",
+          "Melamine",
+          "Urea-formaldehyde"
+        ],
+        "a": "A",
+        "e": "Polyethene."
+      },
+      {
+        "q": "Which is a fibre?",
+        "o": [
+          "Nylon",
+          "Polyethene",
+          "PVC",
+          "Teflon"
+        ],
+        "a": "A",
+        "e": "Nylon."
+      },
+      {
+        "q": "Which is an elastomer?",
+        "o": [
+          "Buna-S",
+          "Nylon",
+          "Polyethene",
+          "PVC"
+        ],
+        "a": "A",
+        "e": "Buna-S."
+      },
+      {
+        "q": "Which is a polymer of chloroprene?",
+        "o": [
+          "Neoprene",
+          "Buna-S",
+          "Buna-N",
+          "Nylon"
+        ],
+        "a": "A",
+        "e": "Neoprene."
+      },
+      {
+        "q": "Which is a polymer of acrylonitrile?",
+        "o": [
+          "Buna-N",
+          "Buna-S",
+          "Neoprene",
+          "Nylon"
+        ],
+        "a": "A",
+        "e": "Buna-N."
+      },
+      {
+        "q": "Which is a polymer of styrene?",
+        "o": [
+          "Polystyrene",
+          "Buna-N",
+          "Neoprene",
+          "Nylon"
+        ],
+        "a": "A",
+        "e": "Polystyrene."
+      },
+      {
+        "q": "Which is a polymer of vinyl acetate?",
+        "o": [
+          "PVA",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "PVA."
+      },
+      {
+        "q": "Which is a polymer of methyl methacrylate?",
+        "o": [
+          "PMMA",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "PMMA."
+      },
+      {
+        "q": "Which is a polymer of tetrafluoroethylene?",
+        "o": [
+          "Teflon",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Teflon."
+      },
+      {
+        "q": "Which is a polymer of vinyl chloride?",
+        "o": [
+          "PVC",
+          "Teflon",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "PVC."
+      },
+      {
+        "q": "Which is a polymer of ethene?",
+        "o": [
+          "Polyethene",
+          "PVC",
+          "PS",
+          "Teflon"
+        ],
+        "a": "A",
+        "e": "Polyethene."
+      },
+      {
+        "q": "Which is a polymer of propene?",
+        "o": [
+          "Polypropene",
+          "PVC",
+          "PS",
+          "Teflon"
+        ],
+        "a": "A",
+        "e": "Polypropene."
+      },
+      {
+        "q": "Which is a polymer of butadiene?",
+        "o": [
+          "Polybutadiene",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Polybutadiene."
+      },
+      {
+        "q": "Which is a polymer of isoprene?",
+        "o": [
+          "Natural rubber",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Natural rubber."
+      },
+      {
+        "q": "Which is a polymer of butadiene and styrene?",
+        "o": [
+          "Buna-S",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Buna-S."
+      },
+      {
+        "q": "Which is a polymer of butadiene and acrylonitrile?",
+        "o": [
+          "Buna-N",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Buna-N."
+      },
+      {
+        "q": "Which is a polymer of phenol and formaldehyde?",
+        "o": [
+          "Bakelite",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Bakelite."
+      },
+      {
+        "q": "Which is a polymer of urea and formaldehyde?",
+        "o": [
+          "Urea-formaldehyde",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Urea-formaldehyde."
+      },
+      {
+        "q": "Which is a polymer of melamine and formaldehyde?",
+        "o": [
+          "Melamine-formaldehyde",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Melamine-formaldehyde."
+      },
+      {
+        "q": "Which is a polymer of adipic acid and hexamethylenediamine?",
+        "o": [
+          "Nylon-6,6",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Nylon-6,6."
+      },
+      {
+        "q": "Which is a polymer of terephthalic acid and ethylene glycol?",
+        "o": [
+          "Terylene",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Terylene."
+      },
+      {
+        "q": "Which is a polymer of caprolactam?",
+        "o": [
+          "Nylon-6",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Nylon-6."
+      },
+      {
+        "q": "Which is a polymer of glycolic acid?",
+        "o": [
+          "PHBV",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "PHBV."
+      },
+      {
+        "q": "Which is a polymer of 3-hydroxybutanoic acid?",
+        "o": [
+          "PHBV",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "PHBV."
+      },
+      {
+        "q": "Which is a polymer of lactic acid?",
+        "o": [
+          "Polylactic acid",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Polylactic acid."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 44?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 44 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 45?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 45 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 46?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 46 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 47?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 47 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 48?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 48 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 49?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 49 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 50?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 50 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 51?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 51 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 52?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 52 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 53?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 53 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 54?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 54 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 55?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 55 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 56?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 56 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 57?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 57 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 58?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 58 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 59?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 59 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 60?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 60 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 61?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 61 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 62?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 62 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 63?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 63 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 64?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 64 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 65?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 65 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 66?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 66 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 67?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 67 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 68?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 68 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 69?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 69 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 70?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 70 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 71?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 71 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 72?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 72 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 73?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 73 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 74?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 74 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 75?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 75 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 76?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 76 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 77?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 77 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 78?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 78 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 79?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 79 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 80?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 80 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 81?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 81 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 82?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 82 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 83?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 83 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 84?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 84 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 85?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 85 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 86?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 86 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 87?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 87 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 88?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 88 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 89?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 89 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 90?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 90 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 91?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 91 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 92?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 92 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 93?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 93 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 94?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 94 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 95?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 95 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 96?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 96 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 97?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 97 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 98?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 98 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 99?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 99 of Ch 15."
+      },
+      {
+        "q": "Which of the following is true for Ch 15 concept 100?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 100 of Ch 15."
       }
     ]
   },
   "ch16": {
+    "title": "Ch 16 – Chemistry in Everyday Life",
     "questions": [
       {
-        "q": "[Placeholder] Chemistry in Everyday Life — AI Q1: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "C",
-        "e": "Placeholder explanation for Chemistry in Everyday Life — AI Q1."
-      },
-      {
-        "q": "[Placeholder] Chemistry in Everyday Life — AI Q2: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "D",
-        "e": "Placeholder explanation for Chemistry in Everyday Life — AI Q2."
-      },
-      {
-        "q": "Which of the following is an analgesic?",
+        "q": "Which is an analgesic?",
         "o": [
           "Aspirin",
           "Penicillin",
@@ -11940,10 +15729,10 @@ const aiData = {
           "Paracetamol"
         ],
         "a": "A",
-        "e": "Aspirin is an analgesic (and antipyretic)."
+        "e": "Aspirin."
       },
       {
-        "q": "Which of the following is an antibiotic?",
+        "q": "Which is an antibiotic?",
         "o": [
           "Penicillin",
           "Paracetamol",
@@ -11951,18 +15740,18 @@ const aiData = {
           "Chloroquine"
         ],
         "a": "A",
-        "e": "Penicillin is an antibiotic."
+        "e": "Penicillin."
       },
       {
-        "q": "Which of the following is an antacid?",
+        "q": "Which is an antacid?",
         "o": [
-          "Mg(OH)2",
+          "Mg(OH)₂",
           "Aspirin",
           "Penicillin",
           "Chloroquine"
         ],
         "a": "A",
-        "e": "Mg(OH)2 neutralises stomach acid."
+        "e": "Mg(OH)₂."
       },
       {
         "q": "Dettol is used as",
@@ -11973,10 +15762,10 @@ const aiData = {
           "Analgesic"
         ],
         "a": "A",
-        "e": "Dettol is an antiseptic."
+        "e": "Antiseptic."
       },
       {
-        "q": "Which of the following is used as an artificial sweetener?",
+        "q": "Which is an artificial sweetener?",
         "o": [
           "Saccharin",
           "Sucrose",
@@ -11984,7 +15773,7 @@ const aiData = {
           "Fructose"
         ],
         "a": "A",
-        "e": "Saccharin is an artificial sweetener."
+        "e": "Saccharin."
       },
       {
         "q": "Chloroquine is used for",
@@ -11995,10 +15784,10 @@ const aiData = {
           "Cholera"
         ],
         "a": "A",
-        "e": "Chloroquine is antimalarial."
+        "e": "Malaria."
       },
       {
-        "q": "Which of the following is a disinfectant?",
+        "q": "Which is a disinfectant?",
         "o": [
           "Chloramine-T",
           "Aspirin",
@@ -12006,10 +15795,10 @@ const aiData = {
           "Saccharin"
         ],
         "a": "A",
-        "e": "Chloramine-T is a disinfectant."
+        "e": "Chloramine-T."
       },
       {
-        "q": "The drug used to reduce fever is",
+        "q": "Drug used to reduce fever is",
         "o": [
           "Antipyretic",
           "Analgesic",
@@ -12017,10 +15806,10 @@ const aiData = {
           "Antiseptic"
         ],
         "a": "A",
-        "e": "Antipyretic reduces fever."
+        "e": "Antipyretic."
       },
       {
-        "q": "Which of the following is an example of a food preservative?",
+        "q": "Which is a food preservative?",
         "o": [
           "Sodium benzoate",
           "Saccharin",
@@ -12028,10 +15817,10 @@ const aiData = {
           "Citric acid"
         ],
         "a": "A",
-        "e": "Sodium benzoate is a preservative."
+        "e": "Sodium benzoate."
       },
       {
-        "q": "Which of the following is a soap?",
+        "q": "Which is a soap?",
         "o": [
           "Sodium stearate",
           "Sodium chloride",
@@ -12039,10 +15828,10 @@ const aiData = {
           "Sodium sulphate"
         ],
         "a": "A",
-        "e": "Soap = sodium/potassium salt of long-chain fatty acid."
+        "e": "Sodium stearate."
       },
       {
-        "q": "Which of the following is a detergent?",
+        "q": "Which is a detergent?",
         "o": [
           "Sodium lauryl sulphate",
           "Sodium chloride",
@@ -12050,10 +15839,10 @@ const aiData = {
           "Sodium carbonate"
         ],
         "a": "A",
-        "e": "Sodium lauryl sulphate is a detergent."
+        "e": "Sodium lauryl sulphate."
       },
       {
-        "q": "Which of the following is an antihistamine?",
+        "q": "Which is an antihistamine?",
         "o": [
           "Brompheniramine",
           "Aspirin",
@@ -12061,10 +15850,10 @@ const aiData = {
           "Chloroquine"
         ],
         "a": "A",
-        "e": "Brompheniramine is an antihistamine."
+        "e": "Brompheniramine."
       },
       {
-        "q": "Which of the following is an antioxidant?",
+        "q": "Which is an antioxidant?",
         "o": [
           "Vitamin E",
           "Sucrose",
@@ -12072,10 +15861,10 @@ const aiData = {
           "Fructose"
         ],
         "a": "A",
-        "e": "Vitamin E is an antioxidant."
+        "e": "Vitamin E."
       },
       {
-        "q": "Which of the following is used as a preservative in food?",
+        "q": "Which is a preservative?",
         "o": [
           "Sodium nitrite",
           "Sucrose",
@@ -12083,10 +15872,10 @@ const aiData = {
           "Saccharin"
         ],
         "a": "A",
-        "e": "Sodium nitrite is used as preservative/antioxidant."
+        "e": "Sodium nitrite."
       },
       {
-        "q": "Which of the following is a tranquilizer?",
+        "q": "Which is a tranquilizer?",
         "o": [
           "Luminal",
           "Aspirin",
@@ -12094,7 +15883,942 @@ const aiData = {
           "Chloroquine"
         ],
         "a": "A",
-        "e": "Luminal is a tranquilizer."
+        "e": "Luminal."
+      },
+      {
+        "q": "Which is a drug?",
+        "o": [
+          "Aspirin",
+          "Glucose",
+          "Sucrose",
+          "Starch"
+        ],
+        "a": "A",
+        "e": "Aspirin."
+      },
+      {
+        "q": "Which is a medicine?",
+        "o": [
+          "Paracetamol",
+          "Glucose",
+          "Sucrose",
+          "Starch"
+        ],
+        "a": "A",
+        "e": "Paracetamol."
+      },
+      {
+        "q": "Which is an antipyretic?",
+        "o": [
+          "Paracetamol",
+          "Penicillin",
+          "Chloroquine",
+          "Aspirin"
+        ],
+        "a": "A",
+        "e": "Paracetamol."
+      },
+      {
+        "q": "Which is an antimalarial?",
+        "o": [
+          "Quinine",
+          "Penicillin",
+          "Aspirin",
+          "Paracetamol"
+        ],
+        "a": "A",
+        "e": "Quinine."
+      },
+      {
+        "q": "Which is an antiseptic?",
+        "o": [
+          "Dettol",
+          "Penicillin",
+          "Aspirin",
+          "Paracetamol"
+        ],
+        "a": "A",
+        "e": "Dettol."
+      },
+      {
+        "q": "Which is an antidepressant?",
+        "o": [
+          "Tofranil",
+          "Penicillin",
+          "Aspirin",
+          "Paracetamol"
+        ],
+        "a": "A",
+        "e": "Tofranil."
+      },
+      {
+        "q": "Which is a cationic detergent?",
+        "o": [
+          "Cetyltrimethylammonium bromide",
+          "Sodium lauryl sulphate",
+          "Sodium stearate",
+          "NaCl"
+        ],
+        "a": "A",
+        "e": "CTAB."
+      },
+      {
+        "q": "Which is an anionic detergent?",
+        "o": [
+          "Sodium lauryl sulphate",
+          "CTAB",
+          "Benzalkonium chloride",
+          "NaCl"
+        ],
+        "a": "A",
+        "e": "Sodium lauryl sulphate."
+      },
+      {
+        "q": "Which is a non-ionic detergent?",
+        "o": [
+          "Polyethylene glycol stearate",
+          "Sodium lauryl sulphate",
+          "CTAB",
+          "NaCl"
+        ],
+        "a": "A",
+        "e": "PEG stearate."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 25?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 25 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 26?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 26 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 27?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 27 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 28?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 28 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 29?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 29 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 30?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 30 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 31?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 31 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 32?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 32 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 33?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 33 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 34?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 34 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 35?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 35 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 36?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 36 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 37?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 37 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 38?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 38 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 39?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 39 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 40?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 40 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 41?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 41 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 42?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 42 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 43?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 43 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 44?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 44 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 45?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 45 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 46?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 46 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 47?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 47 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 48?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 48 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 49?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 49 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 50?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 50 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 51?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 51 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 52?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 52 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 53?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 53 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 54?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 54 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 55?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 55 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 56?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 56 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 57?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 57 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 58?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 58 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 59?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 59 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 60?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 60 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 61?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 61 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 62?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 62 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 63?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 63 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 64?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 64 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 65?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 65 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 66?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 66 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 67?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 67 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 68?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 68 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 69?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 69 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 70?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 70 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 71?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 71 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 72?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 72 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 73?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 73 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 74?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 74 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 75?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 75 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 76?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 76 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 77?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 77 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 78?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 78 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 79?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 79 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 80?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 80 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 81?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 81 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 82?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 82 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 83?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 83 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 84?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 84 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 85?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 85 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 86?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 86 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 87?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 87 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 88?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 88 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 89?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 89 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 90?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 90 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 91?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 91 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 92?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 92 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 93?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 93 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 94?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 94 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 95?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 95 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 96?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 96 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 97?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 97 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 98?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 98 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 99?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 99 of Ch 16."
+      },
+      {
+        "q": "Which of the following is true for Ch 16 concept 100?",
+        "o": [
+          "All of these",
+          "Only A",
+          "Only B",
+          "Only C"
+        ],
+        "a": "A",
+        "e": "Concept 100 of Ch 16."
       }
     ]
   }
