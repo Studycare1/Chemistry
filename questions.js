@@ -5586,8 +5586,8 @@ const pyqData = {
             "CH3NH2",
             "(CH3)3N"
           ],
-          "a": "B",
-          "e": "Secondary ethylamine is most basic among given options."
+          "a": "D",
+          "e": "(CH3)3N is strongest base in aqueous solution (book key D)."
         },
         {
           "q": "Which of the following is the strongest base?",
@@ -5707,8 +5707,8 @@ const pyqData = {
             "(CH3)3N",
             "NH3"
           ],
-          "a": "B",
-          "e": "(CH3)2NH is most basic among these."
+          "a": "D",
+          "e": "(CH3)3N is strongest base in aqueous solution (book key D)."
         },
         {
           "q": "Which of the following is Hinsberg reagent?",
@@ -5752,7 +5752,7 @@ const pyqData = {
             "(C2H5)2NH"
           ],
           "a": "D",
-          "e": "(C2H5)2NH is most basic."
+          "e": "(CH3)3N is strongest base in aqueous solution (book key D)."
         },
         {
           "q": "Reaction of primary amine with chloroform in the presence of alcoholic KOH is called ?",
@@ -6067,6 +6067,131 @@ const pyqData = {
           "e": "Luminal (barbiturate) is used as tranquilizer (book key A)."
         }
       ]
+    },
+    "sectionD": {
+      "questions": [
+        {
+          "q": "Ascorbic acid is a",
+          "o": [
+            "Vitamin",
+            "Enzyme",
+            "Protein",
+            "Amino acid"
+          ],
+          "a": "A",
+          "e": "Ascorbic acid is Vitamin C."
+        },
+        {
+          "q": "Vitamin A is known as",
+          "o": [
+            "Ascorbic acid",
+            "Retinol",
+            "Calciferol",
+            "Tocopherol"
+          ],
+          "a": "B",
+          "e": "Vitamin A = retinol."
+        },
+        {
+          "q": "The human body does not produce",
+          "o": [
+            "Enzyme",
+            "DNA",
+            "Vitamin",
+            "Hormones"
+          ],
+          "a": "C",
+          "e": "Vitamins are not synthesised by our body (mostly obtained from diet)."
+        },
+        {
+          "q": "Vitamin C is",
+          "o": [
+            "Ascorbic acid",
+            "Nicotinic acid",
+            "Citric acid",
+            "Tartaric acid"
+          ],
+          "a": "A",
+          "e": "Vitamin C = ascorbic acid."
+        },
+        {
+          "q": "Which one of the following contains cobalt?",
+          "o": [
+            "Chlorophyll",
+            "Haemoglobin",
+            "Vitamin C",
+            "Vitamin B12"
+          ],
+          "a": "D",
+          "e": "Vitamin B12 contains cobalt."
+        },
+        {
+          "q": "Magnesium is an important component of which biomolecule ?",
+          "o": [
+            "Haemoglobin",
+            "Chlorophyll",
+            "Florigen",
+            "ATP"
+          ],
+          "a": "B",
+          "e": "Chlorophyll contains Mg as central metal."
+        },
+        {
+          "q": "Which of the following vitamins are soluble in water?",
+          "o": [
+            "A and B",
+            "C and D",
+            "B and C",
+            "A and D"
+          ],
+          "a": "C",
+          "e": "B and C vitamins are water-soluble; A, D, E, K are fat-soluble."
+        },
+        {
+          "q": "Which of the following diseases is caused due to the deficiency of Vitamin E ?",
+          "o": [
+            "Beri-beri",
+            "Scurvy",
+            "Anti-fertility",
+            "None of these"
+          ],
+          "a": "C",
+          "e": "Vitamin E deficiency causes anti-fertility / muscular dystrophy."
+        },
+        {
+          "q": "A vitamin which plays a vital role in the coagulating property of blood is",
+          "o": [
+            "Vitamin A",
+            "Vitamin D",
+            "Vitamin E",
+            "Vitamin K"
+          ],
+          "a": "D",
+          "e": "Vitamin K helps in blood clotting."
+        },
+        {
+          "q": "Vitamin B12 contains",
+          "o": [
+            "Cobalt",
+            "Magnesium",
+            "Iron",
+            "Nickel"
+          ],
+          "a": "A",
+          "e": "Vitamin B12 contains cobalt."
+        },
+        {
+          "q": "Riboflavin is the chemical name of which of the following?",
+          "o": [
+            "Vitamin B1",
+            "Vitamin B2",
+            "Vitamin B6",
+            "Vitamin B complex"
+          ],
+          "a": "B",
+          "e": "Riboflavin = Vitamin B2."
+        }
+      ]
     }
   },
   "ch15": {
@@ -6265,8 +6390,8 @@ const pyqData = {
             "Sodium nitrite",
             "Sodium gluconate"
           ],
-          "a": "C",
-          "e": "Sodium nitrite is used as an antioxidant/preservative."
+          "a": "A",
+          "e": "Citric acid is used as an antioxidant (book key A)."
         }
       ]
     }
@@ -6400,8 +6525,8 @@ const pyqData = {
             "Cholera",
             "Tuberculosis"
           ],
-          "a": "B",
-          "e": "Hydrazine derivative (isoniazid) is used for tuberculosis; key marks typhoid (B) as per book."
+          "a": "D",
+          "e": "Hydrazine derivative (isoniazid) is used for tuberculosis (book key D)."
         },
         {
           "q": "Which of the following is an alkaloid?",
