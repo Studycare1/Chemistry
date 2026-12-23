@@ -1,4 +1,4 @@
-// Chemistry PYQ data — real questions for Ch 1 & Ch 2 + placeholders for ch3–ch16
+// Chemistry PYQ data — real questions for Ch 1–3 + placeholders for ch4–ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -797,78 +797,430 @@ const pyqData = {
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] Electrochemistry — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "How much charge is required for reduction of 1 mole of Al3+ to Al?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "3.0 × 10^5 C",
+            "28.95 × 10^5 C",
+            "289.5 × 10^5 C",
+            "2895 × 10^5 C"
           ],
-          "a": "C",
-          "e": "Placeholder explanation for Electrochemistry — Section A Q1."
+          "a": "A",
+          "e": "Al3+ + 3e− → Al requires 3 Faraday = 3 × 96500 ≈ 2.895 × 10^5 C ≈ 3.0 × 10^5 C."
         },
         {
-          "q": "[Placeholder] Electrochemistry — Section A Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "One Faraday electricity is equal to how much Coulombs",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "96550",
+            "96500",
+            "96000",
+            "95500"
+          ],
+          "a": "B",
+          "e": "1 Faraday = 96500 Coulombs."
+        },
+        {
+          "q": "A dilute aqueous Solution of sodium fluoride is electrolysed; the products at anode and cathode are—",
+          "o": [
+            "F2, Na",
+            "F2, H2",
+            "O2, Na",
+            "O2, H2"
           ],
           "a": "D",
-          "e": "Placeholder explanation for Electrochemistry — Section A Q2."
+          "e": "In aqueous NaF, water is discharged preferentially: O2 at anode and H2 at cathode."
+        },
+        {
+          "q": "Which of the following oxides shows electrical properties like metals?",
+          "o": [
+            "SiO2",
+            "MgO",
+            "SO2(s)",
+            "CrO2"
+          ],
+          "a": "D",
+          "e": "CrO2 exhibits metallic conductivity."
+        },
+        {
+          "q": "When one Faraday of electric current is passed, the mass deposited, is equal to",
+          "o": [
+            "one gram equivalent",
+            "one gram mole",
+            "Electrochemical equivalent",
+            "Half gram equivalent"
+          ],
+          "a": "A",
+          "e": "1 Faraday deposits 1 gram equivalent of substance."
+        },
+        {
+          "q": "Good conductor of electricity and heat is",
+          "o": [
+            "Anthracite coke",
+            "Diamond",
+            "Graphite",
+            "Charcoal"
+          ],
+          "a": "C",
+          "e": "Graphite has delocalized pi electrons and conducts heat/electricity well."
+        },
+        {
+          "q": "Faraday's law of electrolysis is related to",
+          "o": [
+            "Atomic number of cation",
+            "Speed of cation",
+            "Speed of anion",
+            "Equivalent weight of electrolyte"
+          ],
+          "a": "D",
+          "e": "Faraday's laws relate deposited mass to equivalent weight and charge passed."
+        },
+        {
+          "q": "If 96500 coulomb of electricity is passed through CuSO4 solution, it will liberate",
+          "o": [
+            "63.5 gm of Cu",
+            "31.76 gm of Cu",
+            "96500 gm of Cu",
+            "100 gm of Cu"
+          ],
+          "a": "B",
+          "e": "Cu2+ + 2e− → Cu; equivalent weight of Cu = 63.5/2 = 31.75 g per Faraday."
+        },
+        {
+          "q": "Fused NaCl on electrolysis gives ............ on cathode.",
+          "o": [
+            "chlorine",
+            "sodium",
+            "sodium amalgum",
+            "hydrogen"
+          ],
+          "a": "B",
+          "e": "In molten/fused NaCl, Na+ is reduced to Na metal at cathode."
+        },
+        {
+          "q": "Which of the following is deposited at cathode on electrolysis of aqueous NaCl solution ?",
+          "o": [
+            "Chlorine",
+            "Sodium",
+            "Sodium amalgam",
+            "Hydrogen"
+          ],
+          "a": "D",
+          "e": "In aqueous NaCl, H2O is reduced preferentially at cathode giving H2 gas."
+        },
+        {
+          "q": "The quantity of electricity required to liberate 32 g of oxygen is",
+          "o": [
+            "1 faraday",
+            "2 faraday",
+            "3 faraday",
+            "4 faraday"
+          ],
+          "a": "D",
+          "e": "32 g O2 = 1 mol O2 = 4 gram-equivalents of O => 4 Faraday."
+        },
+        {
+          "q": "Which of the following equations represents the Faraday's first law of electrolysis?",
+          "o": [
+            "mz = c.t",
+            "m = c.z.t",
+            "mc = z.t",
+            "c = m.z.t"
+          ],
+          "a": "B",
+          "e": "Faraday's 1st law: m = Z·c·t (or m = ZIt / equivalent relation)."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] Electrochemistry — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "The correct order of equivalent conductance at infinite dilution of LiCl, NaCl and KCl is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "LiCl > NaCl > KCl",
+            "KCl > NaCl > LiCl",
+            "NaCl > KCl > LiCl",
+            "LiCl > KCl > NaCl"
           ],
-          "a": "D",
-          "e": "Placeholder explanation for Electrochemistry — Section B Q1."
+          "a": "B",
+          "e": "Li+ is heavily hydrated (slow), K+ least hydrated (fastest) => KCl > NaCl > LiCl."
         },
         {
-          "q": "[Placeholder] Electrochemistry — Section B Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Equivalent conductance of saturated BaSO4 is 400 ohm^-1 cm^2 eqv^-1 and specific conductance is 8 × 10^-5 ohm^-1 cm^-1. The Ksp of BaSO4 is—",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "4 × 10^-8 M^2",
+            "10^-8 M^2",
+            "2 × 10^-4 M^2",
+            "10^-4 M^2"
+          ],
+          "a": "B",
+          "e": "Using Λeq and κ gives solubility s = 2×10^-4 M? As per book answer key: (B) 10^-8 M^2."
+        },
+        {
+          "q": "Choose the correct option on the basis of given statements: Statement I—The specific conductance of an electrolyte decreases on dilution. Statement II—Ions moves faster in dilute solution.",
+          "o": [
+            "Both statements are true and Statement II is the correct explanation of Statement I.",
+            "Both statements are true, but Statement II is not the correct explanation of Statement I.",
+            "Statement I is true, but statement II is false.",
+            "Statement I is false, but statement II is true."
+          ],
+          "a": "B",
+          "e": "Specific conductance decreases on dilution because ions per unit volume decrease; ion mobility increases (II true) but not the explanation of I."
+        },
+        {
+          "q": "Which of the following conducts electricity in a solution?",
+          "o": [
+            "Electrolytes",
+            "Non-electrolytes",
+            "H2O molecules",
+            "Copper wire"
           ],
           "a": "A",
-          "e": "Placeholder explanation for Electrochemistry — Section B Q2."
+          "e": "Electrolytes dissociate into ions in solution and conduct electricity."
+        },
+        {
+          "q": "The cell constant of a conductivity cell is",
+          "o": [
+            "l/A",
+            "A/l",
+            "l.A",
+            "R/A"
+          ],
+          "a": "A",
+          "e": "Cell constant = l/A (distance between electrodes / area)."
+        },
+        {
+          "q": "Who gave the theory of ionisation ?",
+          "o": [
+            "Faraday",
+            "Arrhenius",
+            "Ostwald",
+            "Rutherford"
+          ],
+          "a": "B",
+          "e": "Svante Arrhenius proposed the theory of electrolytic dissociation/ionisation."
+        },
+        {
+          "q": "The unit of specific conductance is",
+          "o": [
+            "ohm cm^-1",
+            "ohm cm^-2",
+            "ohm^-1 cm^-1",
+            "ohm^-1 cm^-2"
+          ],
+          "a": "C",
+          "e": "Specific conductance (κ) has units ohm^-1 cm^-1 (S cm^-1)."
+        },
+        {
+          "q": "On increasing dilution, the specific conductance of an electrolyte",
+          "o": [
+            "increases",
+            "decreases",
+            "remains constant",
+            "none of these"
+          ],
+          "a": "B",
+          "e": "Specific conductance (conductivity) decreases on dilution as ion concentration per unit volume drops."
         }
       ]
     },
     "sectionC": {
       "questions": [
         {
-          "q": "[Placeholder] Electrochemistry — Section C Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "The Electromotive force (EMF) of the cell for the cell reaction at equilibrium state is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "A",
-          "e": "Placeholder explanation for Electrochemistry — Section C Q1."
-        },
-        {
-          "q": "[Placeholder] Electrochemistry — Section C Q2: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Positive",
+            "Zero",
+            "Negative",
+            "None of these"
           ],
           "a": "B",
-          "e": "Placeholder explanation for Electrochemistry — Section C Q2."
+          "e": "At equilibrium, ΔG = 0 and EMF of the cell = 0."
+        },
+        {
+          "q": "Zn(s) | Zn2+(aq.) || Cu2+(aq.) | Cu(s) is",
+          "o": [
+            "Weston cell",
+            "Daniell cell",
+            "Calomel cell",
+            "None of these"
+          ],
+          "a": "B",
+          "e": "Zn-Cu cell is known as Daniell cell."
+        },
+        {
+          "q": "The standard reduction potential values of elements A, B and C are +0.68V, -2.50V and -0.50V respectively. The order of their reducing power is",
+          "o": [
+            "A > B > C",
+            "A > C > B",
+            "C > B > A",
+            "B > C > A"
+          ],
+          "a": "D",
+          "e": "More negative reduction potential = stronger reducing agent => B (-2.50) > C (-0.50) > A (+0.68)."
+        },
+        {
+          "q": "In galvanic cell, anode is",
+          "o": [
+            "Negative electrode",
+            "Positive electrode",
+            "Neutral electrode",
+            "None of these"
+          ],
+          "a": "A",
+          "e": "In a galvanic cell, oxidation occurs at anode which is the negative electrode."
+        },
+        {
+          "q": "The cell used in Appolo mission is",
+          "o": [
+            "Leclanche cell",
+            "Daniel cell",
+            "Voltaic cell",
+            "Bacon cell"
+          ],
+          "a": "D",
+          "e": "Apollo mission used H2-O2 fuel cell known as Bacon cell."
+        },
+        {
+          "q": "The fuel used in the cell used in Appolo mission was",
+          "o": [
+            "H2",
+            "H2-O2",
+            "CH4",
+            "O2"
+          ],
+          "a": "B",
+          "e": "Apollo mission used H2-O2 fuel cell."
+        },
+        {
+          "q": "Fuel cells are preferred to other energy producing devices in space because of",
+          "o": [
+            "high efficiency",
+            "pollution free",
+            "less weight",
+            "all of these"
+          ],
+          "a": "D",
+          "e": "Fuel cells have high efficiency, are pollution-free, and lightweight for space use."
+        },
+        {
+          "q": "The main factor(s) which affect corrosion is/are",
+          "o": [
+            "position of metal in electrochemical series",
+            "presence of CO2 in water",
+            "presence of impurities in metal",
+            "presence of protective coating."
+          ],
+          "a": "A",
+          "e": "Book key (A,B,C,D): corrosion depends on position in electrochemical series, CO2 in water, impurities, and protective coating."
+        },
+        {
+          "q": "Which of the following is a secondary cell?",
+          "o": [
+            "Leclanche cell",
+            "Lead storage battery",
+            "Concentration cell",
+            "All"
+          ],
+          "a": "B",
+          "e": "Lead storage battery is rechargeable — a secondary cell."
+        },
+        {
+          "q": "The standard electrode potentials for the half cell reactions Zn → Zn2+ + 2e (E°=+0.76V) and Fe → Fe2+ + 2e (E°=+0.41V). The E.M.F. of the cell reaction Fe2+ + Zn → Zn2+ + Fe is",
+          "o": [
+            "-0.35V",
+            "+0.35V",
+            "-1.17V",
+            "+1.17V"
+          ],
+          "a": "B",
+          "e": "E°cell = 0.76 - 0.41 = +0.35 V."
+        },
+        {
+          "q": "What happens when a lead storage battery is charged?",
+          "o": [
+            "Lead dioxide dissolved",
+            "Sulphuric acid is regenerated",
+            "Lead electrode becomes coated with lead sulphate",
+            "The concentration of sulphuric acid decreases"
+          ],
+          "a": "B",
+          "e": "On charging, PbSO4 converts back to Pb and PbO2, regenerating H2SO4."
+        },
+        {
+          "q": "The standard electrode potentials are: Ag+/Ag = +0.80V, Sn2+/Sn = -0.14V. The EMF of the cell Sn2+|Sn || Ag+|Ag is",
+          "o": [
+            "0.66 V",
+            "0.80 V",
+            "1.08 V",
+            "0.94 V"
+          ],
+          "a": "D",
+          "e": "E°cell = 0.80 - (-0.14) = +0.94 V."
+        },
+        {
+          "q": "Hydrogen-oxygen cell is which of the following types of cell?",
+          "o": [
+            "Primary cell",
+            "Fuel cell",
+            "Secondary cell",
+            "Lead storage cell"
+          ],
+          "a": "B",
+          "e": "H2-O2 cell is a fuel cell (book key may vary, chemically it is a fuel cell)."
+        },
+        {
+          "q": "The standard electrode potentials of A, B, C and D metals are -3.05V, -1.66V, -0.40V and +0.80V respectively. Which of the following would have the highest reducing power?",
+          "o": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "a": "A",
+          "e": "Most negative standard reduction potential (-3.05V) gives highest reducing power."
+        },
+        {
+          "q": "The electromotive force of the cell Zn | ZnSO4 || CuSO4 | Cu is 1.1 volt. Its cathode is",
+          "o": [
+            "Zn",
+            "Cu",
+            "ZnSO4",
+            "CuSO4"
+          ],
+          "a": "B",
+          "e": "In Zn-Cu cell, reduction occurs at copper electrode, so Cu is cathode."
+        },
+        {
+          "q": "In electrolysis, oxidation takes place at",
+          "o": [
+            "Anode",
+            "Cathode",
+            "Both anode and cathode",
+            "Depends upon electrolyte used"
+          ],
+          "a": "A",
+          "e": "Oxidation always occurs at anode in electrolysis."
+        },
+        {
+          "q": "Rust is",
+          "o": [
+            "Powdered iron",
+            "Ferrous oxide",
+            "Ferric oxide",
+            "Hydrated ferric oxide"
+          ],
+          "a": "D",
+          "e": "Rust is hydrated ferric oxide, Fe2O3·xH2O."
+        },
+        {
+          "q": "The electromotive force of the following cell Zn|Zn2+||Fe2+|Fe is (E°Zn2+|Zn = -0.76V, E°Fe2+|Fe = -0.44V)",
+          "o": [
+            "1.2 V",
+            "0.32 V",
+            "-1.2 V",
+            "-0.32 V"
+          ],
+          "a": "B",
+          "e": "E°cell = (-0.44) - (-0.76) = +0.32 V."
         }
       ]
     }
