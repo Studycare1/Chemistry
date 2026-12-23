@@ -1826,182 +1826,865 @@ const aiData = {
     ]
   },
   "ch3": {
+    "title": "Ch 3 – Electrochemistry",
     "questions": [
       {
-        "q": "[Placeholder] Electrochemistry — AI Q1: Real question yahan aayega (photo se replace karna)",
+        "q": "The molar conductivity of a 0.1 M KCl solution is 129 S cm² mol⁻¹. Its conductivity is",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
+          "12.9 S cm⁻¹",
+          "0.0129 S cm⁻¹",
+          "1.29 S cm⁻¹",
+          "1290 S cm⁻¹"
         ],
         "a": "B",
-        "e": "Placeholder explanation for Electrochemistry — AI Q1."
+        "e": "κ = Λₘ × C/1000 = 129 × 0.1/1000 = 0.0129 S cm⁻¹."
       },
       {
-        "q": "[Placeholder] Electrochemistry — AI Q2: Real question yahan aayega (photo se replace karna)",
+        "q": "When a lead storage battery is discharged, which of the following is consumed?",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "C",
-        "e": "Placeholder explanation for Electrochemistry — AI Q2."
-      },
-      {
-        "q": "The SI unit of molar conductivity is",
-        "o": [
-          "S m² mol−1",
-          "S cm² mol−1",
-          "S m−1",
-          "Ω m"
+          "H₂SO₄",
+          "PbSO₄",
+          "H₂O only",
+          "PbO₂ only"
         ],
         "a": "A",
-        "e": "Molar conductivity unit: S m² mol−1."
+        "e": "During discharge, H₂SO₄ is consumed and PbSO₄ is formed at both electrodes."
       },
       {
-        "q": "Which of the following is a primary cell?",
+        "q": "In the electrolysis of aqueous CuSO₄ using Pt electrodes, the product at cathode is",
+        "o": [
+          "Cu",
+          "H₂",
+          "O₂",
+          "SO₂"
+        ],
+        "a": "A",
+        "e": "Cu²⁺ is preferentially reduced at cathode (Cu deposited)."
+      },
+      {
+        "q": "In the electrolysis of aqueous CuSO₄ using Pt electrodes, the product at anode is",
+        "o": [
+          "O₂",
+          "Cu",
+          "H₂",
+          "SO₂"
+        ],
+        "a": "A",
+        "e": "H₂O is oxidised at anode -> O₂."
+      },
+      {
+        "q": "Which of the following is used as a depolariser in a dry cell?",
+        "o": [
+          "MnO₂",
+          "ZnCl₂",
+          "NH₄Cl",
+          "Graphite"
+        ],
+        "a": "A",
+        "e": "MnO₂ acts as depolariser (oxidising agent) in dry cell."
+      },
+      {
+        "q": "The electrolyte used in a dry cell is",
+        "o": [
+          "NH₄Cl and ZnCl₂ paste",
+          "H₂SO₄",
+          "KOH",
+          "NaCl solution"
+        ],
+        "a": "A",
+        "e": "Moist paste of NH₄Cl and ZnCl₂."
+      },
+      {
+        "q": "In a dry cell, the anode is",
+        "o": [
+          "Zinc container",
+          "Carbon rod",
+          "MnO₂",
+          "Graphite"
+        ],
+        "a": "A",
+        "e": "Zinc container acts as anode."
+      },
+      {
+        "q": "In a dry cell, the cathode is",
+        "o": [
+          "Carbon rod",
+          "Zinc container",
+          "MnO₂",
+          "NH₄Cl"
+        ],
+        "a": "A",
+        "e": "Carbon rod surrounded by MnO₂ acts as cathode."
+      },
+      {
+        "q": "The standard EMF of a Daniell cell is approximately",
+        "o": [
+          "1.10 V",
+          "0.76 V",
+          "1.36 V",
+          "2.0 V"
+        ],
+        "a": "A",
+        "e": "E°cell(Zn/Cu) = 1.10 V."
+      },
+      {
+        "q": "The standard electrode potential of Zn²⁺/Zn is −0.76 V and Cu²⁺/Cu is +0.34 V. The EMF of the cell is",
+        "o": [
+          "1.10 V",
+          "0.42 V",
+          "−1.10 V",
+          "0.76 V"
+        ],
+        "a": "A",
+        "e": "Ecell = 0.34 − (−0.76) = 1.10 V."
+      },
+      {
+        "q": "For the cell reaction Zn + Cu²⁺ -> Zn²⁺ + Cu, ΔG° is",
+        "o": [
+          "−212.3 kJ mol⁻¹",
+          "+212.3 kJ mol⁻¹",
+          "−106 kJ mol⁻¹",
+          "Zero"
+        ],
+        "a": "A",
+        "e": "ΔG° = −nFE° = −2×96500×1.10 ≈ −212 kJ/mol."
+      },
+      {
+        "q": "The relation between equilibrium constant K and E°cell is",
+        "o": [
+          "E° = (0.0591/n) log K",
+          "E° = (n/0.0591) log K",
+          "E° = 0.0591 log K",
+          "E° = (0.0591/n) K"
+        ],
+        "a": "A",
+        "e": "E°cell = (0.0591/n) log K at 298 K."
+      },
+      {
+        "q": "A Galvanic cell converts",
+        "o": [
+          "Chemical energy into electrical energy",
+          "Electrical energy into chemical energy",
+          "Heat into electricity",
+          "Light into electricity"
+        ],
+        "a": "A",
+        "e": "Galvanic cell: chemical -> electrical energy."
+      },
+      {
+        "q": "An electrolytic cell converts",
+        "o": [
+          "Electrical energy into chemical energy",
+          "Chemical energy into electrical energy",
+          "Heat into electricity",
+          "Light into electricity"
+        ],
+        "a": "A",
+        "e": "Electrolytic cell: electrical -> chemical energy."
+      },
+      {
+        "q": "Which of the following is NOT a characteristic of a galvanic cell?",
+        "o": [
+          "Requires external power supply",
+          "Spontaneous reaction",
+          "Produces electricity",
+          "Redox reaction occurs"
+        ],
+        "a": "A",
+        "e": "Galvanic cell does not need external power; spontaneous."
+      },
+      {
+        "q": "In the reaction 2Ag⁺ + Cu -> 2Ag + Cu²⁺, the oxidizing agent is",
+        "o": [
+          "Ag⁺",
+          "Cu",
+          "Ag",
+          "Cu²⁺"
+        ],
+        "a": "A",
+        "e": "Ag⁺ is reduced, so it is the oxidising agent."
+      },
+      {
+        "q": "In the reaction Zn + 2H⁺ -> Zn²⁺ + H₂, the reducing agent is",
+        "o": [
+          "Zn",
+          "H⁺",
+          "Zn²⁺",
+          "H₂"
+        ],
+        "a": "A",
+        "e": "Zn is oxidised, so it is the reducing agent."
+      },
+      {
+        "q": "The number of electrons involved in the reaction Cr₂O₇²⁻ + 14H⁺ + 6e⁻ -> 2Cr³⁺ + 7H₂O is",
+        "o": [
+          "6",
+          "3",
+          "7",
+          "14"
+        ],
+        "a": "A",
+        "e": "6 electrons are involved."
+      },
+      {
+        "q": "The oxidation number of Cr in Cr₂O₇²⁻ is",
+        "o": [
+          "+6",
+          "+3",
+          "+7",
+          "+2"
+        ],
+        "a": "A",
+        "e": "Cr in dichromate is +6."
+      },
+      {
+        "q": "The oxidation number of Mn in MnO₄⁻ is",
+        "o": [
+          "+7",
+          "+4",
+          "+2",
+          "+6"
+        ],
+        "a": "A",
+        "e": "Mn in permanganate is +7."
+      },
+      {
+        "q": "Which of the following is a secondary reference electrode?",
+        "o": [
+          "Calomel electrode",
+          "SHE",
+          "Quinhydrone electrode",
+          "Glass electrode"
+        ],
+        "a": "A",
+        "e": "Calomel electrode is a secondary reference electrode."
+      },
+      {
+        "q": "The standard hydrogen electrode operates at",
+        "o": [
+          "298 K, 1 atm, 1 M H⁺",
+          "273 K, 1 atm, 1 M H⁺",
+          "298 K, 2 atm, 1 M H⁺",
+          "300 K, 0.5 atm, 1 M H⁺"
+        ],
+        "a": "A",
+        "e": "SHE: 298 K, 1 atm H₂, 1 M H⁺."
+      },
+      {
+        "q": "Which of the following is a good conductor of electricity?",
+        "o": [
+          "Graphite",
+          "Diamond",
+          "Sucrose",
+          "Urea"
+        ],
+        "a": "A",
+        "e": "Graphite conducts electricity due to delocalized electrons."
+      },
+      {
+        "q": "Which of the following is an example of an electrochemical cell?",
+        "o": [
+          "Daniell cell",
+          "Galvanic cell with salt bridge",
+          "Lead storage battery",
+          "All of these"
+        ],
+        "a": "D",
+        "e": "All of these are electrochemical cells."
+      },
+      {
+        "q": "The EMF of a cell is independent of",
+        "o": [
+          "Size of electrodes",
+          "Concentration of electrolyte",
+          "Temperature",
+          "Nature of electrodes"
+        ],
+        "a": "A",
+        "e": "EMF is intensive property; independent of electrode size."
+      },
+      {
+        "q": "The EMF of a cell increases with",
+        "o": [
+          "Increase in concentration of electrolyte at cathode",
+          "Increase in concentration of electrolyte at anode",
+          "Increase in electrode size",
+          "Increase in temperature only"
+        ],
+        "a": "A",
+        "e": "Nernst: E increases with higher cathode concentration."
+      },
+      {
+        "q": "If E°cell is positive, the reaction is",
+        "o": [
+          "Spontaneous",
+          "Non-spontaneous",
+          "At equilibrium",
+          "Reversible only"
+        ],
+        "a": "A",
+        "e": "E°cell > 0 -> ΔG° < 0 -> spontaneous."
+      },
+      {
+        "q": "If E°cell is negative, the reaction is",
+        "o": [
+          "Non-spontaneous",
+          "Spontaneous",
+          "At equilibrium",
+          "Reversible only"
+        ],
+        "a": "A",
+        "e": "E°cell < 0 -> ΔG° > 0 -> non-spontaneous."
+      },
+      {
+        "q": "The relation between cell EMF and equilibrium constant is derived from",
+        "o": [
+          "Nernst equation",
+          "Faraday's law",
+          "Ohm's law",
+          "Kohlrausch's law"
+        ],
+        "a": "A",
+        "e": "Nernst equation gives E° = (0.0591/n) log K."
+      },
+      {
+        "q": "In the Nernst equation, Q represents",
+        "o": [
+          "Reaction quotient",
+          "Charge",
+          "Heat",
+          "Equilibrium constant"
+        ],
+        "a": "A",
+        "e": "Q = reaction quotient = [products]/[reactants]."
+      },
+      {
+        "q": "For the cell Zn | Zn²⁺ || Cu²⁺ | Cu, the anode is",
+        "o": [
+          "Zn electrode",
+          "Cu electrode",
+          "Salt bridge",
+          "Electrolyte"
+        ],
+        "a": "A",
+        "e": "Zn undergoes oxidation -> anode."
+      },
+      {
+        "q": "For the cell Zn | Zn²⁺ || Cu²⁺ | Cu, the cathode is",
+        "o": [
+          "Cu electrode",
+          "Zn electrode",
+          "Salt bridge",
+          "Electrolyte"
+        ],
+        "a": "A",
+        "e": "Cu²⁺ is reduced -> cathode."
+      },
+      {
+        "q": "Which of the following statements is true for a salt bridge?",
+        "o": [
+          "It maintains electrical neutrality",
+          "It prevents electron flow",
+          "It provides electrons",
+          "It increases EMF"
+        ],
+        "a": "A",
+        "e": "Salt bridge maintains neutrality and completes internal circuit."
+      },
+      {
+        "q": "The salt bridge is usually prepared from",
+        "o": [
+          "KCl or KNO₃ in agar-agar",
+          "NaCl in water",
+          "CuSO₄ in agar-agar",
+          "HCl in agar-agar"
+        ],
+        "a": "A",
+        "e": "KCl/KNO₃ in agar-agar; ions have comparable mobilities."
+      },
+      {
+        "q": "Which of the following is an example of electrolysis of molten NaCl?",
+        "o": [
+          "Production of Na and Cl₂",
+          "Production of NaOH",
+          "Production of HCl",
+          "Production of H₂ and O₂"
+        ],
+        "a": "A",
+        "e": "Molten NaCl electrolysis gives Na (cathode) and Cl₂ (anode)."
+      },
+      {
+        "q": "In the electrolysis of molten NaCl, the product at cathode is",
+        "o": [
+          "Na",
+          "Cl₂",
+          "NaOH",
+          "H₂"
+        ],
+        "a": "A",
+        "e": "Na⁺ + e⁻ -> Na."
+      },
+      {
+        "q": "In the electrolysis of molten NaCl, the product at anode is",
+        "o": [
+          "Cl₂",
+          "Na",
+          "NaOH",
+          "H₂"
+        ],
+        "a": "A",
+        "e": "2Cl⁻ -> Cl₂ + 2e⁻."
+      },
+      {
+        "q": "In the electrolysis of aqueous NaCl, the product at cathode is",
+        "o": [
+          "H₂",
+          "Na",
+          "Cl₂",
+          "NaOH"
+        ],
+        "a": "A",
+        "e": "H₂O is preferentially reduced -> H₂."
+      },
+      {
+        "q": "In the electrolysis of aqueous NaCl, the product at anode is",
+        "o": [
+          "Cl₂",
+          "O₂",
+          "H₂",
+          "Na"
+        ],
+        "a": "A",
+        "e": "Cl⁻ is oxidised -> Cl₂."
+      },
+      {
+        "q": "Which of the following is a secondary cell used in automobiles?",
         "o": [
           "Lead storage battery",
           "Dry cell",
-          "Fuel cell",
-          "Nickel-cadmium cell"
-        ],
-        "a": "B",
-        "e": "Dry cell is a primary (non-rechargeable) cell."
-      },
-      {
-        "q": "The standard electrode potential of SHE is",
-        "o": [
-          "0 V",
-          "1 V",
-          "−1 V",
-          "0.5 V"
+          "Mercury cell",
+          "Fuel cell"
         ],
         "a": "A",
-        "e": "SHE is assigned 0 V at all temperatures."
+        "e": "Lead storage battery is used in vehicles."
       },
       {
-        "q": "Faraday's first law of electrolysis is related to",
+        "q": "During the charging of a lead storage battery, the reaction at anode is",
         "o": [
-          "Mass deposited ∝ charge passed",
-          "Mass deposited ∝ current only",
-          "Mass deposited ∝ time only",
-          "Mass deposited ∝ resistance"
+          "PbSO₄ + 2H₂O -> PbO₂ + 4H⁺ + SO₄²⁻ + 2e⁻",
+          "PbSO₄ + 2e⁻ -> Pb + SO₄²⁻",
+          "Pb + SO₄²⁻ -> PbSO₄ + 2e⁻",
+          "PbO₂ + 4H⁺ + SO₄²⁻ + 2e⁻ -> PbSO₄ + 2H₂O"
         ],
         "a": "A",
-        "e": "m ∝ Q."
+        "e": "Charging: PbSO₄ is oxidised to PbO₂ at anode."
       },
       {
-        "q": "The relation between cell potential and Gibbs free energy is",
+        "q": "During the discharging of a lead storage battery, the reaction at cathode is",
         "o": [
-          "ΔG° = −nFE°",
-          "ΔG° = nFE°",
-          "ΔG° = −FE°",
-          "ΔG° = nF/E°"
+          "PbO₂ + 4H⁺ + SO₄²⁻ + 2e⁻ -> PbSO₄ + 2H₂O",
+          "Pb + SO₄²⁻ -> PbSO₄ + 2e⁻",
+          "PbSO₄ + 2H₂O -> PbO₂ + 4H⁺ + SO₄²⁻ + 2e⁻",
+          "PbSO₄ + 2e⁻ -> Pb + SO₄²⁻"
         ],
         "a": "A",
-        "e": "ΔG° = −nFE°cell."
+        "e": "Discharging: PbO₂ is reduced to PbSO₄ at cathode."
       },
       {
-        "q": "The conductivity of an electrolyte decreases with",
+        "q": "The electrolyte used in a lead storage battery is",
         "o": [
-          "Dilution",
-          "Increase in temperature",
-          "Increase in concentration",
-          "Addition of electrolyte"
-        ],
-        "a": "A",
-        "e": "On dilution, ion concentration decreases -> conductivity decreases."
-      },
-      {
-        "q": "Which of the following has the highest molar conductivity at infinite dilution?",
-        "o": [
-          "KCl",
-          "NaCl",
+          "H₂SO₄ (38%)",
           "HCl",
-          "CH3COOH"
-        ],
-        "a": "C",
-        "e": "H+ has very high ionic mobility -> HCl highest."
-      },
-      {
-        "q": "The Nernst equation for a cell is",
-        "o": [
-          "E = E° − (RT/nF) ln Q",
-          "E = E° + (RT/nF) ln Q",
-          "E = E° − (nF/RT) ln Q",
-          "E = E° + (nF/RT) ln Q"
+          "HNO₃",
+          "KOH"
         ],
         "a": "A",
-        "e": "E = E° − (RT/nF) ln Q."
+        "e": "38% H₂SO₄ is used."
       },
       {
-        "q": "Corrosion of iron is an example of",
+        "q": "Which of the following is a fuel cell?",
         "o": [
-          "Electrochemical process",
-          "Photochemical process",
-          "Thermal decomposition",
-          "Neutralisation"
-        ],
-        "a": "A",
-        "e": "Rusting of iron is an electrochemical process."
-      },
-      {
-        "q": "Which of the following is used as an antifreeze in car radiators?",
-        "o": [
-          "Ethylene glycol",
-          "Methanol",
-          "Glycerol",
-          "Acetone"
-        ],
-        "a": "A",
-        "e": "Ethylene glycol is used as antifreeze."
-      },
-      {
-        "q": "The amount of charge required to deposit 1 mole of Al from Al3+ is",
-        "o": [
-          "3F",
-          "1F",
-          "2F",
-          "6F"
-        ],
-        "a": "A",
-        "e": "Al3+ needs 3 moles of electrons = 3F."
-      },
-      {
-        "q": "Which of the following is the strongest reducing agent?",
-        "o": [
-          "Li",
-          "Na",
-          "K",
-          "Cs"
-        ],
-        "a": "A",
-        "e": "Li has the most negative standard electrode potential."
-      },
-      {
-        "q": "The salt bridge in a galvanic cell is used to",
-        "o": [
-          "Maintain electrical neutrality",
-          "Allow electrons to flow",
-          "Increase EMF",
-          "Prevent oxidation"
-        ],
-        "a": "A",
-        "e": "Salt bridge maintains electrical neutrality and completes circuit."
-      },
-      {
-        "q": "Which of the following is an example of a fuel cell?",
-        "o": [
-          "H2-O2 fuel cell",
+          "H₂-O₂ fuel cell",
           "Lead storage battery",
           "Dry cell",
           "Mercury cell"
         ],
         "a": "A",
-        "e": "H2-O2 fuel cell is a fuel cell."
+        "e": "H₂-O₂ fuel cell."
+      },
+      {
+        "q": "The product of H₂-O₂ fuel cell is",
+        "o": [
+          "H₂O",
+          "H₂O₂",
+          "O₂",
+          "H₂"
+        ],
+        "a": "A",
+        "e": "H₂ + ½O₂ -> H₂O (only product)."
+      },
+      {
+        "q": "Which of the following is a primary cell?",
+        "o": [
+          "Mercury cell",
+          "Lead storage battery",
+          "Ni-Cd cell",
+          "Fuel cell"
+        ],
+        "a": "A",
+        "e": "Mercury cell is primary (non-rechargeable)."
+      },
+      {
+        "q": "The electrolyte used in a mercury cell is",
+        "o": [
+          "KOH and ZnO",
+          "H₂SO₄",
+          "NH₄Cl",
+          "NaCl"
+        ],
+        "a": "A",
+        "e": "Mercury cell uses KOH + ZnO paste."
+      },
+      {
+        "q": "In a mercury cell, the anode is",
+        "o": [
+          "Zn-Hg amalgam",
+          "HgO",
+          "Carbon",
+          "MnO₂"
+        ],
+        "a": "A",
+        "e": "Zn-Hg amalgam is anode."
+      },
+      {
+        "q": "In a mercury cell, the cathode is",
+        "o": [
+          "HgO",
+          "Zn-Hg amalgam",
+          "Carbon",
+          "MnO₂"
+        ],
+        "a": "A",
+        "e": "HgO is cathode."
+      },
+      {
+        "q": "Which of the following is a characteristic of a fuel cell?",
+        "o": [
+          "High efficiency and continuous operation",
+          "Requires recharging",
+          "Produces only CO₂",
+          "Low efficiency"
+        ],
+        "a": "A",
+        "e": "Fuel cells have high efficiency and continuous operation."
+      },
+      {
+        "q": "Corrosion of iron is prevented by",
+        "o": [
+          "Galvanisation",
+          "Electroplating with Cu",
+          "Painting with acid",
+          "Heating in air"
+        ],
+        "a": "A",
+        "e": "Galvanisation (Zn coating) protects iron from corrosion."
+      },
+      {
+        "q": "Galvanisation involves coating iron with",
+        "o": [
+          "Zinc",
+          "Copper",
+          "Silver",
+          "Gold"
+        ],
+        "a": "A",
+        "e": "Galvanisation: zinc coating."
+      },
+      {
+        "q": "The process of cathodic protection involves making iron",
+        "o": [
+          "Cathode",
+          "Anode",
+          "Electrolyte",
+          "Salt bridge"
+        ],
+        "a": "A",
+        "e": "Iron is made cathode to prevent oxidation (rusting)."
+      },
+      {
+        "q": "Which of the following is a common reducing agent used in cathodic protection?",
+        "o": [
+          "Mg",
+          "Cu",
+          "Ag",
+          "Au"
+        ],
+        "a": "A",
+        "e": "Mg acts as sacrificial anode."
+      },
+      {
+        "q": "The rusting of iron is accelerated by",
+        "o": [
+          "Presence of salts and acids",
+          "Presence of N₂",
+          "Pure water only",
+          "Dry air"
+        ],
+        "a": "A",
+        "e": "Salts and acids accelerate rusting."
+      },
+      {
+        "q": "The chemical formula of rust is",
+        "o": [
+          "Fe₂O₃·xH₂O",
+          "Fe₃O₄",
+          "FeO",
+          "Fe(OH)₃"
+        ],
+        "a": "A",
+        "e": "Rust is hydrated ferric oxide Fe₂O₃·xH₂O."
+      },
+      {
+        "q": "Which of the following is a good reducing agent?",
+        "o": [
+          "Li",
+          "F₂",
+          "Cl₂",
+          "Ag"
+        ],
+        "a": "A",
+        "e": "Li has most negative E° -> strongest reducing agent."
+      },
+      {
+        "q": "Which of the following is a good oxidising agent?",
+        "o": [
+          "F₂",
+          "Li",
+          "Na",
+          "K"
+        ],
+        "a": "A",
+        "e": "F₂ is the strongest oxidising agent."
+      },
+      {
+        "q": "The standard electrode potential of F₂/F⁻ is",
+        "o": [
+          "+2.87 V",
+          "+1.36 V",
+          "+1.07 V",
+          "0.00 V"
+        ],
+        "a": "A",
+        "e": "E°(F₂/F⁻) = +2.87 V."
+      },
+      {
+        "q": "The standard electrode potential of Li⁺/Li is",
+        "o": [
+          "−3.05 V",
+          "−0.76 V",
+          "−2.87 V",
+          "0.00 V"
+        ],
+        "a": "A",
+        "e": "E°(Li⁺/Li) = −3.05 V."
+      },
+      {
+        "q": "The molar conductivity of a solution at infinite dilution is represented as",
+        "o": [
+          "Λₘ°",
+          "Λₘ",
+          "κ",
+          "G"
+        ],
+        "a": "A",
+        "e": "Λₘ° = molar conductivity at infinite dilution."
+      },
+      {
+        "q": "The unit of cell constant is",
+        "o": [
+          "cm⁻¹ or m⁻¹",
+          "S cm⁻¹",
+          "Ω",
+          "S"
+        ],
+        "a": "A",
+        "e": "Cell constant = l/A, unit cm⁻¹ or m⁻¹."
+      },
+      {
+        "q": "The resistance of a conductor is directly proportional to",
+        "o": [
+          "Length",
+          "Area of cross-section",
+          "Conductivity",
+          "Temperature"
+        ],
+        "a": "A",
+        "e": "R ∝ l/A."
+      },
+      {
+        "q": "The resistance of an electrolyte solution decreases with",
+        "o": [
+          "Increase in temperature",
+          "Decrease in temperature",
+          "Increase in length",
+          "Decrease in area"
+        ],
+        "a": "A",
+        "e": "Higher temperature -> higher ion mobility -> lower resistance."
+      },
+      {
+        "q": "The reciprocal of resistance is called",
+        "o": [
+          "Conductance",
+          "Resistivity",
+          "Conductivity",
+          "Cell constant"
+        ],
+        "a": "A",
+        "e": "G = 1/R (conductance)."
+      },
+      {
+        "q": "The reciprocal of resistivity is called",
+        "o": [
+          "Conductivity",
+          "Conductance",
+          "Resistance",
+          "Cell constant"
+        ],
+        "a": "A",
+        "e": "κ = 1/ρ (conductivity)."
+      },
+      {
+        "q": "The relation between conductance and conductivity is",
+        "o": [
+          "G = κ A/l",
+          "G = κ l/A",
+          "G = κ/A",
+          "G = κ l"
+        ],
+        "a": "A",
+        "e": "G = κ·A/l."
+      },
+      {
+        "q": "Molar conductivity of a weak electrolyte increases on dilution because",
+        "o": [
+          "Degree of dissociation increases",
+          "Ion concentration increases",
+          "Temperature increases",
+          "Volume decreases"
+        ],
+        "a": "A",
+        "e": "Dilution increases dissociation -> more ions -> higher Λₘ."
+      },
+      {
+        "q": "Kohlrausch's law states that at infinite dilution, the molar conductivity of an electrolyte is",
+        "o": [
+          "Sum of ionic conductivities",
+          "Difference of ionic conductivities",
+          "Product of ionic conductivities",
+          "Average of ionic conductivities"
+        ],
+        "a": "A",
+        "e": "Λₘ° = λ°₊ + λ°₋."
+      },
+      {
+        "q": "Which of the following is used to measure the conductivity of a solution?",
+        "o": [
+          "Conductivity cell",
+          "Voltmeter",
+          "Ammeter",
+          "Calorimeter"
+        ],
+        "a": "A",
+        "e": "Conductivity cell with Pt electrodes."
+      },
+      {
+        "q": "The standard electrode potential of a half-cell is measured relative to",
+        "o": [
+          "SHE",
+          "Calomel electrode",
+          "Glass electrode",
+          "Quinhydrone electrode"
+        ],
+        "a": "A",
+        "e": "SHE is used as reference."
+      },
+      {
+        "q": "Which of the following is a characteristic of SHE?",
+        "o": [
+          "Pt electrode coated with Pt black",
+          "Zn electrode",
+          "Cu electrode",
+          "Ag electrode"
+        ],
+        "a": "A",
+        "e": "SHE uses platinum coated with platinum black."
+      },
+      {
+        "q": "The potential of a hydrogen electrode depends on",
+        "o": [
+          "Concentration of H⁺ and pressure of H₂",
+          "Only H⁺ concentration",
+          "Only H₂ pressure",
+          "Temperature only"
+        ],
+        "a": "A",
+        "e": "E depends on [H⁺] and P(H₂)."
+      },
+      {
+        "q": "The electrode potential of a metal electrode depends on",
+        "o": [
+          "Concentration of metal ions",
+          "Size of electrode",
+          "Volume of solution",
+          "Pressure"
+        ],
+        "a": "A",
+        "e": "E depends on [Mⁿ⁺] (Nernst equation)."
+      },
+      {
+        "q": "The standard electrode potential of Zn²⁺/Zn is",
+        "o": [
+          "−0.76 V",
+          "+0.76 V",
+          "+0.34 V",
+          "−0.34 V"
+        ],
+        "a": "A",
+        "e": "E°(Zn²⁺/Zn) = −0.76 V."
+      },
+      {
+        "q": "The standard electrode potential of Cu²⁺/Cu is",
+        "o": [
+          "+0.34 V",
+          "−0.34 V",
+          "+0.76 V",
+          "−0.76 V"
+        ],
+        "a": "A",
+        "e": "E°(Cu²⁺/Cu) = +0.34 V."
+      },
+      {
+        "q": "The standard electrode potential of Ag⁺/Ag is",
+        "o": [
+          "+0.80 V",
+          "−0.80 V",
+          "+0.34 V",
+          "−0.76 V"
+        ],
+        "a": "A",
+        "e": "E°(Ag⁺/Ag) = +0.80 V."
+      },
+      {
+        "q": "The standard electrode potential of Cl₂/Cl⁻ is",
+        "o": [
+          "+1.36 V",
+          "−1.36 V",
+          "+2.87 V",
+          "0.00 V"
+        ],
+        "a": "A",
+        "e": "E°(Cl₂/Cl⁻) = +1.36 V."
       }
     ]
   },
