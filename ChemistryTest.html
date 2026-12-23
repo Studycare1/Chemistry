@@ -2965,8 +2965,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798029065"></script>
-<script src="ai_questions.js?v=1798029065"></script>
+<script src="questions.js?v=1798029468"></script>
+<script src="ai_questions.js?v=1798029468"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -9281,6 +9281,31 @@ window.addEventListener('load', function(){
   setTimeout(bindEnterOnName, 800);
   setTimeout(bindEnterOnName, 2000);
   window.addEventListener('load', bindEnterOnName);
+})();
+</script>
+
+
+<script>
+(function() {
+  setTimeout(function() {
+    try {
+      if (typeof sectionSubmitted === 'undefined' || typeof userAnswers === 'undefined') return;
+      ['sectionA','sectionB','sectionC','sectionD','ai'].forEach(function(tab) {
+        if (sectionSubmitted[tab]) {
+          var ans = userAnswers[tab] || [];
+          var allNull = ans.every(function(a) { return a === null || a === undefined; });
+          if (allNull && ans.length > 0) {
+            sectionSubmitted[tab] = false;
+            if (typeof sectionScores !== 'undefined') sectionScores[tab] = null;
+            var tabEl = document.getElementById('tab-' + tab);
+            if (tabEl) tabEl.classList.remove('done');
+            console.log('🔧 Reset done state for empty submitted tab:', tab);
+          }
+        }
+      });
+      if (typeof renderQuestions === 'function') renderQuestions();
+    } catch(e) { console.error('reset state error:', e); }
+  }, 1200);
 })();
 </script>
 
