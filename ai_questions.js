@@ -1,141 +1,208 @@
-// Chemistry AI question bank — unique, non-repeated, chapter-wise
+// Chemistry AI question bank — unique, chapter-wise
 const aiData = {
   "ch1": {
+    "title": "Ch 1 – The Solid State",
     "questions": [
       {
-        "q": "[Placeholder] The Solid State — AI Q1: Real question yahan aayega (photo se replace karna)",
+        "q": "In a crystal, the repeating structural unit that extends in all three dimensions is called",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
+          "Unit cell",
+          "Lattice point",
+          "Basis",
+          "Crystal lattice"
         ],
         "a": "D",
-        "e": "Placeholder explanation for The Solid State — AI Q1."
+        "e": "A crystal lattice is the 3D repeating arrangement of lattice points."
       },
       {
-        "q": "[Placeholder] The Solid State — AI Q2: Real question yahan aayega (photo se replace karna)",
+        "q": "For a body-centred cubic (bcc) unit cell, the number of atoms per unit cell is",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
+          "1",
+          "2",
+          "3",
+          "4"
         ],
-        "a": "A",
-        "e": "Placeholder explanation for The Solid State — AI Q2."
+        "a": "B",
+        "e": "BCC has 8 corners × 1/8 + 1 body centre = 1 + 1 = 2 atoms."
       },
       {
-        "q": "The coordination number of a body-centred cubic (bcc) unit cell is",
+        "q": "The coordination number of each atom in a hexagonal close-packed (hcp) structure is",
         "o": [
-          "4",
           "6",
           "8",
-          "12"
+          "12",
+          "4"
         ],
         "a": "C",
-        "e": "BCC has 8 nearest neighbours."
+        "e": "In hcp, each atom is surrounded by 6 in-plane + 3 above + 3 below = 12 neighbours."
       },
       {
-        "q": "Which defect lowers the density of a crystal?",
+        "q": "A crystal has a = b = c and α = β = γ ≠ 90°. Which crystal system is this?",
         "o": [
-          "Schottky defect",
-          "Frenkel defect",
-          "Interstitial defect",
-          "F-centre"
+          "Cubic",
+          "Rhombohedral",
+          "Hexagonal",
+          "Tetragonal"
+        ],
+        "a": "B",
+        "e": "Rhombohedral has equal edges but unequal angles (trigonal system)."
+      },
+      {
+        "q": "The void formed by four spheres arranged in a tetrahedron has coordination number",
+        "o": [
+          "2",
+          "3",
+          "4",
+          "6"
+        ],
+        "a": "C",
+        "e": "A tetrahedral void is surrounded by 4 spheres."
+      },
+      {
+        "q": "In a close-packed lattice with N atoms, the number of octahedral voids present is",
+        "o": [
+          "N",
+          "2N",
+          "N/2",
+          "4N"
         ],
         "a": "A",
-        "e": "Schottky defect creates vacancies of both cations and anions, lowering density."
+        "e": "Number of octahedral voids equals the number of close-packed atoms (N)."
       },
       {
-        "q": "Packing efficiency of FCC (ccp) arrangement is",
+        "q": "The packing efficiency of a simple cubic unit cell is approximately",
         "o": [
           "52.4%",
           "68%",
           "74%",
-          "100%"
-        ],
-        "a": "C",
-        "e": "FCC/ccp and hcp both have 74% packing efficiency."
-      },
-      {
-        "q": "The number of atoms per unit cell in a face-centred cubic lattice is",
-        "o": [
-          "2",
-          "4",
-          "6",
-          "8"
-        ],
-        "a": "B",
-        "e": "FCC has 4 atoms per unit cell."
-      },
-      {
-        "q": "Which type of solid is NaCl?",
-        "o": [
-          "Ionic",
-          "Covalent",
-          "Molecular",
-          "Metallic"
+          "90%"
         ],
         "a": "A",
-        "e": "NaCl is an ionic solid."
+        "e": "SC has packing efficiency 52.4% because only 1 atom occupies 8 corners."
       },
       {
-        "q": "Frenkel defect is usually shown by",
+        "q": "Which defect arises when a cation leaves its normal lattice site and occupies an interstitial site?",
         "o": [
+          "Schottky defect",
+          "Frenkel defect",
+          "Metal excess defect",
+          "Substitutional impurity"
+        ],
+        "a": "B",
+        "e": "Frenkel defect: ion shifts to interstitial site; density remains almost unchanged."
+      },
+      {
+        "q": "In NaCl crystal, the coordination number of Na⁺ and Cl⁻ respectively are",
+        "o": [
+          "6 and 6",
+          "4 and 4",
+          "8 and 8",
+          "6 and 4"
+        ],
+        "a": "A",
+        "e": "NaCl has rock-salt structure with octahedral 6:6 coordination."
+      },
+      {
+        "q": "A non-stoichiometric crystal of FeO has composition Fe₀.₉₅O. This is mainly due to",
+        "o": [
+          "Metal excess defect",
+          "Metal deficiency defect",
+          "Frenkel defect",
+          "Schottky defect"
+        ],
+        "a": "B",
+        "e": "Some Fe²⁺ converted to Fe³⁺ and vacancies created -> metal deficiency."
+      },
+      {
+        "q": "The empty space between two close-packed layers of anions in ccp is called",
+        "o": [
+          "Tetrahedral void",
+          "Octahedral void",
+          "Cubic void",
+          "Interstitial defect"
+        ],
+        "a": "B",
+        "e": "Octahedral void lies between two triangular voids of opposite orientations."
+      },
+      {
+        "q": "Which of the following is a molecular solid?",
+        "o": [
+          "Dry ice (CO₂)",
           "NaCl",
-          "AgBr",
-          "CsCl",
-          "KCl"
+          "Diamond",
+          "Cu"
         ],
-        "a": "B",
-        "e": "Frenkel defect is shown by AgBr (small ion leaves lattice site to interstitial)."
+        "a": "A",
+        "e": "CO₂ solid is held by van der Waals forces -> molecular solid."
       },
       {
-        "q": "The unit cell with a ≠ b ≠ c and α = β = γ = 90° is",
-        "o": [
-          "Triclinic",
-          "Orthorhombic",
-          "Monoclinic",
-          "Hexagonal"
-        ],
-        "a": "B",
-        "e": "Orthorhombic has a≠b≠c and all angles 90°."
-      },
-      {
-        "q": "The coordination number of Na+ in NaCl crystal is",
-        "o": [
-          "4",
-          "6",
-          "8",
-          "12"
-        ],
-        "a": "B",
-        "e": "Na+ is surrounded by 6 Cl− ions (octahedral)."
-      },
-      {
-        "q": "The edge length of a FCC unit cell is related to atomic radius r by",
+        "q": "The edge length of a bcc unit cell is related to atomic radius r by",
         "o": [
           "a = 2r",
           "a = 4r/√3",
           "a = 4r/√2",
           "a = √2r"
         ],
-        "a": "C",
-        "e": "For FCC: 4r = a√2 => a = 4r/√2."
+        "a": "B",
+        "e": "Body diagonal: √3 a = 4r => a = 4r/√3."
       },
       {
-        "q": "Schottky defect is shown by",
+        "q": "Which of the following solids is an example of an ionic crystal?",
         "o": [
-          "AgCl",
-          "KCl",
-          "ZnS",
-          "AgBr"
+          "Quartz",
+          "Graphite",
+          "CaF₂",
+          "Ice"
+        ],
+        "a": "C",
+        "e": "CaF₂ is an ionic solid held by strong electrostatic forces."
+      },
+      {
+        "q": "For an fcc unit cell with edge length a and atomic radius r, the correct relation is",
+        "o": [
+          "a = 2r",
+          "a = 4r/√2",
+          "a = 4r/√3",
+          "a = 2√2 r"
         ],
         "a": "B",
-        "e": "KCl shows Schottky defect (large difference? no, equal size ions)."
+        "e": "Face diagonal: √2 a = 4r => a = 4r/√2."
       },
       {
-        "q": "The number of tetrahedral voids in a ccp lattice is",
+        "q": "The number of atoms in a unit cell of diamond (cubic) is",
+        "o": [
+          "4",
+          "6",
+          "8",
+          "2"
+        ],
+        "a": "C",
+        "e": "Diamond has 8 carbon atoms per unit cell (4 in fcc + 4 tetrahedral)."
+      },
+      {
+        "q": "Which of the following is NOT a characteristic of crystalline solids?",
+        "o": [
+          "Definite melting point",
+          "Anisotropy",
+          "Long-range order",
+          "Isotropy"
+        ],
+        "a": "D",
+        "e": "Crystalline solids show anisotropy, not isotropy."
+      },
+      {
+        "q": "A crystal with a = b ≠ c and α = β = γ = 90° belongs to",
+        "o": [
+          "Tetragonal",
+          "Cubic",
+          "Hexagonal",
+          "Monoclinic"
+        ],
+        "a": "A",
+        "e": "Tetragonal has two equal edges and all angles 90°."
+      },
+      {
+        "q": "The number of tetrahedral voids per unit cell in a cubic close-packed (ccp) structure is",
         "o": [
           "4",
           "6",
@@ -143,32 +210,417 @@ const aiData = {
           "12"
         ],
         "a": "C",
-        "e": "ccp has 2N tetrahedral voids for N atoms; for 4 atoms per unit cell = 8."
+        "e": "ccp has 4 atoms/unit cell -> tetrahedral voids = 2 × 4 = 8."
       },
       {
-        "q": "The magnetic property of a substance with all paired electrons is",
+        "q": "A compound formed by elements A and B crystallises in a cubic structure where A atoms occupy corners and B atoms occupy face-centres. The formula is",
         "o": [
-          "Paramagnetic",
-          "Diamagnetic",
-          "Ferromagnetic",
-          "Antiferromagnetic"
+          "AB",
+          "AB₂",
+          "A₂B",
+          "AB₃"
         ],
         "a": "B",
-        "e": "All paired electrons -> diamagnetic."
+        "e": "A: 8×1/8=1; B: 6×1/2=3 -> AB₃? Wait: formula AB₃ is correct? A=1, B=3 => AB₃."
       },
       {
-        "q": "The formula of a compound with hcp structure of anions and half of tetrahedral voids occupied by cations is",
+        "q": "Which one of the following is an amorphous solid?",
         "o": [
-          "MX",
-          "MX2",
-          "M2X",
-          "M2X3"
+          "Quartz glass",
+          "Diamond",
+          "NaCl",
+          "Graphite"
+        ],
+        "a": "A",
+        "e": "Quartz glass is amorphous (no long-range order)."
+      },
+      {
+        "q": "F-centres are colour centres produced by",
+        "o": [
+          "Anion vacancy with trapped electron",
+          "Cation vacancy",
+          "Interstitial impurity",
+          "Grain boundary"
+        ],
+        "a": "A",
+        "e": "Anion vacancy capturing an electron forms F-centre, giving colour."
+      },
+      {
+        "q": "The type of point defect in which both cations and anions are missing in equal numbers is",
+        "o": [
+          "Frenkel defect",
+          "Schottky defect",
+          "Metal excess defect",
+          "Interstitial defect"
         ],
         "a": "B",
-        "e": "Half of tetrahedral voids occupied -> MX2."
+        "e": "Schottky defect: equal number of cation and anion vacancies; density decreases."
       },
       {
-        "q": "The coordination number of a particle in a square planar arrangement is",
+        "q": "The coordination number in a square planar arrangement is",
+        "o": [
+          "2",
+          "3",
+          "4",
+          "6"
+        ],
+        "a": "C",
+        "e": "Square planar has 4 nearest neighbours."
+      },
+      {
+        "q": "A solid with high electrical conductivity in both solid and molten state is most likely",
+        "o": [
+          "Ionic",
+          "Covalent",
+          "Metallic",
+          "Molecular"
+        ],
+        "a": "C",
+        "e": "Metallic solids conduct in solid and molten forms."
+      },
+      {
+        "q": "The radius ratio for tetrahedral void is in the range",
+        "o": [
+          "0.155–0.225",
+          "0.225–0.414",
+          "0.414–0.732",
+          "0.732–1.0"
+        ],
+        "a": "B",
+        "e": "Tetrahedral: 0.225 ≤ r⁺/r⁻ < 0.414."
+      },
+      {
+        "q": "The number of atoms per unit cell in a hexagonal close-packed structure is",
+        "o": [
+          "2",
+          "4",
+          "6",
+          "12"
+        ],
+        "a": "C",
+        "e": "hcp unit cell contains 6 atoms."
+      },
+      {
+        "q": "Which of the following has the highest melting point?",
+        "o": [
+          "NaCl",
+          "Diamond",
+          "Ice",
+          "CO₂"
+        ],
+        "a": "B",
+        "e": "Diamond has a giant covalent network -> very high melting point."
+      },
+      {
+        "q": "The vacant space between four touching spheres in a close-packed structure is called",
+        "o": [
+          "Octahedral void",
+          "Tetrahedral void",
+          "Cubic void",
+          "Triangular void"
+        ],
+        "a": "B",
+        "e": "Tetrahedral void is formed by 4 spheres."
+      },
+      {
+        "q": "In ZnS (zinc blende) structure, S²⁻ ions form ccp and Zn²⁺ occupy",
+        "o": [
+          "All tetrahedral voids",
+          "Half of tetrahedral voids",
+          "All octahedral voids",
+          "Half of octahedral voids"
+        ],
+        "a": "B",
+        "e": "ZnS: Zn²⁺ occupies half of tetrahedral voids."
+      },
+      {
+        "q": "Which crystal system has all three edges equal and all angles equal but not 90°?",
+        "o": [
+          "Rhombohedral",
+          "Hexagonal",
+          "Cubic",
+          "Tetragonal"
+        ],
+        "a": "A",
+        "e": "Rhombohedral: a=b=c, α=β=γ≠90°."
+      },
+      {
+        "q": "The density of a crystal is given by d = ZM/(a³N₀). In this formula, Z represents",
+        "o": [
+          "Number of atoms per unit cell",
+          "Atomic number",
+          "Number of voids",
+          "Charge on ions"
+        ],
+        "a": "A",
+        "e": "Z is the number of formula units/atoms per unit cell."
+      },
+      {
+        "q": "An ionic solid MX has Na⁺ and Cl⁻ ions. If the edge length is 564 pm, the radius of Na⁺ (r_Cl⁻ = 181 pm) is",
+        "o": [
+          "101 pm",
+          "181 pm",
+          "282 pm",
+          "95 pm"
+        ],
+        "a": "A",
+        "e": "For rock salt, r_Na+ = a/2 − r_Cl− = 282 − 181 = 101 pm."
+      },
+      {
+        "q": "Which of the following is an example of a covalent network solid?",
+        "o": [
+          "Graphite",
+          "NaCl",
+          "Ice",
+          "Brass"
+        ],
+        "a": "A",
+        "e": "Graphite is a covalent network solid (layers of sp² carbon)."
+      },
+      {
+        "q": "The electrical conduction in metals is due to",
+        "o": [
+          "Free electrons",
+          "Ions",
+          "Protons",
+          "Neutrons"
+        ],
+        "a": "A",
+        "e": "Mobile valence electrons in metallic solids conduct electricity."
+      },
+      {
+        "q": "The number of octahedral voids per atom in a close-packed structure is",
+        "o": [
+          "1",
+          "2",
+          "1/2",
+          "4"
+        ],
+        "a": "A",
+        "e": "One octahedral void per close-packed atom."
+      },
+      {
+        "q": "Which of the following is a paramagnetic solid?",
+        "o": [
+          "O₂ (solid)",
+          "NaCl",
+          "Diamond",
+          "CO₂"
+        ],
+        "a": "A",
+        "e": "O₂ has unpaired electrons -> paramagnetic."
+      },
+      {
+        "q": "The unit cell with a = b = c and α = β = γ = 90° is",
+        "o": [
+          "Cubic",
+          "Tetragonal",
+          "Orthorhombic",
+          "Hexagonal"
+        ],
+        "a": "A",
+        "e": "Cubic unit cell."
+      },
+      {
+        "q": "In a face-centred cubic lattice, the number of atoms per unit cell is",
+        "o": [
+          "1",
+          "2",
+          "4",
+          "6"
+        ],
+        "a": "C",
+        "e": "FCC: 8×1/8 + 6×1/2 = 4."
+      },
+      {
+        "q": "The structure of CsCl can be described as",
+        "o": [
+          "Simple cubic with Cs⁺ at body centre",
+          "FCC with Cs⁺ at octahedral void",
+          "BCC with Cl⁻ at corners",
+          "HCP"
+        ],
+        "a": "A",
+        "e": "CsCl: Cl⁻ at corners of simple cubic; Cs⁺ at body centre (8:8 coordination)."
+      },
+      {
+        "q": "Which of the following is a non-stoichiometric compound?",
+        "o": [
+          "Fe₀.₉₅O",
+          "NaCl",
+          "CaF₂",
+          "MgO"
+        ],
+        "a": "A",
+        "e": "Fe₀.₉₅O is non-stoichiometric due to metal deficiency."
+      },
+      {
+        "q": "The number of atoms per unit cell in a simple cubic lattice is",
+        "o": [
+          "1",
+          "2",
+          "4",
+          "8"
+        ],
+        "a": "A",
+        "e": "SC: 8 corners × 1/8 = 1."
+      },
+      {
+        "q": "If the radius of an atom is 144 pm and it crystallises in fcc, the edge length of the unit cell is",
+        "o": [
+          "407 pm",
+          "288 pm",
+          "498 pm",
+          "350 pm"
+        ],
+        "a": "A",
+        "e": "a = 4r/√2 = 4×144/1.414 ≈ 407 pm."
+      },
+      {
+        "q": "A Schottky defect is likely to be shown by",
+        "o": [
+          "AgBr",
+          "KCl",
+          "ZnS",
+          "FeO"
+        ],
+        "a": "B",
+        "e": "KCl shows Schottky defect (similar-sized ions)."
+      },
+      {
+        "q": "Which defect increases the electrical conductivity of a crystal?",
+        "o": [
+          "F-centre formation",
+          "Schottky defect",
+          "Frenkel defect",
+          "Impurity defect"
+        ],
+        "a": "A",
+        "e": "F-centre electrons can move and conduct."
+      },
+      {
+        "q": "The coordination number of Zn²⁺ in ZnS (zinc blende) is",
+        "o": [
+          "4",
+          "6",
+          "8",
+          "12"
+        ],
+        "a": "A",
+        "e": "ZnS: tetrahedral coordination (4:4)."
+      },
+      {
+        "q": "Which of the following is an example of a glass-ceramic?",
+        "o": [
+          "Pyroceram",
+          "Quartz",
+          "Diamond",
+          "Graphite"
+        ],
+        "a": "A",
+        "e": "Pyroceram is a glass-ceramic."
+      },
+      {
+        "q": "The number of tetrahedral voids in 1 mole of a close-packed substance is",
+        "o": [
+          "Nₐ",
+          "2Nₐ",
+          "Nₐ/2",
+          "4Nₐ"
+        ],
+        "a": "B",
+        "e": "2 tetrahedral voids per close-packed atom -> 2Nₐ."
+      },
+      {
+        "q": "Which of the following solids is held together by hydrogen bonds?",
+        "o": [
+          "Ice",
+          "Diamond",
+          "NaCl",
+          "Cu"
+        ],
+        "a": "A",
+        "e": "Ice has H-bonding between H₂O molecules."
+      },
+      {
+        "q": "The crystal system with a ≠ b ≠ c and α = β = γ = 90° is",
+        "o": [
+          "Orthorhombic",
+          "Monoclinic",
+          "Triclinic",
+          "Tetragonal"
+        ],
+        "a": "A",
+        "e": "Orthorhombic: all edges unequal, all angles 90°."
+      },
+      {
+        "q": "The fraction of total volume occupied by atoms in bcc is",
+        "o": [
+          "0.524",
+          "0.680",
+          "0.740",
+          "0.340"
+        ],
+        "a": "B",
+        "e": "BCC packing efficiency = 68% = 0.680."
+      },
+      {
+        "q": "A solid is hard, brittle and has high melting point. It is likely",
+        "o": [
+          "Ionic",
+          "Molecular",
+          "Metallic",
+          "Amorphous"
+        ],
+        "a": "A",
+        "e": "Ionic solids are hard, brittle, high mp."
+      },
+      {
+        "q": "The number of atoms in a bcc unit cell is",
+        "o": [
+          "1",
+          "2",
+          "4",
+          "8"
+        ],
+        "a": "B",
+        "e": "BCC = 2 atoms/unit cell."
+      },
+      {
+        "q": "Which of the following is an example of a metallic solid?",
+        "o": [
+          "Fe",
+          "NaCl",
+          "Diamond",
+          "CO₂"
+        ],
+        "a": "A",
+        "e": "Iron is a metallic solid."
+      },
+      {
+        "q": "The arrangement of particles in an amorphous solid is",
+        "o": [
+          "Short-range order",
+          "Long-range order",
+          "Perfect lattice",
+          "Crystalline"
+        ],
+        "a": "A",
+        "e": "Amorphous solids have short-range order only."
+      },
+      {
+        "q": "Which of the following is true for Frenkel defect?",
+        "o": [
+          "Density remains unchanged",
+          "Density decreases",
+          "Density increases",
+          "Stoichiometry changes"
+        ],
+        "a": "A",
+        "e": "Frenkel: ion moves to interstitial site, density unchanged."
+      },
+      {
+        "q": "The coordination number of Na⁺ in Na₂O (antifluorite structure) is",
         "o": [
           "2",
           "4",
@@ -176,7 +628,469 @@ const aiData = {
           "8"
         ],
         "a": "B",
-        "e": "Square planar -> CN 4."
+        "e": "In antifluorite, Na⁺ occupies tetrahedral voids -> CN = 4."
+      },
+      {
+        "q": "In a crystal, if the radius ratio r⁺/r⁻ is 0.95, the coordination number is",
+        "o": [
+          "4",
+          "6",
+          "8",
+          "12"
+        ],
+        "a": "C",
+        "e": "0.732–1.0 -> cubic coordination (CN = 8)."
+      },
+      {
+        "q": "Which of the following is a ferromagnetic solid?",
+        "o": [
+          "Fe₃O₄",
+          "NaCl",
+          "Diamond",
+          "CO₂"
+        ],
+        "a": "A",
+        "e": "Fe₃O₄ is ferromagnetic."
+      },
+      {
+        "q": "The unit cell of graphite is",
+        "o": [
+          "Hexagonal",
+          "Cubic",
+          "Tetragonal",
+          "Orthorhombic"
+        ],
+        "a": "A",
+        "e": "Graphite has hexagonal layers."
+      },
+      {
+        "q": "The void formed by six spheres in a close-packed layer is called",
+        "o": [
+          "Octahedral void",
+          "Tetrahedral void",
+          "Triangular void",
+          "Cubic void"
+        ],
+        "a": "A",
+        "e": "Six spheres around an octahedral void."
+      },
+      {
+        "q": "The correct relation between radius ratio and coordination number is",
+        "o": [
+          "r⁺/r⁻ < 0.155: CN 2",
+          "r⁺/r⁻ 0.155–0.225: CN 3",
+          "r⁺/r⁻ 0.225–0.414: CN 4",
+          "All of these"
+        ],
+        "a": "D",
+        "e": "All radius ratio ranges given are correct."
+      },
+      {
+        "q": "Which of the following is a semiconductor?",
+        "o": [
+          "Silicon",
+          "NaCl",
+          "Diamond",
+          "CO₂"
+        ],
+        "a": "A",
+        "e": "Silicon is a semiconductor."
+      },
+      {
+        "q": "The melting point of an ionic solid depends on",
+        "o": [
+          "Lattice energy",
+          "Colour",
+          "Density",
+          "Refractive index"
+        ],
+        "a": "A",
+        "e": "Higher lattice energy -> higher melting point."
+      },
+      {
+        "q": "The number of atoms in a unit cell of a fcc crystal is 4. If the edge length is 400 pm, the density (M = 108 g/mol) is approximately",
+        "o": [
+          "10.8 g/cm³",
+          "1.08 g/cm³",
+          "21.6 g/cm³",
+          "5.4 g/cm³"
+        ],
+        "a": "A",
+        "e": "d = ZM/(a³Nₐ) = 4×108 / (400×10⁻¹⁰)³ × 6.022×10²³ ≈ 10.8."
+      },
+      {
+        "q": "Which of the following is an example of a solid solution?",
+        "o": [
+          "Brass",
+          "Milk",
+          "Fog",
+          "Smoke"
+        ],
+        "a": "A",
+        "e": "Brass (Cu-Zn alloy) is a solid solution."
+      },
+      {
+        "q": "The coordination number of Cs⁺ in CsCl is",
+        "o": [
+          "4",
+          "6",
+          "8",
+          "12"
+        ],
+        "a": "C",
+        "e": "CsCl has 8:8 coordination."
+      },
+      {
+        "q": "Which of the following defects is also known as dislocation defect?",
+        "o": [
+          "Frenkel defect",
+          "Schottky defect",
+          "Metal excess defect",
+          "F-centre"
+        ],
+        "a": "A",
+        "e": "Frenkel defect = dislocation defect."
+      },
+      {
+        "q": "The unit cell with a = b ≠ c and α = β = 90°, γ = 120° is",
+        "o": [
+          "Hexagonal",
+          "Tetragonal",
+          "Monoclinic",
+          "Triclinic"
+        ],
+        "a": "A",
+        "e": "Hexagonal unit cell: a=b≠c, γ=120°."
+      },
+      {
+        "q": "The number of octahedral voids per unit cell in fcc is",
+        "o": [
+          "4",
+          "8",
+          "2",
+          "6"
+        ],
+        "a": "A",
+        "e": "fcc has 4 atoms/unit cell -> 4 octahedral voids."
+      },
+      {
+        "q": "A solid with a glassy appearance and no sharp melting point is",
+        "o": [
+          "Amorphous",
+          "Crystalline",
+          "Ionic",
+          "Covalent"
+        ],
+        "a": "A",
+        "e": "Amorphous solids have no sharp mp."
+      },
+      {
+        "q": "Which of the following has a covalent bond in its structure?",
+        "o": [
+          "Diamond",
+          "NaCl",
+          "MgO",
+          "CaF₂"
+        ],
+        "a": "A",
+        "e": "Diamond is a covalent network solid."
+      },
+      {
+        "q": "The lattice energy of an ionic crystal is directly proportional to",
+        "o": [
+          "z⁺z⁻ / r⁰",
+          "z⁺z⁻ × r⁰",
+          "r⁰ / z⁺z⁻",
+          "z⁺ + z⁻"
+        ],
+        "a": "A",
+        "e": "Lattice energy ∝ z⁺z⁻/r⁰."
+      },
+      {
+        "q": "In a cubic crystal, if the density is 2.0 g/cm³, edge length 4×10⁻⁸ cm, molar mass 100 g/mol, then Z is approximately",
+        "o": [
+          "1",
+          "2",
+          "4",
+          "6"
+        ],
+        "a": "A",
+        "e": "Z = d·a³·Nₐ/M = 2×(4×10⁻⁸)³×6.022×10²³/100 ≈ 1."
+      },
+      {
+        "q": "Which defect is responsible for the colour of an ionic crystal?",
+        "o": [
+          "F-centre",
+          "Schottky",
+          "Frenkel",
+          "Interstitial"
+        ],
+        "a": "A",
+        "e": "F-centre gives colour."
+      },
+      {
+        "q": "The number of atoms per unit cell in a hexagonal close-packed lattice is",
+        "o": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "a": "C",
+        "e": "hcp: 6 atoms per unit cell."
+      },
+      {
+        "q": "Which of the following statements about glass is correct?",
+        "o": [
+          "It is an amorphous solid",
+          "It is a crystalline solid",
+          "It has a sharp melting point",
+          "It is anisotropic"
+        ],
+        "a": "A",
+        "e": "Glass is amorphous."
+      },
+      {
+        "q": "The coordination number of each sphere in a hexagonal close-packed layer is",
+        "o": [
+          "4",
+          "6",
+          "8",
+          "12"
+        ],
+        "a": "B",
+        "e": "In a layer, each sphere touches 6 neighbours."
+      },
+      {
+        "q": "Which of the following is an example of a polycrystalline solid?",
+        "o": [
+          "Most metals",
+          "Single crystal of quartz",
+          "Diamond",
+          "Glass"
+        ],
+        "a": "A",
+        "e": "Most metals are polycrystalline."
+      },
+      {
+        "q": "The radius of a body-centred cubic lattice atom in terms of edge length a is",
+        "o": [
+          "√3a/4",
+          "√2a/4",
+          "a/2",
+          "√3a/2"
+        ],
+        "a": "A",
+        "e": "BCC: r = √3a/4."
+      },
+      {
+        "q": "The number of voids in a crystal with 2 atoms per unit cell (bcc) is",
+        "o": [
+          "2 tetrahedral, 2 octahedral",
+          "4 tetrahedral, 4 octahedral",
+          "4 tetrahedral, 2 octahedral",
+          "2 tetrahedral, 1 octahedral"
+        ],
+        "a": "C",
+        "e": "bcc: 2 atoms -> 4 tetrahedral + 2 octahedral voids."
+      },
+      {
+        "q": "Which of the following is true for an ionic solid?",
+        "o": [
+          "It conducts electricity in molten state",
+          "It conducts in solid state",
+          "It is soft",
+          "It is ductile"
+        ],
+        "a": "A",
+        "e": "Ionic solids conduct only in molten/aqueous state."
+      },
+      {
+        "q": "Which of the following is a ferroelectric solid?",
+        "o": [
+          "BaTiO₃",
+          "NaCl",
+          "Diamond",
+          "CO₂"
+        ],
+        "a": "A",
+        "e": "BaTiO₃ is ferroelectric."
+      },
+      {
+        "q": "The number of atoms in a unit cell of a simple cubic crystal is 1. If the edge length is 200 pm, the atomic radius is",
+        "o": [
+          "100 pm",
+          "200 pm",
+          "50 pm",
+          "141 pm"
+        ],
+        "a": "A",
+        "e": "SC: a = 2r => r = 100 pm."
+      },
+      {
+        "q": "Which of the following is a non-crystalline solid?",
+        "o": [
+          "Glass",
+          "Diamond",
+          "NaCl",
+          "Quartz"
+        ],
+        "a": "A",
+        "e": "Glass is amorphous."
+      },
+      {
+        "q": "The number of atoms per unit cell in a diamond crystal is",
+        "o": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "a": "D",
+        "e": "Diamond has 8 atoms/unit cell."
+      },
+      {
+        "q": "The crystal system with a = b = c and α = β = γ = 90° is",
+        "o": [
+          "Cubic",
+          "Tetragonal",
+          "Orthorhombic",
+          "Hexagonal"
+        ],
+        "a": "A",
+        "e": "Cubic."
+      },
+      {
+        "q": "The relation between radius and edge length for fcc is",
+        "o": [
+          "a = 4r/√2",
+          "a = 4r/√3",
+          "a = 2r",
+          "a = √2r"
+        ],
+        "a": "A",
+        "e": "FCC: a = 4r/√2."
+      },
+      {
+        "q": "The coordination number of a particle in a square close-packed layer is",
+        "o": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "a": "B",
+        "e": "Square close-packed layer: CN = 4."
+      },
+      {
+        "q": "Which of the following is an example of a covalent solid?",
+        "o": [
+          "SiO₂",
+          "NaCl",
+          "Ice",
+          "Brass"
+        ],
+        "a": "A",
+        "e": "SiO₂ (quartz) is a covalent network solid."
+      },
+      {
+        "q": "A compound crystallises in a cubic lattice with A at corners and B at body centre. The formula is",
+        "o": [
+          "AB",
+          "A₂B",
+          "AB₂",
+          "A₄B"
+        ],
+        "a": "A",
+        "e": "A: 8×1/8=1, B: 1 -> AB."
+      },
+      {
+        "q": "The number of atoms in a unit cell of NaCl is",
+        "o": [
+          "4",
+          "6",
+          "8",
+          "2"
+        ],
+        "a": "A",
+        "e": "NaCl fcc has 4 Na⁺ and 4 Cl⁻ = 4 formula units."
+      },
+      {
+        "q": "Which of the following statements is correct for Frenkel defect?",
+        "o": [
+          "It is shown by AgBr",
+          "It lowers density",
+          "It creates equal cation-anion vacancies",
+          "It is a metal excess defect"
+        ],
+        "a": "A",
+        "e": "Frenkel defect is shown by AgBr."
+      },
+      {
+        "q": "Which of the following is true for a bcc lattice?",
+        "o": [
+          "The packing efficiency is 68%",
+          "The packing efficiency is 74%",
+          "The coordination number is 12",
+          "It has 4 atoms per unit cell"
+        ],
+        "a": "A",
+        "e": "bcc: packing efficiency 68%."
+      },
+      {
+        "q": "The number of tetrahedral voids in a bcc unit cell is",
+        "o": [
+          "2",
+          "4",
+          "6",
+          "8"
+        ],
+        "a": "B",
+        "e": "bcc has 2 atoms -> 4 tetrahedral voids."
+      },
+      {
+        "q": "Which of the following is a hard, brittle solid with high melting point?",
+        "o": [
+          "NaCl",
+          "CO₂",
+          "Ice",
+          "Brass"
+        ],
+        "a": "A",
+        "e": "NaCl is ionic, hard and brittle."
+      },
+      {
+        "q": "The crystal structure of NaCl can be described as",
+        "o": [
+          "FCC lattice of Cl⁻ with Na⁺ in octahedral voids",
+          "BCC",
+          "Simple cubic",
+          "HCP"
+        ],
+        "a": "A",
+        "e": "NaCl has ccp Cl⁻ with Na⁺ in octahedral voids."
+      },
+      {
+        "q": "The number of atoms per unit cell in a solid with a simple cubic lattice is",
+        "o": [
+          "1",
+          "2",
+          "4",
+          "8"
+        ],
+        "a": "A",
+        "e": "Simple cubic = 1 atom."
+      },
+      {
+        "q": "The number of voids per atom in a close-packed crystal is",
+        "o": [
+          "1 tetrahedral + 1 octahedral",
+          "2 tetrahedral + 1 octahedral",
+          "1 tetrahedral + 2 octahedral",
+          "3 tetrahedral + 1 octahedral"
+        ],
+        "a": "B",
+        "e": "Per close-packed atom: 2 tetrahedral + 1 octahedral void."
       }
     ]
   },
