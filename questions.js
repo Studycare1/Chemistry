@@ -1,4 +1,4 @@
-// Chemistry PYQ data — real questions for Ch 1–8 + placeholders for ch9–ch16
+// Chemistry PYQ data — real questions for Ch 1–9 + placeholders for ch10–ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -3665,93 +3665,361 @@ const pyqData = {
     "title": "Ch 9 – Coordination Compounds",
     "formulas": [
       {
-        "name": "EAN rule",
+        "name": "EAN (Effective Atomic Number)",
         "formula": "EAN = Z − ox. state + 2 × CN"
       },
       {
-        "name": "CFSE (octahedral, t2g/eg)",
-        "formula": "CFSE = (−0.4x + 0.6y)Δo"
+        "name": "Werner's Primary Valence",
+        "formula": "Ionisable; equals oxidation state of central metal"
       },
       {
-        "name": "IUPAC naming",
-        "formula": "[Ligands alphabetical] + metal(ox. state)"
+        "name": "Werner's Secondary Valence",
+        "formula": "Non-ionisable; equals coordination number"
+      },
+      {
+        "name": "Spectrochemical Series (strong field)",
+        "formula": "CN− > NO2− > en > NH3 > H2O > F− > Cl− > Br− > I−"
       }
     ],
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] Coordination Compounds — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "The correct formula of hexamine platinum (IV) chloride is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "[Pt(NH3)6]Cl4",
+            "[Pt(NH3)6]Cl2",
+            "[Pt(NH3)2]Cl3",
+            "[Pt(NH3)6]Cl6"
           ],
           "a": "A",
-          "e": "Placeholder explanation for Coordination Compounds — Section A Q1."
+          "e": "Pt is +4 and 6 NH3 ligands; charge balanced by 4 Cl- ions: [Pt(NH3)6]Cl4."
         },
         {
-          "q": "[Placeholder] Coordination Compounds — Section A Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "The oxidation number of Cr in the complex [Cr(H2O)4Cl2]+ is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "+1",
+            "+3",
+            "+5",
+            "+6"
           ],
           "a": "B",
-          "e": "Placeholder explanation for Coordination Compounds — Section A Q2."
+          "e": "x + 4(0) + 2(-1) = +1 => x = +3."
+        },
+        {
+          "q": "In co-ordination compound K4[Ni(CN)4], the oxidation state of nickel is",
+          "o": [
+            "0",
+            "+1",
+            "+2",
+            "−1"
+          ],
+          "a": "A",
+          "e": "+4 + x + 4(-1) = 0 => x = 0."
+        },
+        {
+          "q": "The co-ordination number of Cr in K3[Cr(C2O4)3] is",
+          "o": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "a": "D",
+          "e": "Each oxalate is bidentate: 3 × 2 = 6."
+        },
+        {
+          "q": "Coordination number of Cr in Na3[Cr(C2O4)3] is",
+          "o": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "a": "D",
+          "e": "3 bidentate oxalate ligands -> CN = 6."
+        },
+        {
+          "q": "K3[Fe(CN)6] is a—",
+          "o": [
+            "Double salt",
+            "Complex compound",
+            "Acidic salt",
+            "Common salt"
+          ],
+          "a": "B",
+          "e": "It contains a complex ion [Fe(CN)6]3- and does not dissociate into simple ions."
+        },
+        {
+          "q": "The oxidation number of Fe in K4[Fe(CN)6] is—",
+          "o": [
+            "+2",
+            "+3",
+            "−2",
+            "−3"
+          ],
+          "a": "A",
+          "e": "+4 + x + 6(-1) = 0 => x = +2."
+        },
+        {
+          "q": "IUPAC name of H2[PtCl6] is—",
+          "o": [
+            "Hydrogen hexachloro platinate (IV)",
+            "Hydrogen hexachloro platinate (II)",
+            "Hydrogen hexachlorido Pt (IV)",
+            "Hydrogen hexachlorido Pt (II)"
+          ],
+          "a": "A",
+          "e": "Anionic complex named as platinate(IV); 6 Cl -> hexachloro."
+        },
+        {
+          "q": "What is the co-ordination number of Cr in K3[Cr(Ox)3]?",
+          "o": [
+            "6",
+            "5",
+            "4",
+            "3"
+          ],
+          "a": "A",
+          "e": "Oxalate is bidentate, 3 × 2 = 6."
+        },
+        {
+          "q": "K4[Fe(CN)6] is a/an—",
+          "o": [
+            "Double salt",
+            "Complex salt",
+            "Acid",
+            "Base"
+          ],
+          "a": "B",
+          "e": "It is a complex salt with [Fe(CN)6]4- complex ion."
+        },
+        {
+          "q": "The oxidation no. of Ni in [Ni(CO)4] is",
+          "o": [
+            "0",
+            "2",
+            "3",
+            "4"
+          ],
+          "a": "A",
+          "e": "CO is neutral; Ni oxidation state is 0."
+        },
+        {
+          "q": "Statement I : [Co(NH3)3Cl3] gives white precipitate with AgNO3 solution. Statement II : Chlorine is not present in the ionising sphere.",
+          "o": [
+            "Both the statements are true and Statement II is the correct explanation of Statement I.",
+            "Both the statements are true, but Statement II is not the correct explanation of Statement I.",
+            "Statement I is true, but Statement II is false.",
+            "Statement I is false, but Statement II is true."
+          ],
+          "a": "D",
+          "e": "Cl is inside the coordination sphere (non-ionisable), so no AgCl precipitate; Statement I is false, II is true."
+        },
+        {
+          "q": "All ligands are",
+          "o": [
+            "Lewis acids",
+            "Lewis bases",
+            "Neutral",
+            "None of these"
+          ],
+          "a": "B",
+          "e": "Ligands donate electron pairs, hence they are Lewis bases."
+        },
+        {
+          "q": "Which of the following is an example of double salt?",
+          "o": [
+            "Bleaching powder",
+            "K4[Fe(CN)6]",
+            "Hypo",
+            "Potash alum"
+          ],
+          "a": "D",
+          "e": "Potash alum K2SO4·Al2(SO4)3·24H2O is a double salt."
+        },
+        {
+          "q": "Which of the following is a bidentate ligand?",
+          "o": [
+            "E.D.T.A.",
+            "Ethylene diamine",
+            "Acetate ion",
+            "Pyridine"
+          ],
+          "a": "B",
+          "e": "Ethylene diamine (en) binds through two N atoms."
+        },
+        {
+          "q": "The IUPAC name of K3[Fe(CN)6] is",
+          "o": [
+            "Potassium ferrocyanide",
+            "Potassium hexacyanoferrate (II)",
+            "Potassium hexacyanoferrate (III)",
+            "Potassium hexacyanoferrate"
+          ],
+          "a": "C",
+          "e": "Fe is +3, anionic complex -> potassium hexacyanoferrate(III)."
+        },
+        {
+          "q": "Vitamin B12 contains",
+          "o": [
+            "Cobalt",
+            "Magnesium",
+            "Iron",
+            "Nickel"
+          ],
+          "a": "A",
+          "e": "Vitamin B12 (cyanocobalamin) contains cobalt."
+        },
+        {
+          "q": "The coordination number of Ni in [Ni(C2O4)3]4- is",
+          "o": [
+            "3",
+            "6",
+            "4",
+            "5"
+          ],
+          "a": "B",
+          "e": "3 bidentate oxalate ligands -> CN = 6."
+        },
+        {
+          "q": "The IUPAC name of complex compound [Co(NH3)6]Cl3 is",
+          "o": [
+            "Hexa-ammine cobalt (III) chloride",
+            "Hexa-ammine cobalt (II) chloride",
+            "Hexa-ammine trichloridocobalt (III)",
+            "None of these"
+          ],
+          "a": "A",
+          "e": "[Co(NH3)6]3+ with 3 Cl- -> hexaamminecobalt(III) chloride."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] Coordination Compounds — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "The EAN of cobalt in the complex ion [Co(en)2Cl2]+ is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "27",
+            "36",
+            "33",
+            "35"
           ],
           "a": "B",
-          "e": "Placeholder explanation for Coordination Compounds — Section B Q1."
+          "e": "Co(+3): 27 − 3 + 2×6 = 36."
         },
         {
-          "q": "[Placeholder] Coordination Compounds — Section B Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "The no of possible isomers for the complex [Co(C2O4)2(NH3)2] is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "1",
+            "2",
+            "3",
+            "4"
           ],
           "a": "C",
-          "e": "Placeholder explanation for Coordination Compounds — Section B Q2."
+          "e": "Cis/trans geometrical isomers; cis form shows optical isomerism -> 3 isomers."
+        },
+        {
+          "q": "Which of the following cannot show linkage isomerism ?",
+          "o": [
+            "NO2−",
+            "SCN−",
+            "CN−",
+            "NH3"
+          ],
+          "a": "D",
+          "e": "NH3 has only one donor atom (N), so no linkage isomerism."
+        },
+        {
+          "q": "The number of ions in aqueous solution of [Co(NH3)5Cl]Cl2 is",
+          "o": [
+            "3",
+            "4",
+            "2",
+            "6"
+          ],
+          "a": "A",
+          "e": "Gives [Co(NH3)5Cl]2+ + 2Cl− = 3 ions."
+        },
+        {
+          "q": "[Co(NH3)5Br]SO4 and [Co(NH3)5SO4]Br are related to each other as",
+          "o": [
+            "Ionisation isomers",
+            "Linkage isomers",
+            "Co-ordination isomers",
+            "Geometric isomers"
+          ],
+          "a": "A",
+          "e": "Exchange of Br− and SO4^2− between ionising and non-ionising spheres = ionisation isomerism."
         }
       ]
     },
     "sectionC": {
       "questions": [
         {
-          "q": "[Placeholder] Coordination Compounds — Section C Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Which complex has maximum paramagnetic moment value amongst the following?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "[Cr(H2O)6]3+",
+            "[Fe(H2O)6]Cl2",
+            "[Fe(CN)6]4−",
+            "[Ni(CO)4]"
           ],
-          "a": "C",
-          "e": "Placeholder explanation for Coordination Compounds — Section C Q1."
+          "a": "A",
+          "e": "Cr3+ (d3) has 3 unpaired electrons -> maximum magnetic moment among options."
         },
         {
-          "q": "[Placeholder] Coordination Compounds — Section C Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "In which of the following tetrahedral geometry of found ?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "[Ni(CN)4]2−",
+            "[Pd(Cl4)]2−",
+            "[Pd(CN)4]2−",
+            "[NiCl4]2−"
           ],
           "a": "D",
-          "e": "Placeholder explanation for Coordination Compounds — Section C Q2."
+          "e": "[NiCl4]2− is sp3 hybridised -> tetrahedral."
+        },
+        {
+          "q": "The hybridisation of Fe in K4[Fe(CN)6] is",
+          "o": [
+            "dsp2",
+            "sp3",
+            "d2sp3",
+            "sp3d2"
+          ],
+          "a": "C",
+          "e": "Fe2+ (d6) with strong field CN− -> inner orbital d2sp3."
+        },
+        {
+          "q": "Which of the following is paramagnetic ?",
+          "o": [
+            "Ni(CO)4",
+            "[Ni(CN)4]2−",
+            "[NiCl4]2−",
+            "[CO(NH3)6]3+"
+          ],
+          "a": "C",
+          "e": "[NiCl4]2− has 2 unpaired electrons (paramagnetic)."
+        },
+        {
+          "q": "The complex ion in which central metal atom has no d-electron is",
+          "o": [
+            "[MnO4]−",
+            "[Co(NH3)6]3+",
+            "[Fe(CN)6]3−",
+            "[Cr(H2O)6]3+"
+          ],
+          "a": "A",
+          "e": "In [MnO4]−, Mn is +7 (d0 configuration)."
+        },
+        {
+          "q": "Which statement is incorrect ?",
+          "o": [
+            "Ni(CO)4 — Tetrahedral, paramagnetic",
+            "[Ni(CN)4]2− — Square planar, diamagnetic",
+            "[Ni(NH3)6]2+ — Octahedral, paramagnetic",
+            "[NiCl4]2− — Tetrahedral, paramagnetic"
+          ],
+          "a": "A",
+          "e": "Ni(CO)4 is tetrahedral but diamagnetic (not paramagnetic)."
         }
       ]
     }
