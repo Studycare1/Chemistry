@@ -2901,7 +2901,7 @@ tailwind.config = {
       <button class="tab-btn active" id="tab-sectionA" onclick="switchTab('sectionA')">📗 Section A <span class="cnt" id="cnt-sectionA">0</span></button>
       <button class="tab-btn" id="tab-sectionB" onclick="switchTab('sectionB')">📗 Section B <span class="cnt" id="cnt-sectionB">0</span></button>
       <button class="tab-btn" id="tab-sectionC" onclick="switchTab('sectionC')">📗 Section C <span class="cnt" id="cnt-sectionC">0</span></button>
-      <button class="tab-btn" id="tab-sectionD" onclick="switchTab(\'sectionD\')" style="display:none">📗 Section D <span class="cnt" id="cnt-sectionD">0</span></button>
+      <button class="tab-btn" id="tab-sectionD" onclick="switchTab('sectionD')" style="display:none">📗 Section D <span class="cnt" id="cnt-sectionD">0</span></button>
       <button class="tab-btn" id="tab-ai" onclick="switchTab('ai')">🤖 AI Questions <span class="cnt" id="cnt-ai">0</span></button>
     </div>
   </div>
@@ -2924,8 +2924,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798019638"></script>
-<script src="ai_questions.js?v=1798019638"></script>
+<script src="questions.js?v=1798020835"></script>
+<script src="ai_questions.js?v=1798020835"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -3382,7 +3382,7 @@ function selectOption(index, letter) {
   if (sectionSubmitted[currentTab]) return;
   
   // Mock test attempt limit check
-  if (window._mockTest && currentChapter && currentChapter.startsWith('_custom_mock')) {
+  if (window._mockTest && currentChapter && currentChapter.indexOf('_custom_mock') === 0) {
     // Count non-null answers
     const currentAttempts = userAnswers[currentTab].filter(a => a !== null).length;
     const isNewAttempt = userAnswers[currentTab][index] === null;
@@ -4706,7 +4706,7 @@ function renderAICoach() {
       </div>
       <div class="ai-card">
         <div class="ai-title">🎯 Recommended First Step</div>
-        <div class="ai-advice-item">Ch 1 — Electric Charges & Fields (Section A: 53 Qs)</div>
+        <div class="ai-advice-item">Ch 1 — The Solid State (Section A)</div>
         <div class="ai-advice-item">Timer 30 sec/Q hai — jaldi karo!</div>
       </div>
     `;
@@ -5001,7 +5001,7 @@ function aiQuickAction(type) {
   if (!box) return;
   const hist = JSON.parse(localStorage.getItem('studycare_chem_history') || '[]');
   if (type === 'plan') {
-    const target = hist.length === 0 ? 'Ch 1 — Electric Charges & Fields (Section A)' :
+    const target = hist.length === 0 ? 'Start with first chapter — Section A' :
       (hist[0].pct < 60 ? 'Retry Wrong Questions in ' + hist[0].chapter : 'Move to Next Chapter Section B');
     box.innerHTML = `
       <div class="ai-card">
@@ -5243,7 +5243,7 @@ function startMockTest() {
   const pyqAll = [];
   for (const chKey in pyqData) {
     const ch = pyqData[chKey];
-    ['sectionA','sectionB','sectionC'].forEach(sec => {
+    ['sectionA','sectionB','sectionC','sectionD'].forEach(sec => {
       if (ch[sec] && ch[sec].questions) {
         ch[sec].questions.forEach((q, idx) => {
           pyqAll.push({ ...q, _chKey: chKey, _chTitle: ch.title, _sec: sec, _idx: idx, _fromAI: false });
@@ -5657,7 +5657,7 @@ window.submitCurrentSection = function() {
     renderDetailedCustomResult(qs, details, score, correct, wrong, skipped, percentage, window._customQuiz.title);
     return;
   }
-  _origSubmitCurrentSection();_origSubmitCurrentSection();
+  _origSubmitCurrentSection();
 };
 
 // ══════════════════════════════════════════════════════════
@@ -6273,7 +6273,7 @@ window.autoInitDailyQuiz = function() {
       for (const chKey in pyqData) {
         const ch = pyqData[chKey];
         if (!ch) continue;
-        ['sectionA','sectionB','sectionC'].forEach(sec => {
+        ['sectionA','sectionB','sectionC','sectionD'].forEach(sec => {
           if (ch[sec] && Array.isArray(ch[sec].questions)) {
             ch[sec].questions.forEach((q, idx) => {
               if (!q || !q.q || !Array.isArray(q.o) || q.o.length === 0) return;
@@ -6442,7 +6442,7 @@ window.startDailyQuiz = function() {
             for (const chKey in pyqData) {
               const ch = pyqData[chKey];
               if (!ch) continue;
-              ['sectionA','sectionB','sectionC'].forEach(sec => {
+              ['sectionA','sectionB','sectionC','sectionD'].forEach(sec => {
                 if (ch[sec] && ch[sec].questions) {
                   ch[sec].questions.forEach((q) => {
                     if (q && q.q && q.o && q.o.length) {
@@ -6592,7 +6592,7 @@ window.addEventListener('load', function() {
       document.getElementById('quiz-screen').classList.remove('hidden');
       document.body.classList.add('quiz-active');
 
-      ['sectionB','sectionC','ai'].forEach(function(t){
+      ['sectionB','sectionC','sectionD','ai'].forEach(function(t){
         var el = document.getElementById('tab-' + t);
         if (el) el.style.display = 'none';
       });
@@ -6811,13 +6811,13 @@ window.aiQuickAction = function(type) {
         }).join('');
       } else {
         html += '<div class="ai-tip" style="margin-bottom:8px;">Is chapter ke chapter-specific formulas abhi add nahi hue. Neeche common Chemistry formulas hain:</div>' +
-          '<div class="ai-advice-item"><b>Coulomb Force:</b> F = (1/4πε₀) · q₁q₂ / r²</div>' +
-          '<div class="ai-advice-item"><b>Electric Field:</b> E = F / q</div>' +
-          '<div class="ai-advice-item"><b>Potential:</b> V = W / q</div>' +
-          '<div class="ai-advice-item"><b>Dipole Moment:</b> p = q · 2a</div>' +
-          '<div class="ai-advice-item"><b>Ohm\'s Law:</b> V = I · R</div>' +
-          '<div class="ai-advice-item"><b>Power:</b> P = V · I = I²R = V²/R</div>' +
-          '<div class="ai-advice-item"><b>Lorentz Force:</b> F = q(v × B)</div>' +
+          '<div class="ai-advice-item"><b>Mole concept:</b> n = mass / molar mass</div>' +
+          '<div class="ai-advice-item"><b>Molarity:</b> M = moles of solute / volume of solution (L)</div>' +
+          '<div class="ai-advice-item"><b>pH:</b> pH = −log[H⁺]</div>' +
+          '<div class="ai-advice-item"><b>Ideal gas:</b> PV = nRT</div>' +
+          '<div class="ai-advice-item"><b>Henderson–Hasselbalch:</b> pH = pKa + log([A⁻]/[HA])</div>' +
+          '<div class="ai-advice-item"><b>Gibbs free energy:</b> ΔG = ΔH − TΔS</div>' +
+          '<div class="ai-advice-item"><b>Arrhenius:</b> k = A·e^(−Ea/RT)</div>' +
           '<div class="ai-tip" style="margin-top:10px;">💡 Kisi chapter ke andar jaake formula sheet kholo toh wahan specific formulas dikhenge (agar add hain).</div>';
       }
 
@@ -6850,7 +6850,7 @@ window.aiQuickAction = function(type) {
         for (var chKey in pyqData) {
           var ch = pyqData[chKey];
           if (!ch) continue;
-          ['sectionA','sectionB','sectionC'].forEach(function(sec){
+          ['sectionA','sectionB','sectionC','sectionD'].forEach(function(sec){
             if (ch[sec] && Array.isArray(ch[sec].questions)) {
               ch[sec].questions.forEach(function(q){
                 if (q && q.q) {
@@ -7501,7 +7501,7 @@ window.aiQuickAction = function(type) {
         for (var chKey in pyqData) {
           var ch = pyqData[chKey];
           if (!ch) continue;
-          ['sectionA','sectionB','sectionC'].forEach(function(sec) {
+          ['sectionA','sectionB','sectionC','sectionD'].forEach(function(sec) {
             if (ch[sec] && Array.isArray(ch[sec].questions)) {
               ch[sec].questions.forEach(function(q, idx) {
                 if (q && q.q) pyqAll.push(Object.assign({}, q, { _chKey: chKey, _chTitle: ch.title, _sec: sec, _idx: idx, _fromAI: false }));
@@ -8678,7 +8678,7 @@ window.addEventListener('load', function(){
       if (typeof pyqData !== 'undefined') {
         Object.keys(pyqData).forEach(function(k){
           var ch = pyqData[k];
-          ['sectionA','sectionB','sectionC'].forEach(function(s){
+          ['sectionA','sectionB','sectionC','sectionD'].forEach(function(s){
             if (ch[s] && Array.isArray(ch[s].questions)) pyqCount += ch[s].questions.length;
           });
         });
@@ -8818,24 +8818,45 @@ window.addEventListener('load', function(){
   };
   try { if (typeof exitQuiz === 'function') exitQuiz = window.exitQuiz; } catch(e) {}
 
-  // Homepage Ch7 card me Section D dikhao
-  function updateCh7Card() {
+  function updateSectionDCards() {
     try {
       var btns = document.querySelectorAll('.chapter-btn');
       btns.forEach(function(btn) {
-        if (btn.getAttribute('onclick') && btn.getAttribute('onclick').indexOf("'ch7'") !== -1) {
-          var sub = btn.querySelector('.ch-card-sub');
-          if (sub && sub.innerText.indexOf('Section D') === -1) {
-            sub.innerText = sub.innerText.replace('• 🤖 AI:', '• Section D: 10 Qs • 🤖 AI:');
-          }
+        var onclick = btn.getAttribute('onclick') || '';
+        var m = onclick.match(/'([^']+)'/);
+        if (!m) return;
+        var ch = m[1];
+        var dQ = (typeof pyqData !== 'undefined' && pyqData[ch] && pyqData[ch].sectionD && Array.isArray(pyqData[ch].sectionD.questions))
+          ? pyqData[ch].sectionD.questions.length : 0;
+        if (dQ <= 0) return;
+        var sub = btn.querySelector('.ch-card-sub');
+        if (sub && sub.innerText.indexOf('Section D') === -1) {
+          sub.innerText = sub.innerText.replace('• 🤖 AI:', '• Section D: ' + dQ + ' Qs • 🤖 AI:');
         }
       });
     } catch(e) {}
   }
   window.addEventListener('load', function() {
-    setTimeout(updateCh7Card, 700);
-    setTimeout(updateCh7Card, 1800);
+    setTimeout(updateSectionDCards, 700);
+    setTimeout(updateSectionDCards, 1800);
   });
+
+  window.autoSubmitCurrentSection = function() {
+    if (typeof window.submitCurrentSection === 'function') window.submitCurrentSection();
+    var sections = ['sectionA','sectionB','sectionC','sectionD','ai'];
+    var currentIdx = sections.indexOf(currentTab);
+    for (var i = 1; i < sections.length; i++) {
+      var next = sections[(currentIdx + i) % sections.length];
+      if (!sectionSubmitted[next] && typeof getSectionQuestions === 'function' && getSectionQuestions(next).length > 0) {
+        if (typeof window.alert === 'function') window.alert((window.getTabLabel ? window.getTabLabel(currentTab) : currentTab) + ' time up! Switching to ' + (window.getTabLabel ? window.getTabLabel(next) : next) + '.');
+        if (typeof switchTab === 'function') switchTab(next);
+        return;
+      }
+    }
+    if (typeof window.alert === 'function') window.alert((window.getTabLabel ? window.getTabLabel(currentTab) : currentTab) + ' time up! All sections complete.');
+  };
+  try { if (typeof autoSubmitCurrentSection === 'function') autoSubmitCurrentSection = window.autoSubmitCurrentSection; } catch(e) {}
+
 })();
 </script>
 
