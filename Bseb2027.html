@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Studycare · Chemistry XII Forensic Quiz 2027</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: 'class',
+    theme: {
+      extend: {
+        fontFamily: { sans: ['Poppins', 'sans-serif'] },
+        colors: {
+          primary: '#0ea5e9',
+          primaryDark: '#0284c7',
+          correct: '#10b981',
+          wrong: '#ef4444',
+          unattempted: '#94a3b8'
+        }
+      }
+    }
+  }
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  body { background: radial-gradient(circle at 15% 20%, rgba(14, 165, 233, 0.15), transparent 40%), radial-gradient(circle at 85% 10%, rgba(56, 189, 248, 0.15), transparent 40%), linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%); min-height: 100vh; }
+  .dark body { background: radial-gradient(circle at 15% 20%, rgba(14, 165, 233, 0.3), transparent 40%), radial-gradient(circle at 85% 10%, rgba(56, 189, 248, 0.2), transparent 40%), linear-gradient(135deg, #0f172a 0%, #1e293b 100%); }
+  .glass { background: rgba(255, 255, 255, 0.85); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.8); }
+  .dark .glass { background: rgba(30, 41, 59, 0.85); border: 1px solid rgba(255,255,255,0.1); }
+  .option-radio { display: none; }
+  .option-radio:checked + .option-label { background-color: #e0f2fe; border-color: #0ea5e9; font-weight: 600; transform: scale(0.99); }
+  .dark .option-radio:checked + .option-label { background-color: #0c4a6e; border-color: #0ea5e9; }
+  .option-radio:checked + .option-label .letter-box { background-color: #0ea5e9; color: white; border-color: #0ea5e9; }
+  @keyframes popIn { 0% { opacity: 0; transform: scale(0.95); } 100% { opacity: 1; transform: scale(1); } }
+  .hl { background: #fef08a; color: #854d0e; padding: 1px 4px; border-radius: 4px; font-weight: 600; }
+  .hl-correct { background: #d1fae5; color: #065f46; padding: 1px 4px; border-radius: 4px; font-weight: 600; }
+  .hl-wrong { background: #fee2e2; color: #991b1b; padding: 1px 4px; border-radius: 4px; font-weight: 600; }
+  .dark .hl-correct { background: #064e3b; color: #d1fae5; }
+  .dark .hl-wrong { background: #7f1d1d; color: #fee2e2; }
+  .fingerprint-hash { font-family: monospace; font-size: 10px; background: #e2e8f0; padding: 2px 4px; border-radius: 4px; word-break: break-all; }
+  .dark .fingerprint-hash { background: #334155; }
+  .option-correct { background-color: #d1fae5 !important; border-color: #10b981 !important; }
+  .dark .option-correct { background-color: #064e3b !important; border-color: #10b981 !important; }
+  .option-wrong { background-color: #fee2e2 !important; border-color: #ef4444 !important; }
+  .dark .option-wrong { background-color: #7f1d1d !important; border-color: #ef4444 !important; }
+  .option-correct .letter-box { background-color: #10b981 !important; color: white !important; border-color: #10b981 !important; }
+  .option-wrong .letter-box { background-color: #ef4444 !important; color: white !important; border-color: #ef4444 !important; }
+  .review-question { animation: popIn 0.3s ease-out; }
+</style>
+</head>
+<body class="text-gray-800 dark:text-gray-200 pb-20 font-sans antialiased transition-colors duration-300">
+
+<!-- Header -->
+<div class="text-center pt-6 pb-2 relative">
+  <button onclick="toggleDarkMode()" class="absolute right-4 top-6 text-2xl hover:scale-110 transition-transform">🌓</button>
+  <h1 id="main-title" class="text-3xl md:text-4xl font-bold text-primary cursor-pointer inline-block select-none drop-shadow-md">Studycare</h1>
+  <p class="text-lg font-semibold text-gray-700 dark:text-gray-300">Chemistry : XII (BSEB Model Paper - 2027)</p>
+</div>
+
+<!-- START SCREEN -->
+<div class="glass max-w-3xl mx-auto my-4 p-6 rounded-2xl shadow-xl" id="start-screen">
+  <div class="bg-blue-50 dark:bg-blue-900/30 p-4 rounded-xl mb-6 border border-blue-200 dark:border-blue-800">
+    <h4 class="text-blue-700 dark:text-blue-400 font-bold mb-2">📝 Instructions for Candidates:</h4>
+    <ul class="list-disc ml-5 text-sm space-y-1 text-gray-700 dark:text-gray-300">
+      <li>Total Objective Questions: 70 (Answer any 35) | <b>Time: 50 Minutes</b></li>
+      <li>Section-B: 20 Short Answer (any 10) + 6 Long Answer (any 3)</li>
+      <li>No negative marking for wrong answers.</li>
+    </ul>
+  </div>
+  <input type="text" id="username" class="w-full px-4 py-3 rounded-xl border border-gray-300 dark:border-gray-600 dark:bg-gray-800 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none mb-6 transition-all text-lg" placeholder="Enter Your Name">
+  <div class="text-center">
+    <button class="bg-primary hover:bg-primaryDark text-white font-bold py-3 px-8 rounded-xl shadow-lg transition-all active:scale-95 text-lg" onclick="startQuiz()">Start Test</button>
+  </div>
+</div>
+
+<!-- QUIZ SCREEN -->
+<div id="quiz-screen" class="hidden">
+  <div class="sticky top-0 z-40 bg-primary text-white p-3 md:px-6 shadow-md flex justify-between items-center rounded-b-2xl">
+    <h3 class="text-sm md:text-lg font-semibold">Chemistry Paper 2027 <span id="progress" class="text-xs opacity-80 font-normal"></span></h3>
+    <div class="bg-white text-wrong font-bold text-lg px-4 py-1 rounded-lg shadow-inner" id="timer-display">50:00</div>
+  </div>
+  
+  <div class="max-w-4xl mx-auto mt-4 px-2 flex gap-2 overflow-x-auto pb-2">
+    <button onclick="switchTab('obj')" id="tab-obj" class="tab-btn bg-primary text-white px-4 py-2 rounded-lg text-sm font-bold shadow">Section-A (Objective)</button>
+    <button onclick="switchTab('short')" id="tab-short" class="tab-btn bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 px-4 py-2 rounded-lg text-sm font-bold shadow">Section-B (Short)</button>
+    <button onclick="switchTab('long')" id="tab-long" class="tab-btn bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-200 px-4 py-2 rounded-lg text-sm font-bold shadow">Section-B (Long)</button>
+  </div>
+
+  <div class="max-w-4xl mx-auto px-2 md:px-4 mt-2" id="all-questions-container"></div>
+  
+  <div id="short-container" class="hidden max-w-4xl mx-auto px-2 md:px-4 mt-2">
+    <div id="short-ans-container" class="space-y-4"></div>
+  </div>
+  <div id="long-container" class="hidden max-w-4xl mx-auto px-2 md:px-4 mt-2">
+    <div id="long-ans-container" class="space-y-4"></div>
+  </div>
+
+  <!-- SCORE DISPLAY -->
+  <div id="inline-score-display" class="hidden max-w-4xl mx-auto px-2 md:px-4 mb-4">
+    <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-xl border-2 border-primary/30 p-5 text-center">
+      <h3 class="text-lg font-bold text-gray-800 dark:text-gray-200 mb-2">📊 Your Result</h3>
+      <div class="flex justify-center flex-wrap gap-6 items-center">
+        <div>
+          <div class="text-4xl font-black text-primary" id="inline-score">0</div>
+          <div class="text-xs text-gray-500 dark:text-gray-400 font-semibold">Score / 70</div>
+        </div>
+        <div class="w-px h-12 bg-gray-300 dark:bg-gray-600 hidden md:block"></div>
+        <div>
+          <div class="text-4xl font-black text-green-600 dark:text-green-400" id="inline-percentage">0%</div>
+          <div class="text-xs text-gray-500 dark:text-gray-400 font-semibold">Percentage</div>
+        </div>
+      </div>
+      <div class="flex justify-center flex-wrap gap-4 mt-4 font-bold text-sm">
+        <span class="text-correct bg-green-50 dark:bg-green-900/30 px-3 py-1 rounded-md" id="inline-correct">✅ 0</span>
+        <span class="text-wrong bg-red-50 dark:bg-red-900/30 px-3 py-1 rounded-md" id="inline-wrong">❌ 0</span>
+        <span class="text-unattempted bg-gray-100 dark:bg-gray-700 px-3 py-1 rounded-md" id="inline-left">⚪ 0</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="text-center my-8">
+    <button id="submit-btn" class="bg-primary hover:bg-primaryDark text-white font-bold py-4 px-12 rounded-2xl shadow-xl transition-all active:scale-95 text-lg" onclick="promptSubmit()">Submit Test</button>
+  </div>
+</div>
+
+<!-- RESULT SCREEN -->
+<div class="glass hidden max-w-4xl mx-auto my-6 p-6 rounded-2xl shadow-xl" id="result-screen">
+  <h2 class="text-2xl font-bold text-center mb-4 text-gray-800 dark:text-gray-100">Test Result</h2>
+  <div class="text-center bg-white/70 dark:bg-gray-800/70 p-6 rounded-xl shadow-sm mb-6 border border-white dark:border-gray-700">
+    <h3 id="final-score" class="text-4xl font-bold text-primary mb-1">0</h3>
+    <p class="text-gray-600 dark:text-gray-400 mb-4">Total Objective Score (Out of 35)</p>
+    <div class="flex justify-center flex-wrap gap-4 font-bold text-sm md:text-base">
+      <span class="text-correct bg-green-50 dark:bg-green-900/30 px-3 py-1 rounded-md" id="stat-correct">✅ Correct: 0</span>
+      <span class="text-wrong bg-red-50 dark:bg-red-900/30 px-3 py-1 rounded-md" id="stat-wrong">❌ Wrong: 0</span>
+      <span class="text-unattempted bg-gray-100 dark:bg-gray-700 px-3 py-1 rounded-md" id="stat-e">⚪ Left: 0</span>
+    </div>
+    <p id="time-taken-display" class="mt-4 text-sm font-semibold text-gray-500 dark:text-gray-400"></p>
+  </div>
+  <h3 class="text-lg font-bold mb-3 text-center">Objective Review</h3>
+  <div id="review-container" class="max-h-[500px] overflow-y-auto pr-2 space-y-3"></div>
+  <div class="text-center mt-6">
+    <button class="bg-primary hover:bg-primaryDark text-white font-bold py-3 px-8 rounded-xl shadow-lg transition-all" onclick="location.reload()">Take Test Again</button>
+  </div>
+</div>
+
+<!-- ADMIN SCREEN -->
+<div class="glass hidden max-w-7xl mx-auto my-6 p-4 md:p-6 rounded-2xl shadow-xl overflow-hidden" id="admin-screen">
+  <h2 class="text-2xl font-bold text-center text-wrong mb-4">🔒 Admin Panel (Forensic Mode)</h2>
+  <div class="text-center mb-4 flex flex-wrap justify-center gap-2">
+    <input type="text" id="admin-search" onkeyup="filterAdminData()" placeholder="Search by Name, IP, Device..." class="px-3 py-2 border rounded-lg dark:bg-gray-800 dark:border-gray-600 outline-none text-sm w-64">
+    <button class="bg-primary hover:bg-primaryDark text-white font-bold py-2 px-4 rounded-lg shadow transition-all text-sm" onclick="loadAdminData()">Refresh</button>
+    <button class="bg-green-600 hover:bg-green-700 text-white font-bold py-2 px-4 rounded-lg shadow transition-all text-sm" onclick="exportToCSV()">Export CSV</button>
+    <button class="bg-gray-200 hover:bg-gray-300 text-gray-800 font-bold py-2 px-4 rounded-lg shadow transition-all text-sm" onclick="location.reload()">Exit</button>
+  </div>
+  <div class="overflow-x-auto rounded-xl shadow-inner bg-white dark:bg-gray-800">
+    <table class="w-full text-sm text-left whitespace-nowrap">
+      <thead class="bg-primary text-white">
+        <tr>
+          <th class="p-3">Date & Time</th>
+          <th class="p-3">Event</th>
+          <th class="p-3">Name</th>
+          <th class="p-3">Score</th>
+          <th class="p-3">Right</th>
+          <th class="p-3">Wrong</th>
+          <th class="p-3">Clicks</th>
+          <th class="p-3">Tab Switches</th>
+          <th class="p-3">Device Model</th>
+        </tr>
+      </thead>
+      <tbody id="admin-table-body" class="divide-y divide-gray-200 dark:divide-gray-700"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div id="userModal" class="hidden fixed inset-0 z-[100] bg-black/60 backdrop-blur-sm flex justify-center items-center p-4">
+  <div class="bg-white dark:bg-gray-800 rounded-2xl shadow-2xl w-full max-w-5xl max-h-[95vh] flex flex-col overflow-hidden animate-[popIn_0.2s_ease-out]">
+    <div class="flex justify-between items-center p-4 border-b dark:border-gray-700 bg-gray-50 dark:bg-gray-900">
+      <h2 id="modal-title" class="text-xl font-bold text-primary truncate">User Forensics</h2>
+      <button onclick="closeModal()" class="text-gray-500 hover:text-red-500 text-3xl leading-none">&times;</button>
+    </div>
+    <div id="modal-body" class="p-4 md:p-6 overflow-y-auto space-y-6 text-sm md:text-base"></div>
+  </div>
+</div>
+
+<script type="module">
+import { initializeApp } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-app.js";
+import { getDatabase, ref, push, get, runTransaction } from "https://www.gstatic.com/firebasejs/13.4.0/firebase-database.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyARE0CwN3iqfgFfmTrSv-tZ0EDiXiIeaIM",
+  authDomain: "studycare-physics.firebaseapp.com",
+  databaseURL: "https://studycare-physics-default-rtdb.asia-southeast1.firebasedatabase.app",
+  projectId: "studycare-physics",
+  storageBucket: "studycare-physics.firebasestorage.app",
+  messagingSenderId: "72712119080",
+  appId: "1:72712119080:web:4476868e6eb2b4ad28661d"
+};
+
+const app = initializeApp(firebaseConfig);
+const database = getDatabase(app);
+window.firebaseDB = database;
+window.firebaseRef = ref;
+window.firebasePush = push;
+window.firebaseRunTransaction = runTransaction;
+window.firebaseGet = get;
+
+// ============ TELEGRAM NOTIFICATION ============
+const TG_BOT_TOKEN = 'YOUR_BOT_TOKEN_HERE'; 
+const TG_CHAT_ID = 'YOUR_CHAT_ID_HERE';     
+
+async function sendTelegramNotification(message) {
+    if (TG_BOT_TOKEN === 'YOUR_BOT_TOKEN_HERE' || TG_CHAT_ID === 'YOUR_CHAT_ID_HERE') return;
+    try {
+        const url = `https://api.telegram.org/bot${TG_BOT_TOKEN}/sendMessage`;
+        await fetch(url, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ chat_id: TG_CHAT_ID, text: message, parse_mode: 'HTML' })
+        });
+    } catch(e) { console.error("Telegram error", e); }
+}
+
+// ============ 70 OBJECTIVE QUESTIONS (Chemistry 2027) ============
+const questions = [
+    {id:1, q:"In which of the following structures does the anion have the maximum coordination number?", o:["NaCl","ZnS","CaF₂","Na₂O"], a:"C"},
+    {id:2, q:"Which forces are responsible for holding iodine molecules in the crystal lattice?", o:["London forces","Dipole-dipole interactions","Covalent bonds","Coulombic forces"], a:"A"},
+    {id:3, q:"Which of the following arrangements shows the schematic alignment of magnetic moments of antiferromagnetic substances?", o:["Arrangement A","Arrangement B","Arrangement C","Arrangement D"], a:"B"},
+    {id:4, q:"Which of the following oxides shows electrical properties like metals?", o:["SiO₂","MgO","SO₂ (s)","CrO₂"], a:"D"},
+    {id:5, q:"What is the rate of dissolution of a solid solute in a volatile solvent at equilibrium?", o:["Less than the rate of crystallisation","Greater than the rate of crystallisation","Equal to the rate of crystallisation","Zero"], a:"C"},
+    {id:6, q:"When do the components of a solution of A and B show positive deviation from Raoult's law?", o:["A-B intermolecular interactions are stronger than the A-A and B-B intermolecular interactions.","A-B intermolecular interactions are weaker than the A-A and B-B intermolecular interactions.","ΔVmix < 0, ΔSmix > 0","ΔVmix = 0, ΔSmix > 0"], a:"B"},
+    {id:7, q:"Which of the following mixtures will form a maximum boiling azeotrope?", o:["C₂H₆ + C₂H₅CH₃","HNO₃ + H₂O","C₂H₅OH + H₂O","n-Hexane and n-Heptane"], a:"B"},
+    {id:8, q:"Which of the following equilibria is established when a solution containing a non-volatile solute freezes?", o:["Solid solvent ⇌ Liquid solvent","Solid solute ⇌ Liquid solution","Solid solute ⇌ Liquid solvent","Solid solvent ⇌ Liquid solution"], a:"A"},
+    {id:9, q:"Which of the following solutions will have the highest freezing point when the solute undergoes complete ionization?", o:["1 M CaF₂","1.5 M Al₂(SO₄)₃","2M NaCl","1 M AgNO₃"], a:"D"},
+    {id:10, q:"Which one of the following metals cannot be obtained on electrolysis of an aqueous solution of its salts?", o:["Mg","Ag","Cu","Cr"], a:"A"},
+    {id:11, q:"Which product is obtained at the anode when an aqueous solution of H₂SO₄ is electrolysed?", o:["H₂","OH⁻","SO₄²⁻","O₂"], a:"D"},
+    {id:12, q:"How much time is required for the complete electrolysis of 4 moles of water using an electric current of 4 ampere?", o:["3.86 × 10⁵ sec","1.93 × 10⁵ sec","96500 sec","48250 sec"], a:"A"},
+    {id:13, q:"Which of the following is the EMF for the given cell Pt|H₂(g, P₁)|H⁺(aq)|H₂(g, P₂)|Pt?", o:["(RT/2F) ln(P₁/P₂)","(RT/F) ln(P₁/P₂)","(RT/2F) ln(P₂/P₁)","None of these"], a:"A"},
+    {id:14, q:"What happens when a lead storage battery is charged?", o:["Lead dioxide dissolves.","Sulphuric acid is regenerated.","The lead electrode becomes coated with lead sulphate.","The amount of sulphuric acid decreases."], a:"B"},
+    {id:15, q:"Which of the following orders of reaction have the same units for the rate of reaction and the rate constant?", o:["Zero order reaction","First order reaction","Second order reaction","Third order reaction"], a:"A"},
+    {id:16, q:"Which of the following represents the half-life (t½) for a zero-order reaction (A → 2B), if the initial concentration of reactant A, [A]₀ is 1 M and rate constant (k) is 0.001 mol L⁻¹ s⁻¹?", o:["500 min","500 sec","50 sec","None of these"], a:"B"},
+    {id:17, q:"The temperature coefficient of a reaction is:", o:["The rate constant","The rate constant at a fixed temperature","The ratio of rate constant at two temperature.","The ratio of rate constant differing by 10°C, preferably k₃₀₈/k₂₉₈"], a:"D"},
+    {id:18, q:"Collision theory is satisfactory for :", o:["First order reactions","Zero order reactions","Biomolecular elementary reactions","Any order reactions"], a:"C"},
+    {id:19, q:"What is the slope of the Arrhenius linear plot of ln k versus 1/T for a chemical reaction?", o:["−Ea/R","Ea/R","Ea/2.303R","−Ea/2.303R"], a:"A"},
+    {id:20, q:"Which of the following expressions represents the Freundlich adsorption isotherm at high pressure where adsorption becomes independent of pressure?", o:["x/m = k·p","x/m = k·p^(1/n)","x/m = k·p⁰","x/m = k·log p"], a:"C"},
+    {id:21, q:"Which of the following ions has the maximum coagulating power for a negatively charged As₂S₃ sol according to the Hardy-Schulze rule?", o:["Ba²⁺","Cl⁻","Na⁺","Al³⁺"], a:"D"},
+    {id:22, q:"What is the critical micelle concentration (CMC) phenomenon associated with?", o:["Inorganic precipitates","Lyophilic sols","Multimolecular colloids","Associated colloids"], a:"D"},
+    {id:23, q:"Which of the following statements is true regarding shape-selective catalysis by zeolites?", o:["It is completely non-specific in nature.","It operates solely via homogeneous catalysis mechanisms.","It depends upon the size of the catalyst pores and reactant/product molecules.","Temperature has no effect on its rate."], a:"C"},
+    {id:24, q:"Which of the following thermodynamic conditions is essential for a reduction process to be feasible at a given temperature according to the Ellingham diagram?", o:["ΔG° for the combined reaction must be positive.","ΔS° must be highly negative.","ΔG° for the combined reaction must be negative.","The reduction must be independent of temperature."], a:"C"},
+    {id:25, q:"Which of the following volatile intermediate compounds is formed during the Mond process for refining Nickel (Ni)?", o:["NiCl₂","Ni(CO)₄","Ni(NO₃)₂","NiSO₄"], a:"B"},
+    {id:26, q:"Which of the following metals is refined using the Van Arkel method?", o:["Copper (Cu)","Zirconium (Zr)","Zinc (Zn)","Iron (Fe)"], a:"B"},
+    {id:27, q:"Which allotrope of phosphorus is thermodynamically the most stable and least reactive?", o:["White phosphorus","Red phosphorus","Black phosphorus","Scarlet phosphorus"], a:"C"},
+    {id:28, q:"What is the structural shape and hybridization of xenon tetrafluoride (XeF₄)?", o:["Tetrahedral, sp³","Square planar, sp³d²","See-saw, sp³d","Octahedral, sp³d²"], a:"B"},
+    {id:29, q:"Which of the following oxoacids of chlorine is the strongest oxidizing agent?", o:["HClO","HClO₂","HClO₃","HClO₄"], a:"A"},
+    {id:30, q:"Which interhalogen compound has a T-shape geometry?", o:["ClF₃","IF₇","BrF₅","ICl₃"], a:"A"},
+    {id:31, q:"Why is concentrated HNO₃ able to passivate iron?", o:["Due to dissolution of iron in acid.","Due to formation of a protective oxide film (Fe₂O₃) on the metal surface.","Due to evolution of hydrogen gas bubbles.","Due to formation of soluble iron nitrate."], a:"B"},
+    {id:32, q:"Which halogen exhibits the highest electron gain enthalpy with respect to magnitude?", o:["Fluorine","Chlorine","Bromine","Iodine"], a:"B"},
+    {id:33, q:"Which of the following hydrides of group 16 elements has the lowest boiling point?", o:["H₂O","H₂S","H₂Se","H₂Te"], a:"B"},
+    {id:34, q:"Which of the following oxoacids of sulphur contains a peroxide linkage (-O-O-)?", o:["H₂SO₃","H₂SO₄","H₂S₂O₈","H₂S₂O₇"], a:"C"},
+    {id:35, q:"Which of the following elements does not exhibit variable oxidation states associated with transition metals?", o:["Vanadium","Titanium","Zinc","Scandium"], a:"C"},
+    {id:36, q:"Which of the following Actinoids shows the maximum oxidation state of +7?", o:["Neptunium","Thorium","Actinium","Uranium"], a:"A"},
+    {id:37, q:"What is the general electronic configuration of actinoids?", o:["[Rn] 4f¹⁴ 6d¹ 7s²","[Xe] 5f¹⁴ 6d¹ 7s²","[Xe] 4f¹⁴ 5d¹ 6s²","[Rn] 5f¹⁴ 6d¹ 7s²"], a:"B"},
+    {id:38, q:"Which of the following ions is diamagnetic in nature due to the absence of unpaired electrons?", o:["Mn²⁺","V²⁺","Sc³⁺","Ti²⁺"], a:"C"},
+    {id:39, q:"Why do transition metals generally form coloured compounds?", o:["Due to d-d electron transition","Due to high density","Due to complete absence of electrons","Due to high melting points"], a:"A"},
+    {id:40, q:"Which of the following coordination compounds can exhibit both linkage isomerism and optical isomerism simultaneously?", o:["[Co(en)₂(NO₂)₂]Cl","[Co(NH₃)₄(NO₂)]Cl₂","[Cr(H₂O)₆]Cl₃","[Pt(en)₂Cl₂]"], a:"A"},
+    {id:41, q:"What is the correct IUPAC name of the coordination compound [Pt(NH₃)₄][PtCl₄]?", o:["Tetraammineplatinum(II) tetrachloroplatinate(II)","Tetrachloroplatinum(II) tetraammineplatinate(II)","Tetraamminechloroplatinum(IV) chloride","Platinum(II) tetrachlorotetraammine platinate(0)"], a:"A"},
+    {id:42, q:"Which of the following statement accurately describes the synergic bonding mechanism in metal carbonyl complexes like Ni(CO)₄?", o:["Only a σ-bond donation from CO to the metal takes place.","Only a π-back donation from the metal to CO takes place.","A σ-bond is formed by electron pair donation from CO to the metal, and a π-bond is formed by back-donation from a filled metal d-orbital to a vacant antibonding π* orbital of CO.","A σ-bond is formed by the metal, and a π-bond is formed by filling metal d-orbitals."], a:"C"},
+    {id:43, q:"Which of the following haloalkanes undergoes hydrolysis most rapidly via an SN¹ mechanism?", o:["2-Chloro-2-methylpropane","2-Chlorobutane","1-Chloro-2-methylpropane","1-Chlorobutane"], a:"A"},
+    {id:44, q:"Which of the following isomeric dichlorobenzenes possesses the highest melting point?", o:["1,3-Dichlorobenzene","1,4-Dichlorobenzene","All have identical melting points","1,2-Dichlorobenzene"], a:"B"},
+    {id:45, q:"Which of the following compounds is classified as an allylic halide?", o:["Chlorobenzene","1-Chloroprop-1-ene","2-Chloropropane","3-Chloroprop-1-ene"], a:"D"},
+    {id:46, q:"What is the structural identity of the chiral center in 2-iodobutane when it undergoes racemization during SN¹ solvolysis?", o:["It transforms into an achiral free radical intermediate.","It converts permanently into an internal meso compound.","It temporarily acquires an sp² hybridized planar carbocation geometry before attack.","It retains its tetrahedral rigid geometry without any change."], a:"C"},
+    {id:47, q:"Why do tertiary alcohols react most rapidly with Lucas reagent (HCl + ZnCl₂) compared to primary and secondary alcohols?", o:["Due to the formation of a stable primary carbocation.","Due to the formation of a highly stable tertiary carbocation.","Due to strong hydrogen bonding.","Due to steric hindrance of alkyl groups."], a:"B"},
+    {id:48, q:"Why is Williamson synthesis unsuitable for the preparation of tert-butyl ethyl ether?", o:["Elimination competes with substitution, yielding an alkene instead of ether.","Alkyl halide is too stable.","Sodium alkoxide is a weak nucleophile.","Reaction temperature is too low."], a:"A"},
+    {id:49, q:"Which alcohol is predominantly obtained when propene is subjected to hydroboration-oxidation reaction?", o:["Propan-2-ol","Propan-1-ol","Propan-1,2-diol","Propanone"], a:"B"},
+    {id:50, q:"Which of the following is the correct decreasing order of acidic strength for water (H₂O), alcohol (ROH) and acetylene (HC≡CH)?", o:["H₂O > ROH > HC≡CH","ROH > H₂O > HC≡CH","HC≡CH > H₂O > ROH","H₂O > HC≡CH > ROH"], a:"A"},
+    {id:51, q:"Which reagent selectively reduces an aldehyde group to a primary alcohol in the presence of an isolated double bond?", o:["NaBH₄","H₂ / Pt","LiAlH₄","Zn-Hg and HCl"], a:"A"},
+    {id:52, q:"Why is trichloroacetic acid stronger than acetic acid?", o:["−I effect of chlorine","+I effect of chlorine","Steric hindrance","Resonance stabilization"], a:"A"},
+    {id:53, q:"Which of the following key intermediates is formed during the Hell-Volhard-Zelinsky (HVZ) reaction of carboxylic acids?", o:["α-Halo carboxylic acid","β-keto acid","Acyl halide","Ester derivative"], a:"A"},
+    {id:54, q:"Which of the following compounds will give a positive Fehling's test?", o:["Acetaldehyde","Benzaldehyde","Acetone","Diethyl ether"], a:"A"},
+    {id:55, q:"Which of the following derivative is formed when an aldehyde reacts with hydroxylamine (NH₂-OH)?", o:["Oxime","Hydrazone","Semicarbazone","Schiff's base"], a:"A"},
+    {id:56, q:"Which of the following acids is the strongest due to the presence of an electron-withdrawing group?", o:["Chloroacetic acid","Acetic acid","Propanoic acid","Butanoic acid"], a:"A"},
+    {id:57, q:"Which of the following type of amines exclusively respond positively to the carbylamine test (isocyanide test)?", o:["Only primary amines","Only secondary amines","Only tertiary amines","Both primary and secondary amines"], a:"A"},
+    {id:58, q:"Which of the following is the correct increasing order of basic strength in gaseous phase for primary, secondary and tertiary methylamines?", o:["CH₃NH₂ < (CH₃)₂NH < (CH₃)₃N","(CH₃)₃N < (CH₃)₂NH < CH₃NH₂","(CH₃)₂NH < CH₃NH₂ < (CH₃)₃N","CH₃NH₂ < (CH₃)₃N < (CH₃)₂NH"], a:"A"},
+    {id:59, q:"Which reducing agent is used in the Mendius reduction to convert an alkyl cyanide into a primary amine?", o:["Sodium and ethanol (Na / C₂H₅OH)","Acidified KMnO₄","Aqueous NaOH","Zn dust and acetic acid"], a:"A"},
+    {id:60, q:"What is the source of nitrogen in the Gabriel phthalimide synthesis of amines?", o:["NaN₃","NaNO₂","KCN","C₆H₄(CO)₂N⁻K⁺"], a:"D"},
+    {id:61, q:"Which of the following describes the correct glycosidic linkage present in maltose?", o:["C1 of glucose and C6 of glucose with branching","C1 of α-glucose and C2 of β-fructose","C1 of one β-glucose and C4 of another β-glucose","C1 of one α-glucose and C4 of another α-glucose"], a:"D"},
+    {id:62, q:"Which of the following statements explains why cellulose cannot be digested by human beings?", o:["It possesses β-1,4-glycosidic linkages which human digestive enzymes cannot hydrolyze.","It is completely insoluble in any biological fluid.","It contains highly toxic cross-linked amino acids.","It has a branched structure identical to glycogen."], a:"A"},
+    {id:63, q:"Which of the following vitamins is classified as water-soluble and cannot be stored in human adipose tissue?", o:["Vitamin C","Vitamin K","Vitamin A","Vitamin D"], a:"A"},
+    {id:64, q:"Which class of biomolecules includes substances that yield polyhydroxy aldehydes or ketones upon hydrolysis?", o:["Nucleic acids","Carbohydrates","Proteins","Lipids"], a:"B"},
+    {id:65, q:"Which of the following polymers is classified as a synthetic addition copolymer formed by free-radical polymerization?", o:["Buna-S","Nylon-6,6","Bakelite","Terylene"], a:"A"},
+    {id:66, q:"Which of the following condensation polymers is biodegradable and utilized extensively in medical sutures and drug delivery systems?", o:["Neoprene","Polyhydroxybutyrate-co-β-hydroxyvalerate (PHBV)","Bakelite","Dacron"], a:"B"},
+    {id:67, q:"Which of the following structural polymers is classified as a thermosetting plastic formed by condensation of formaldehyde and melamine?", o:["Polycarbonate","Melamine-formaldehyde resin","Urea-formaldehyde resin","Glyptal resin"], a:"B"},
+    {id:68, q:"Which of the following artificial sweeteners has the highest sweetness value relative to cane sugar and is stable at cooking temperatures?", o:["Alitame","Sucralose","Saccharin","Aspartame"], a:"B"},
+    {id:69, q:"Which of the following compounds functions as a broad-spectrum antibiotic isolated from soil microorganisms?", o:["Penicillin G","Chloramphenicol","Paracetamol","Sulfanilamide"], a:"B"},
+    {id:70, q:"Which synthetic chemical/compound serves as an antifertility drug coral contraceptive pill component?", o:["Bithionol","Norethindrone","Salvarsan","Veronal"], a:"B"}
+];
+
+// ============ 20 SHORT ANSWER QUESTIONS ============
+const shortQuestions = [
+    {q:"Q1. What is a forbidden zone?", a:"The forbidden zone (band gap) is the energy gap between the valence band and the conduction band in a solid where no electron states can exist. It determines the electrical properties of materials."},
+    {q:"Q2. What is the role of the Pt-black coated Pt-electrode in a standard hydrogen electrode?", a:"The Pt-black coating provides a large surface area for the adsorption of hydrogen gas and facilitates the establishment of equilibrium between H₂ gas and H⁺ ions."},
+    {q:"Q3. Write two conditions for effective collision.", a:"(1) The colliding molecules must have sufficient energy (activation energy) to break bonds. (2) The molecules must collide with proper orientation."},
+    {q:"Q4. What are promoters and poisons?", a:"Promoters are substances that increase the efficiency of a catalyst (e.g., Mo in Haber's process). Poisons are substances that decrease or destroy the activity of a catalyst (e.g., arsenic in contact process)."},
+    {q:"Q5. What is an azeotrope? Give one example.", a:"An azeotrope is a mixture of liquids that boils at a constant temperature and has the same composition in liquid and vapour phases. Example: 95% ethanol + 5% water."},
+    {q:"Q6. Write the names of two collectors and two froth stabilisers.", a:"Collectors: Sodium ethyl xanthate, Pine oil. Froth stabilisers: Cresol, Aniline."},
+    {q:"Q7. What is coordination isomerism? Give one example.", a:"Coordination isomerism occurs when the ligands are exchanged between the cation and anion of a coordination compound. Example: [Co(NH₃)₆][Cr(CN)₆] and [Cr(NH₃)₆][Co(CN)₆]."},
+    {q:"Q8. Why does PCl₃ fume in moisture?", a:"PCl₃ reacts with moisture in air to form HCl gas and phosphorus acid, which appear as fumes: PCl₃ + 3H₂O → H₃PO₃ + 3HCl."},
+    {q:"Q9. Why does O₃ act as a powerful oxidising agent?", a:"Ozone is a powerful oxidising agent because it decomposes to give nascent oxygen: O₃ → O₂ + [O]. The nascent oxygen is highly reactive and oxidises other substances."},
+    {q:"Q10. Which is a stronger reducing agent between Cr²⁺ and Fe²⁺ and why?", a:"Cr²⁺ is a stronger reducing agent than Fe²⁺ because Cr²⁺ has a higher tendency to lose an electron to form the more stable Cr³⁺ (d³ configuration)."},
+    {q:"Q11. What is the Fittig reaction? Give one chemical equation.", a:"Fittig reaction is the coupling of two aryl halides with sodium in dry ether to form a biaryl: 2C₆H₅Br + 2Na → C₆H₅-C₆H₅ + 2NaBr."},
+    {q:"Q12. Write two reactions that show the acidic nature of phenol.", a:"(1) Phenol reacts with NaOH to form sodium phenoxide: C₆H₅OH + NaOH → C₆H₅ONa + H₂O. (2) Phenol reacts with Na₂CO₃ to form sodium phenoxide and NaHCO₃."},
+    {q:"Q13. What is Cannizzaro reaction?", a:"Cannizzaro reaction is the disproportionation of aldehydes without α-hydrogen in the presence of concentrated alkali, forming a primary alcohol and a carboxylic acid salt. Example: 2HCHO + NaOH → CH₃OH + HCOONa."},
+    {q:"Q14. Write a chemical test to distinguish between Acetophenone and Benzophenone.", a:"Iodoform test: Acetophenone gives a positive iodoform test (yellow precipitate of CHI₃) because it has a methyl ketone group, while benzophenone does not."},
+    {q:"Q15. Why does aniline not undergo Friedel-Crafts reaction?", a:"Aniline does not undergo Friedel-Crafts reaction because the lone pair on nitrogen reacts with the Lewis acid catalyst (AlCl₃) to form a complex, deactivating the ring and preventing the reaction."},
+    {q:"Q16. Draw the Haworth structures of the two anomers of fructose.", a:"(Answer requires drawing of α-D-fructofuranose and β-D-fructofuranose structures.)"},
+    {q:"Q17. Write two differences between amylose and amylopectin.", a:"(1) Amylose is linear (α-1,4 linkages), amylopectin is branched (α-1,4 and α-1,6 linkages). (2) Amylose is water-soluble, amylopectin is water-insoluble."},
+    {q:"Q18. What are the names and formulas of the monomer units of the biodegradable polymer Nylon 2-nylon 6?", a:"The monomers are glycine (H₂N-CH₂-COOH) and caprolactam (or 6-aminohexanoic acid). Nylon 2-nylon 6 is a copolymer of glycine and 6-aminohexanoic acid."},
+    {q:"Q19. Write the names of two antihistamine drugs.", a:"Brompheniramine (Dimetapp) and Terfenadine (Seldane)."},
+    {q:"Q20. What is a reducing sugar?", a:"A reducing sugar is a carbohydrate that has a free aldehyde or ketone group and can reduce Fehling's or Tollens' reagent. Examples: glucose, fructose, maltose."}
+];
+
+// ============ 6 LONG ANSWER QUESTIONS ============
+const longQuestions = [
+    {q:"Q21. Write Kohlrausch's law. Write three applications of Kohlrausch's law.", a:"Kohlrausch's law: The limiting molar conductivity of an electrolyte is the sum of the limiting molar conductivities of its individual ions. Applications: (1) Calculation of limiting molar conductivity of weak electrolytes. (2) Calculation of degree of dissociation. (3) Calculation of solubility of sparingly soluble salts."},
+    {q:"Q22. (a) Why are all five bonds in a PCl₅ molecule not equivalent to each other? (b) Why is water (H₂O) a liquid, whereas H₂S is a gas? (c) Why are halogens coloured? (d) Draw the structures of H₃PO₃ and H₂S₂O₇.", a:"(a) PCl₅ has trigonal bipyramidal geometry with two axial and three equatorial bonds. Axial bonds are longer and weaker than equatorial bonds due to different hybridization and repulsion. (b) Water has strong hydrogen bonding, making it liquid; H₂S lacks hydrogen bonding, so it is gas. (c) Halogens are coloured due to absorption of visible light causing electronic transitions from HOMO to LUMO. (d) H₃PO₃: pyramidal structure with P-H bond. H₂S₂O₇: two SO₄ tetrahedra linked by an oxygen bridge."},
+    {q:"Q23. (a) Write the reaction mechanism for the acid-catalyzed hydration of ethene. (b) Write equations of the following reactions: (i) Reaction of phenol with dilute HNO₃. (ii) Treating phenol with chloroform in the presence of aqueous NaOH.", a:"(a) Acid-catalyzed hydration of ethene: (1) Protonation of ethene to form ethyl carbocation. (2) Attack by water to form ethyl oxonium ion. (3) Deprotonation to form ethanol. (b)(i) Phenol + dilute HNO₃ → o-nitrophenol + p-nitrophenol. (ii) Phenol + CHCl₃ + NaOH → salicylaldehyde (Reimer-Tiemann reaction)."},
+    {q:"Q24. (a) Write two differences between molecularity and the order of a reaction. (b) The half-life for radioactive decay of C-14 is 5730 years. An archaeological artifact containing wood had only 80% of the C-14 found in a living tree. Estimate the age of the sample.", a:"(a) Molecularity is the number of molecules taking part in an elementary reaction, always a whole number. Order is the sum of powers of concentration terms in the rate law, can be zero or fractional. (b) t = (2.303/k) log(N₀/N). k = 0.693/5730 = 1.21×10⁻⁴ year⁻¹. t = (2.303/1.21×10⁻⁴) log(100/80) = 1845 years."},
+    {q:"Q25. (a) How is alumina leached from bauxite ore? Write the chemical reactions involved. (b) What are the principles of zone refining and Mond's process?", a:"(a) Bauxite is leached with NaOH to form sodium aluminate, which is then treated with CO₂ to precipitate Al₂O₃. Reactions: Al₂O₃·2H₂O + 2NaOH → 2NaAlO₂ + 3H₂O. NaAlO₂ + CO₂ + H₂O → Al(OH)₃ + NaHCO₃. (b) Zone refining: impurities are more soluble in the melt than in the solid, so they concentrate at the moving molten zone. Mond's process: nickel reacts with CO to form volatile Ni(CO)₄, which decomposes to pure Ni on heating."},
+    {q:"Q26. (a) What are aromatic ring substitution reaction and aldol condensation? (b) Give simple tests to distinguish between the following pairs of compounds: (i) Benzoic acid and benzaldehyde (ii) Pentan-2-one and pentan-3-one", a:"(a) Aromatic ring substitution: electrophilic substitution reactions on aromatic ring. Aldol condensation: reaction of two carbonyl compounds with α-hydrogen to form β-hydroxy carbonyl, which dehydrates to α,β-unsaturated carbonyl. (b)(i) Benzoic acid gives effervescence with NaHCO₃; benzaldehyde does not. (ii) Iodoform test: Pentan-2-one gives positive iodoform test (yellow precipitate), pentan-3-one does not."}
+];
+
+const TOTAL = questions.length;
+const LETTERS = ['A','B','C','D'];
+let userName = "", userAnswers = new Array(TOTAL).fill(null);
+let clickHistory = {};
+let timeLeft = 50 * 60;
+let timerInterval = null, startTime = 0, submitted = false;
+let userIP = "Fetching...", userLocation = "Unknown", ipSource = "-";
+let deviceDetails = {};
+let behavioralData = { tabSwitches: 0, rightClicks: 0, copyAttempts: 0 };
+let globalAdminData = [];
+let currentModalUserIndex = -1;
+let currentModalFilter = 'all'; 
+let hasNotified36 = false;
+
+if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+    document.documentElement.classList.add('dark');
+}
+window.toggleDarkMode = function() {
+    document.documentElement.classList.toggle('dark');
+    localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+};
+
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function fmtQuestion(text){
+  let safe = esc(text);
+  safe = safe.replace(/\*\*(.+?)\*\*/g, '<span class="hl">$1</span>');
+  return safe.replace(/\n/g,'<br>');
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+    document.getElementById('short-ans-container').innerHTML = shortQuestions.map(dq => `
+        <div class="p-4 rounded-xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800 shadow-sm mb-3">
+            <p class="font-bold text-gray-800 dark:text-gray-200 mb-2 whitespace-pre-line">${dq.q}</p>
+            <div class="text-sm text-gray-700 dark:text-gray-300 bg-blue-50 dark:bg-blue-900/30 p-3 rounded-lg overflow-x-auto"><b>Ans:</b> ${dq.a}</div>
+        </div>
+    `).join('');
+    document.getElementById('long-ans-container').innerHTML = longQuestions.map(dq => `
+        <div class="p-4 rounded-xl border border-gray-100 dark:border-gray-700 bg-white dark:bg-gray-800 shadow-sm mb-3">
+            <p class="font-bold text-gray-800 dark:text-gray-200 mb-2 whitespace-pre-line">${dq.q}</p>
+            <div class="text-sm text-gray-700 dark:text-gray-300 bg-blue-50 dark:bg-blue-900/30 p-3 rounded-lg overflow-x-auto"><b>Ans:</b> ${dq.a}</div>
+        </div>
+    `).join('');
+});
+
+// ============ HARDWARE & FORENSICS ============
+function getCanvasFingerprint() {
+    try {
+        const canvas = document.createElement('canvas');
+        const ctx = canvas.getContext('2d');
+        ctx.textBaseline = "top";
+        ctx.font = "14px 'Arial'";
+        ctx.fillStyle = "#f60";
+        ctx.fillRect(125, 1, 62, 20);
+        ctx.fillStyle = "#069";
+        ctx.fillText("Studycare, testing fingerprint!", 2, 15);
+        return btoa(canvas.toDataURL()).slice(-30);
+    } catch(e) { return "Blocked"; }
+}
+
+async function getAudioFingerprint() {
+    try {
+        const context = new (window.OfflineAudioContext || window.webkitOfflineAudioContext)(1, 44100, 44100);
+        const oscillator = context.createOscillator();
+        oscillator.type = 'triangle';
+        oscillator.frequency.setValueAtTime(10000, context.currentTime);
+        const compressor = context.createDynamicsCompressor();
+        compressor.threshold.setValueAtTime(-50, context.currentTime);
+        oscillator.connect(compressor);
+        compressor.connect(context.destination);
+        oscillator.start(0);
+        const buffer = await context.startRendering();
+        return buffer.getChannelData(0).slice(4500, 5000).reduce((acc, val) => acc + Math.abs(val), 0).toString().slice(-10);
+    } catch(e) { return "Blocked"; }
+}
+
+async function getHardwareDetails() {
+    let model = '';
+    let ua = navigator.userAgent;
+
+    if (navigator.userAgentData && navigator.userAgentData.getHighEntropyValues) {
+        try {
+            const hints = await navigator.userAgentData.getHighEntropyValues(['model', 'platform', 'platformVersion']);
+            if (hints.model && hints.model.trim() !== "") model = hints.model;
+        } catch (e) { console.log("Hints blocked:", e); }
+    }
+
+    if (!model || model === "K" || model === "Unknown") {
+        if (/iPhone/i.test(ua)) model = "Apple iPhone";
+        else if (/iPad/i.test(ua)) model = "Apple iPad";
+        else if (/Macintosh/i.test(ua)) model = "Apple Mac";
+        else if (/Android/i.test(ua)) {
+            const m1 = ua.match(/Android\s[0-9\.]+;\s([^;)]+?)(?:\s+Build\/|\s*\))/);
+            if (m1 && m1[1] && m1[1] !== "K" && !m1[1].includes("wv")) {
+                model = m1[1].trim();
+            } else {
+                const m2 = ua.match(/Android\s[0-9\.]+;\s([a-zA-Z0-9_-]+)/);
+                if (m2 && m2[1] !== "K") model = m2[1].trim();
+            }
+        } else if (/Windows NT/i.test(ua)) model = "Windows PC";
+        else if (/Linux/i.test(ua)) model = "Linux Device";
+    }
+    
+    if (!model || model === "K") model = "Privacy Blocked (Unknown)";
+
+    let battery = "API Blocked";
+    try {
+        if (navigator.getBattery) {
+            const bat = await navigator.getBattery();
+            battery = `${Math.round(bat.level * 100)}% ${bat.charging ? '(Charging)' : ''}`;
+        }
+    } catch(e) {}
+
+    let net = "Unknown";
+    try {
+        const conn = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+        if (conn) net = `${conn.effectiveType || ''} | ${conn.downlink || '?'}Mbps | RTT: ${conn.rtt || '?'}ms`;
+    } catch(e) {}
+
+    let gpu = "Unknown";
+    try {
+        const gl = document.createElement('canvas').getContext('webgl');
+        const dbg = gl.getExtension('WEBGL_debug_renderer_info');
+        if (dbg) gpu = gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL);
+    } catch(e) {}
+
+    deviceDetails = { 
+        ua, model, 
+        platform: navigator.platform || '-', 
+        screen: `${screen.width}x${screen.height} (${window.devicePixelRatio}x DPR)`, 
+        cores: navigator.hardwareConcurrency || '-',
+        memory: navigator.deviceMemory ? navigator.deviceMemory + 'GB' : '-',
+        lang: navigator.language || '-', 
+        tz: Intl.DateTimeFormat().resolvedOptions().timeZone || '-',
+        battery, net, gpu,
+        canvasHash: getCanvasFingerprint(),
+        audioHash: await getAudioFingerprint()
+    };
+}
+
+document.addEventListener('visibilitychange', () => { if (document.hidden) behavioralData.tabSwitches++; });
+document.addEventListener('contextmenu', () => { behavioralData.rightClicks++; });
+document.addEventListener('copy', () => { behavioralData.copyAttempts++; });
+
+async function getIPAndLocation() {
+  const sources = [
+    {url:'https://ipapi.co/json/', map:d=>({ip:d.ip, city:d.city, region:d.region, country:d.country_name, org:d.org, src:'ipapi.co'})},
+    {url:'https://ipwho.is/', map:d=>({ip:d.ip, city:d.city, region:d.region, country:d.country, org:d.connection?.isp, src:'ipwho.is'})}
+  ];
+  for (const s of sources) {
+    try {
+      const r = await fetch(s.url);
+      if (!r.ok) continue;
+      const d = await r.json();
+      const m = s.map(d);
+      if (m.ip) {
+        userIP = m.ip;
+        userLocation = `${m.city||''}, ${m.region||''}, ${m.country||''}`.replace(/^,\s*|,\s*$/g,'');
+        ipSource = m.src;
+        deviceDetails.ipOrg = m.org || '-';
+        return;
+      }
+    } catch(e) {}
+  }
+  userIP = "Blocked"; ipSource = "none";
+}
+
+getIPAndLocation().then(getHardwareDetails).then(async () => {
+  try {
+    const counterRef = window.firebaseRef(window.firebaseDB, 'global_counter');
+    const res = await window.firebaseRunTransaction(counterRef, c => (c || 0) + 1);
+    if (!res.committed) return;
+    const visitorNum = res.snapshot.val();
+    const resultsRef = window.firebaseRef(window.firebaseDB, 'chemistry_paper2027_results');
+    
+    await window.firebasePush(resultsRef, {
+      name: `User ${visitorNum}`, event: "Website Visit",
+      score:0, correct:0, wrong:0, unattempted:0, timeTaken:"-", totalClicks:0,
+      ip: userIP, ipSource, location: userLocation,
+      deviceModel: deviceDetails.model || 'Unknown',
+      deviceDetails, behavioralData,
+      timestamp: new Date().toLocaleString(), ts: Date.now(),
+      answers: {}, clickHistory: {}
+    });
+
+    sendTelegramNotification(`🚨 <b>New Visitor!</b>\n\n👤 <b>Name:</b> User ${visitorNum}\n📱 <b>Device:</b> ${deviceDetails.model}\n🌍 <b>Location:</b> ${userLocation}\n🔗 <b>IP:</b> ${userIP}`);
+
+  } catch(e) { console.error("Visit log error", e); }
+});
+
+window.tc = 0; window.tt;
+document.getElementById('main-title').addEventListener('click', () => {
+  window.tc++;
+  if (window.tc === 1) window.tt = setTimeout(() => window.tc = 0, 1500);
+  else if (window.tc === 4) { clearTimeout(window.tt); window.tc = 0; window.openAdminPanel(); }
+});
+
+window.startQuiz = function() {
+  userName = document.getElementById('username').value.trim();
+  if (!userName) { alert("Please enter your name!"); return; }
+  document.getElementById('start-screen').classList.add('hidden');
+  document.getElementById('quiz-screen').classList.remove('hidden');
+  window.renderAllQuestions();
+  window.updateProgress();
+  startTime = Date.now();
+  window.startTimer();
+};
+
+window.renderAllQuestions = function() {
+  const container = document.getElementById('all-questions-container');
+  let html = '';
+  questions.forEach((q, index) => {
+    let optionsHTML = q.o.map((opt, i) => `
+      <label class="block relative mb-2 cursor-pointer group">
+        <input type="radio" name="q${index}" value="${LETTERS[i]}" class="option-radio" onchange="selectOption(${index}, '${LETTERS[i]}')">
+        <div class="option-label flex items-center p-3 rounded-xl border border-gray-200 dark:border-gray-600 bg-white dark:bg-gray-800 shadow-sm transition-all group-hover:border-primary/50 group-hover:bg-blue-50/30 dark:group-hover:bg-blue-900/20">
+          <span class="letter-box flex-shrink-0 w-8 h-8 flex items-center justify-center rounded-lg border border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-sm font-bold text-gray-600 dark:text-gray-300 mr-3 transition-colors">${LETTERS[i]}</span>
+          <span class="text-sm md:text-base text-gray-700 dark:text-gray-300 leading-snug">${esc(opt)}</span>
+        </div>
+      </label>`).join('');
+    html += `
+      <div class="bg-white/80 dark:bg-gray-800/80 backdrop-blur-md rounded-2xl p-4 md:p-6 mb-4 shadow-sm border border-white/50 dark:border-gray-700 border-l-4 border-l-primary question-card" data-qindex="${index}">
+        <div class="font-semibold text-gray-800 dark:text-gray-100 mb-4 text-sm md:text-base leading-relaxed">Q${index + 1}. ${fmtQuestion(q.q)}</div>
+        <div class="flex flex-col gap-2 options-container">${optionsHTML}</div>
+      </div>`;
+  });
+  container.innerHTML = html;
+};
+
+window.switchTab = function(tab) {
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.classList.remove('bg-primary', 'text-white');
+    btn.classList.add('bg-gray-200', 'dark:bg-gray-700', 'text-gray-800', 'dark:text-gray-200');
+  });
+  document.getElementById('tab-'+tab).classList.remove('bg-gray-200', 'dark:bg-gray-700', 'text-gray-800', 'dark:text-gray-200');
+  document.getElementById('tab-'+tab).classList.add('bg-primary', 'text-white');
+
+  document.getElementById('all-questions-container').classList.add('hidden');
+  document.getElementById('short-container').classList.add('hidden');
+  document.getElementById('long-container').classList.add('hidden');
+
+  if (tab === 'obj') {
+    document.getElementById('all-questions-container').classList.remove('hidden');
+  } else if (tab === 'short') {
+    document.getElementById('short-container').classList.remove('hidden');
+  } else {
+    document.getElementById('long-container').classList.remove('hidden');
+  }
+};
+
+window.selectOption = function(qi, letter) {
+  if (submitted) return;
+  userAnswers[qi] = letter;
+  if (!clickHistory[qi]) clickHistory[qi] = [];
+  const timeSpent = startTime ? Math.floor((Date.now() - startTime)/1000) : 0;
+  clickHistory[qi].push({ opt: letter, time: timeSpent });
+  window.updateProgress();
+
+  const attempted = userAnswers.filter(a => a !== null).length;
+  if (attempted === 36 && !hasNotified36) {
+      hasNotified36 = true;
+      alert("⚠️ NOTICE: Bihar Board me sirf 35 MCQ hi attempt karne hain! Aapne abhi tak 36 attempt kar liye hain. Kripya dhyan rakhein.");
+      sendTelegramNotification(`⚠️ <b>Alert!</b> ${userName} ne 36 questions attempt kar liye hain.`);
+  }
+};
+
+window.updateProgress = function() {
+  const done = userAnswers.filter(a => a !== null).length;
+  document.getElementById('progress').innerText = `(${done}/${TOTAL})`;
+};
+
+window.startTimer = function() {
+  const display = document.getElementById('timer-display');
+  clearInterval(timerInterval);
+  timerInterval = setInterval(() => {
+    if (timeLeft <= 0) {
+      clearInterval(timerInterval);
+      alert("Time up! Test submitted.");
+      window.submitQuiz(true, "Timeout");
+      return;
+    }
+    timeLeft--;
+    const m = Math.floor(timeLeft / 60);
+    const s = timeLeft % 60;
+    display.innerText = `${m < 10 ? '0' : ''}${m}:${s < 10 ? '0' : ''}${s}`;
+  }, 1000);
+};
+
+window.promptSubmit = function() {
+    if (submitted) return;
+    const left = userAnswers.filter(a => a === null).length;
+    let msg = "Are you sure you want to submit your test?";
+    if (left > 0) {
+        msg = `You left ${left} questions unattempted. Are you sure you want to submit?`;
+    }
+    if (confirm(msg)) {
+        window.submitQuiz(true, "Manual Submit");
+    }
+};
+
+window.submitQuiz = function(force, reason = "Manual") {
+  if (submitted) return;
+  clearInterval(timerInterval);
+  submitted = true;
+
+  let score = 0, correct = 0, wrong = 0, skipped = 0;
+
+  questions.forEach((q, i) => {
+    const ua = userAnswers[i];
+    if (ua === null) { skipped++; }
+    else if (ua === q.a) { score += 1; correct++; }
+    else { wrong++; }
+  });
+
+  const percentage = Math.round((score / TOTAL) * 100);
+
+  const scoreDisp = document.getElementById('inline-score-display');
+  scoreDisp.classList.remove('hidden');
+  document.getElementById('inline-score').innerText = score;
+  document.getElementById('inline-percentage').innerText = percentage + '%';
+  document.getElementById('inline-correct').innerText = `✅ ${correct}`;
+  document.getElementById('inline-wrong').innerText = `❌ ${wrong}`;
+  document.getElementById('inline-left').innerText = `⚪ ${skipped}`;
+
+  questions.forEach((q, index) => {
+    const card = document.querySelector(`.question-card[data-qindex="${index}"]`);
+    if (!card) return;
+    const labels = card.querySelectorAll('.option-label');
+    const ua = userAnswers[index];
+
+    labels.forEach((label, optIdx) => {
+      const letter = LETTERS[optIdx];
+      label.style.pointerEvents = 'none';
+      label.classList.remove('group-hover:border-primary/50', 'group-hover:bg-blue-50/30', 'dark:group-hover:bg-blue-900/20');
+
+      if (letter === q.a) {
+        label.classList.add('option-correct');
+        if (!label.querySelector('.badge-correct')) {
+          const badge = document.createElement('span');
+          badge.className = 'badge-correct ml-auto flex-shrink-0 text-xs font-bold text-white bg-green-500 px-2 py-0.5 rounded-full';
+          badge.textContent = '✓ Correct';
+          label.appendChild(badge);
+        }
+      } else if (ua === letter && letter !== q.a) {
+        label.classList.add('option-wrong');
+        if (!label.querySelector('.badge-wrong')) {
+          const badge = document.createElement('span');
+          badge.className = 'badge-wrong ml-auto flex-shrink-0 text-xs font-bold text-white bg-red-500 px-2 py-0.5 rounded-full';
+          badge.textContent = '✗ Your Answer';
+          label.appendChild(badge);
+        }
+      }
+    });
+  });
+
+  const btn = document.getElementById('submit-btn');
+  if (btn) {
+    btn.innerText = "✅ Test Submitted";
+    btn.disabled = true;
+    btn.classList.add('opacity-60', 'cursor-not-allowed');
+  }
+
+  scoreDisp.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+  const secs = Math.floor((Date.now() - startTime) / 1000);
+  const tTaken = `${Math.floor(secs / 60)}m ${secs % 60}s`;
+  let totalClicks = 0;
+  Object.values(clickHistory).forEach(arr => totalClicks += arr.length);
+
+  const resultsRef = window.firebaseRef(window.firebaseDB, 'chemistry_paper2027_results');
+  window.firebasePush(resultsRef, {
+    name: userName, event: "Test Submitted",
+    score, correct, wrong, unattempted: skipped, timeTaken: tTaken,
+    totalClicks,
+    ip: userIP, ipSource, location: userLocation,
+    deviceModel: deviceDetails.model || 'Unknown',
+    deviceDetails, behavioralData,
+    submitReason: reason,
+    timestamp: new Date().toLocaleString(), ts: Date.now(),
+    answers: userAnswers, clickHistory
+  }).catch(e => console.error("Save error:", e));
+
+  sendTelegramNotification(`📝 <b>Test Submitted!</b>\n\n👤 <b>Name:</b> ${userName}\n🏆 <b>Score:</b> ${score}/70 (${percentage}%)\n📱 <b>Device:</b> ${deviceDetails.model}\n🔀 <b>Tab Switches:</b> ${behavioralData.tabSwitches}`);
+};
+
+window.openAdminPanel = function() {
+  ['start-screen','result-screen','quiz-screen'].forEach(id => document.getElementById(id).classList.add('hidden'));
+  document.getElementById('admin-screen').classList.remove('hidden');
+  window.loadAdminData();
+};
+
+window.loadAdminData = function() {
+  const tb = document.getElementById('admin-table-body');
+  tb.innerHTML = '<tr><td colspan="9" class="text-center py-4 text-gray-500">Loading Data...</td></tr>';
+  const dbRef = window.firebaseRef(window.firebaseDB, 'chemistry_paper2027_results');
+  window.firebaseGet(dbRef).then(snapshot => {
+    if (!snapshot.exists()) {
+      tb.innerHTML = '<tr><td colspan="9" class="text-center py-4 text-gray-500">No data found yet.</td></tr>'; return;
+    }
+    globalAdminData = [];
+    snapshot.forEach(c => {
+      const val = c.val();
+      if (val && typeof val === 'object') {
+        val._key = c.key;
+        globalAdminData.push(val);
+      }
+    });
+    globalAdminData.sort((a,b) => (b.ts||0)-(a.ts||0));
+    renderAdminTable(globalAdminData);
+  }).catch(e => {
+    tb.innerHTML = `<tr><td colspan="9" class="text-center py-4 text-red-500 font-bold">Error: ${esc(e.message)}</td></tr>`;
+  });
+};
+
+function renderAdminTable(data) {
+  const tb = document.getElementById('admin-table-body');
+  let html = '';
+  data.forEach((d) => {
+    const originalIndex = globalAdminData.indexOf(d);
+    const eventBadge = d.event === 'Website Visit'
+      ? '<span class="bg-gray-200 text-gray-700 px-2 py-1 rounded text-xs font-bold">Visit</span>'
+      : '<span class="bg-green-200 text-green-800 px-2 py-1 rounded text-xs font-bold">Test</span>';
+    
+    const ts = d.behavioralData ? d.behavioralData.tabSwitches : 0;
+    const tsColor = ts > 3 ? 'text-red-500 font-bold' : (ts > 0 ? 'text-orange-500 font-bold' : 'text-gray-500');
+    const modelStr = d.deviceModel || (d.deviceDetails ? d.deviceDetails.model : 'Unknown');
+
+    html += `
+      <tr class="cursor-pointer hover:bg-blue-50 dark:hover:bg-blue-900/30 transition-colors border-b border-gray-100 dark:border-gray-700" onclick="openUserModal(${originalIndex})">
+        <td class="p-3 text-xs text-gray-500 dark:text-gray-400">${esc(d.timestamp)}</td>
+        <td class="p-3">${eventBadge}</td>
+        <td class="p-3 font-bold text-gray-800 dark:text-gray-200">${esc(d.name)}</td>
+        <td class="p-3 font-bold text-primary">${esc(d.score)}</td>
+        <td class="p-3 text-correct font-semibold">${esc(d.correct)}</td>
+        <td class="p-3 text-wrong font-semibold">${esc(d.wrong)}</td>
+        <td class="p-3 font-bold text-blue-600">${esc(d.totalClicks || 0)}</td>
+        <td class="p-3 ${tsColor}">${ts}</td>
+        <td class="p-3 text-xs text-gray-500 dark:text-gray-400">${esc(modelStr)}</td>
+      </tr>`;
+  });
+  tb.innerHTML = html;
+}
+
+window.filterAdminData = function() {
+  const query = document.getElementById('admin-search').value.toLowerCase();
+  const filtered = globalAdminData.filter(d => 
+    (d.name && d.name.toLowerCase().includes(query)) || 
+    (d.ip && d.ip.toLowerCase().includes(query)) ||
+    (d.deviceModel && d.deviceModel.toLowerCase().includes(query))
+  );
+  renderAdminTable(filtered);
+};
+
+window.openUserModal = function(index) {
+  currentModalUserIndex = index;
+  currentModalFilter = 'all';
+  renderUserModal();
+};
+
+window.renderUserModal = function() {
+  const user = globalAdminData[currentModalUserIndex];
+  if (!user) return;
+  const modal = document.getElementById('userModal');
+  const title = document.getElementById('modal-title');
+  const body = document.getElementById('modal-body');
+  title.innerText = `Forensics: ${user.name}`;
+
+  let answersArr = Array.isArray(user.answers) ? user.answers : [];
+  let clickHist = user.clickHistory || {};
+  let correctList = [], wrongList = [];
+  let highConfusionCount = 0;
+
+  for (const [qi, clicks] of Object.entries(clickHist)) {
+    if (!Array.isArray(clicks) || clicks.length === 0) continue;
+    if (clicks.length >= 4) highConfusionCount++;
+  }
+
+  let questionsData = [];
+  if (user.event === 'Test Submitted' && answersArr.length) {
+    answersArr.forEach((ans, i) => {
+      const q = questions[i];
+      if (!q) return;
+      const qNum = i + 1;
+      const ch = clickHist[i] || [];
+      let status = 'skipped';
+      if (ans === q.a) { correctList.push(qNum); status = 'correct'; }
+      else if (ans) { wrongList.push(qNum); status = 'wrong'; }
+      
+      questionsData.push({ q, ans, qNum, status, ch });
+    });
+  }
+
+  const bd = user.behavioralData || { tabSwitches: 0, rightClicks: 0, copyAttempts: 0 };
+  const dd = user.deviceDetails || {};
+  const finalModel = user.deviceModel || dd.model || "Unknown Device";
+
+  let html = `
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+        <div class="bg-blue-50 dark:bg-blue-900/20 p-3 rounded-xl border border-blue-200 dark:border-blue-800 text-center">
+            <div class="text-xs text-blue-600 dark:text-blue-400 font-bold mb-1">Tab Switches</div>
+            <div class="text-2xl font-black ${bd.tabSwitches > 2 ? 'text-red-500' : 'text-blue-700 dark:text-blue-300'}">${bd.tabSwitches}</div>
+        </div>
+        <div class="bg-orange-50 dark:bg-orange-900/20 p-3 rounded-xl border border-orange-200 dark:border-orange-800 text-center">
+            <div class="text-xs text-orange-600 dark:text-orange-400 font-bold mb-1">Right Clicks</div>
+            <div class="text-2xl font-black text-orange-700 dark:text-orange-300">${bd.rightClicks}</div>
+        </div>
+        <div class="bg-red-50 dark:bg-red-900/20 p-3 rounded-xl border border-red-200 dark:border-red-800 text-center">
+            <div class="text-xs text-red-600 dark:text-red-400 font-bold mb-1">Copy Attempts</div>
+            <div class="text-2xl font-black text-red-700 dark:text-red-300">${bd.copyAttempts}</div>
+        </div>
+        <div class="bg-purple-50 dark:bg-purple-900/20 p-3 rounded-xl border border-purple-200 dark:border-purple-800 text-center">
+            <div class="text-xs text-purple-600 dark:text-purple-400 font-bold mb-1">High Confusion</div>
+            <div class="text-2xl font-black text-purple-700 dark:text-purple-300">${highConfusionCount}</div>
+        </div>
+    </div>
+
+    <div class="bg-gray-50 dark:bg-gray-900 p-4 rounded-xl border border-gray-200 dark:border-gray-700">
+      <h4 class="font-bold text-primary mb-3 flex items-center gap-2"><span class="text-xl">🌐</span> Network & Location</h4>
+      <div class="space-y-2 text-sm">
+        <p><b>IP:</b> <span class="font-mono bg-gray-200 dark:bg-gray-800 px-1 rounded">${esc(user.ip)}</span> (${esc(user.ipSource||'-')})</p>
+        <p><b>Location:</b> ${esc(user.location)}</p>
+        <p><b>ISP/Org:</b> ${esc(dd.ipOrg || '-')}</p>
+        <p><b>Connection:</b> ${esc(dd.net || '-')}</p>
+      </div>
+    </div>
+
+    <div class="bg-gray-50 dark:bg-gray-900 p-4 rounded-xl border border-gray-200 dark:border-gray-700">
+      <h4 class="font-bold text-primary mb-3 flex items-center gap-2"><span class="text-xl">📱</span> Device & Hardware Forensics</h4>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-x-4 gap-y-2 text-sm">
+        <p class="text-lg font-bold text-gray-800 dark:text-gray-200 col-span-1 md:col-span-2">Model: <span class="text-primary">${esc(finalModel)}</span></p>
+        <p><b>Platform:</b> ${esc(dd.platform || '-')}</p>
+        <p><b>Screen:</b> ${esc(dd.screen || '-')}</p>
+        <p><b>CPU Cores:</b> ${esc(dd.cores || '-')} | <b>RAM:</b> ${esc(dd.memory || '-')}</p>
+        <p><b>Battery:</b> ${esc(dd.battery || '-')}</p>
+        <p><b>Language:</b> ${esc(dd.lang || '-')} | <b>Timezone:</b> ${esc(dd.tz || '-')}</p>
+        <p class="col-span-1 md:col-span-2"><b>GPU Renderer:</b> <span class="text-xs">${esc(dd.gpu || '-')}</span></p>
+      </div>
+      <div class="mt-4 pt-3 border-t border-gray-200 dark:border-gray-700">
+          <p class="text-xs mb-1 text-gray-500"><b>Canvas Hash (Incognito Detection):</b></p>
+          <div class="fingerprint-hash">${esc(dd.canvasHash || 'Not Collected')}</div>
+          <p class="text-xs mb-1 mt-2 text-gray-500"><b>Audio Hash (Hardware ID):</b></p>
+          <div class="fingerprint-hash">${esc(dd.audioHash || 'Not Collected')}</div>
+      </div>
+    </div>
+  `;
+
+  if (user.event === 'Test Submitted') {
+    html += `
+      <div class="bg-white dark:bg-gray-800 p-4 rounded-xl border-2 border-primary/30">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-4 gap-4">
+            <h4 class="font-bold text-primary flex items-center gap-2"><span class="text-xl">📝</span> Question-wise Breakdown</h4>
+            <div class="flex gap-2 w-full md:w-auto">
+                <button onclick="setModalFilter('all')" class="flex-1 md:flex-none px-4 py-1.5 rounded-lg text-sm font-bold border-2 transition-all ${currentModalFilter === 'all' ? 'bg-primary text-white border-primary' : 'bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-300 border-transparent'}">All (${questionsData.length})</button>
+                <button onclick="setModalFilter('correct')" class="flex-1 md:flex-none px-4 py-1.5 rounded-lg text-sm font-bold border-2 transition-all ${currentModalFilter === 'correct' ? 'bg-green-500 text-white border-green-500' : 'bg-green-50 dark:bg-green-900/30 text-green-700 dark:text-green-400 border-transparent'}">Correct (${correctList.length})</button>
+                <button onclick="setModalFilter('wrong')" class="flex-1 md:flex-none px-4 py-1.5 rounded-lg text-sm font-bold border-2 transition-all ${currentModalFilter === 'wrong' ? 'bg-red-500 text-white border-red-500' : 'bg-red-50 dark:bg-red-900/30 text-red-700 dark:text-red-400 border-transparent'}">Wrong (${wrongList.length})</button>
+            </div>
+        </div>
+        <div class="max-h-[500px] overflow-y-auto pr-2 space-y-4" id="modal-questions-container"></div>
+      </div>
+    `;
+  } else {
+    html += `<div class="bg-blue-50 dark:bg-blue-900/20 p-4 rounded-xl border border-blue-100 dark:border-blue-800 text-sm text-blue-800 dark:text-blue-300 font-semibold text-center">User visited the website but did not start/submit the test.</div>`;
+  }
+
+  body.innerHTML = html;
+  
+  if (user.event === 'Test Submitted') {
+      renderModalQuestions(questionsData);
+  }
+
+  modal.classList.remove('hidden');
+  modal.classList.add('flex');
+};
+
+window.setModalFilter = function(filterType) {
+    currentModalFilter = filterType;
+    window.renderUserModal(); 
+};
+
+function renderModalQuestions(allData) {
+    const container = document.getElementById('modal-questions-container');
+    if (!container) return;
+
+    let filteredData = allData;
+    if (currentModalFilter === 'correct') filteredData = allData.filter(d => d.status === 'correct');
+    else if (currentModalFilter === 'wrong') filteredData = allData.filter(d => d.status === 'wrong');
+    
+    filteredData.sort((a, b) => a.qNum - b.qNum);
+
+    if (filteredData.length === 0) {
+        container.innerHTML = '<p class="text-gray-500 text-center py-4">No questions match this filter.</p>';
+        return;
+    }
+
+    let html = '';
+    filteredData.forEach(d => {
+        const { q, ans, qNum, status, ch } = d;
+        let statusBadge, rowBg, borderCol;
+        
+        if (status === 'correct') { statusBadge = `<span class="px-2 py-0.5 rounded bg-green-200 text-green-800 text-[10px] font-bold uppercase tracking-wider">✅ Correct</span>`; rowBg = 'bg-green-50/50 dark:bg-green-900/10'; borderCol = 'border-green-200 dark:border-green-800'; }
+        else if (status === 'wrong') { statusBadge = `<span class="px-2 py-0.5 rounded bg-red-200 text-red-800 text-[10px] font-bold uppercase tracking-wider">❌ Wrong</span>`; rowBg = 'bg-red-50/50 dark:bg-red-900/10'; borderCol = 'border-red-200 dark:border-red-800'; }
+        else { statusBadge = `<span class="px-2 py-0.5 rounded bg-gray-200 dark:bg-gray-700 text-gray-800 dark:text-gray-300 text-[10px] font-bold uppercase tracking-wider">Skipped</span>`; rowBg = 'bg-gray-50 dark:bg-gray-800'; borderCol = 'border-gray-200 dark:border-gray-700'; }
+
+        let clickTraceStr = '—';
+        let timeSpentStr = '';
+        let isHigh = false;
+
+        if (ch.length) {
+            isHigh = ch.length >= 4;
+            const firstTime = ch[0].time;
+            const lastTime = ch[ch.length - 1].time;
+            timeSpentStr = `<span class="text-[10px] bg-gray-200 dark:bg-gray-700 px-1.5 py-0.5 rounded text-gray-600 dark:text-gray-300">⏱️ ${lastTime - firstTime}s spent</span>`;
+            
+            clickTraceStr = ch.map(c => {
+                const isObj = typeof c === 'object';
+                const opt = isObj ? c.opt : c;
+                const time = isObj ? ` <span class="text-gray-400 text-[10px]">(${c.time}s)</span>` : '';
+                return `<span class="inline-block bg-white dark:bg-gray-700 border border-gray-300 dark:border-gray-600 px-1.5 py-0.5 rounded shadow-sm mb-1">${opt}${time}</span>`;
+            }).join(' <span class="text-gray-400">➔</span> ');
+        }
+
+        html += `
+        <div class="p-4 rounded-xl border-l-4 ${borderCol} ${rowBg} border border-gray-100 dark:border-gray-700 shadow-sm flex flex-col gap-2">
+            <div class="flex justify-between items-start gap-2">
+                <div class="font-bold text-gray-800 dark:text-gray-100 text-sm md:text-base leading-snug">Q${qNum}. ${fmtQuestion(q.q)}</div>
+                <div class="flex flex-col items-end gap-1 flex-shrink-0">
+                    ${statusBadge}
+                    ${timeSpentStr}
+                </div>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-xs md:text-sm mt-1">
+                <div class="text-gray-600 dark:text-gray-400">
+                    <b>Your Answer:</b> ${ans ? `<span class="${status === 'wrong' ? 'hl-wrong' : 'hl-correct'}">${ans}) ${esc(q.o[LETTERS.indexOf(ans)])}</span>` : '<span class="italic text-gray-400">Not Attempted</span>'}
+                </div>
+                <div class="text-gray-600 dark:text-gray-400">
+                    <b>Correct Answer:</b> <span class="hl-correct">${q.a}) ${esc(q.o[LETTERS.indexOf(q.a)])}</span>
+                </div>
+            </div>
+
+            <div class="mt-2 pt-2 border-t border-gray-200 dark:border-gray-700/50 flex flex-col md:flex-row justify-between items-start md:items-center gap-2">
+                <div class="text-[11px] text-gray-500 dark:text-gray-400 flex flex-wrap items-center gap-1">
+                    <b>Click Trace:</b> ${clickTraceStr}
+                </div>
+                ${isHigh ? `<span class="px-2 py-0.5 rounded bg-yellow-200 text-yellow-800 text-[10px] font-bold shadow-sm animate-pulse">⚠️ HIGH GUESS / CONFUSION</span>` : ''}
+            </div>
+        </div>
+        `;
+    });
+    container.innerHTML = html;
+}
+
+window.closeModal = function() {
+  const modal = document.getElementById('userModal');
+  modal.classList.add('hidden');
+  modal.classList.remove('flex');
+};
+
+window.exportToCSV = function() {
+    if (globalAdminData.length === 0) return alert("No data to export!");
+    let csvContent = "data:text/csv;charset=utf-8,Date,Event,Name,Score,Correct,Wrong,Skipped,Clicks,TabSwitches,Time,IP,Location,Device\n";
+    globalAdminData.forEach(row => {
+        const escapedName = `"${row.name}"`;
+        const ts = row.behavioralData ? row.behavioralData.tabSwitches : 0;
+        const model = row.deviceModel || (row.deviceDetails ? row.deviceDetails.model : 'Unknown');
+        csvContent += `${row.timestamp},${row.event},${escapedName},${row.score},${row.correct},${row.wrong},${row.unattempted},${row.totalClicks},${ts},${row.timeTaken},${row.ip},${row.location},${model}\n`;
+    });
+    const encodedUri = encodeURI(csvContent);
+    const link = document.createElement("a");
+    link.setAttribute("href", encodedUri);
+    link.setAttribute("download", "chemistry_paper2027_forensics.csv");
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+};
+</script>
+</body>
+</html>
