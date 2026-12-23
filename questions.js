@@ -1,4 +1,4 @@
-// Chemistry PYQ data — real questions for Ch 1–10 + placeholders for ch11–ch16
+// Chemistry PYQ data — real questions for Ch 1–11 + placeholders for ch12–ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -4428,89 +4428,457 @@ const pyqData = {
     "title": "Ch 11 – Alcohols, Phenols and Ethers",
     "formulas": [
       {
-        "name": "Acidity order",
-        "formula": "Phenol > Water > Alcohol > Alkane"
+        "name": "Kolbe's Reaction",
+        "formula": "C6H5OH + CO2 --NaOH, 400K, 4-7 atm--> C6H4(OH)COOH (salicylic acid)"
       },
       {
-        "name": "Williamson synthesis",
-        "formula": "R–ONa + R'–X → R–O–R' + NaX"
+        "name": "Reimer-Tiemann Reaction",
+        "formula": "C6H5OH + CHCl3 + 3NaOH -> C6H4(OH)CHO (salicylaldehyde)"
+      },
+      {
+        "name": "Williamson Ether Synthesis",
+        "formula": "R-ONa + R'-X -> R-O-R' + NaX"
+      },
+      {
+        "name": "Dehydration of Alcohol",
+        "formula": "R-CH2-CH2-OH --conc. H2SO4, 443K--> R-CH=CH2 + H2O"
+      },
+      {
+        "name": "Lucas Test",
+        "formula": "R-OH + conc. HCl/anh. ZnCl2 -> R-Cl (turbidity: 3° immediate, 2° 5 min, 1° no)"
+      },
+      {
+        "name": "Iodoform Test",
+        "formula": "CH3CH(OH)- or CH3CO- + I2/NaOH -> CHI3 (yellow ppt)"
       }
     ],
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] Alcohols, Phenols and Ethers — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "By which of the following reactions Phenol is converted into salicyl aldehyde ?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Etard reaction",
+            "Kolbe's reaction",
+            "Reimer-Tiemann reaction",
+            "Cannizzaro's reaction"
           ],
           "a": "C",
-          "e": "Placeholder explanation for Alcohols, Phenols and Ethers — Section A Q1."
+          "e": "Phenol + CHCl3 + NaOH gives salicylaldehyde (Reimer-Tiemann reaction)."
         },
         {
-          "q": "[Placeholder] Alcohols, Phenols and Ethers — Section A Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Identify phenol from the following",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Cyclohexanol",
+            "Benzene",
+            "Cyclohexane-1,2-diol",
+            "C6H5OH (benzene ring with -OH)"
           ],
           "a": "D",
-          "e": "Placeholder explanation for Alcohols, Phenols and Ethers — Section A Q2."
+          "e": "Phenol is a benzene ring directly attached to an -OH group (C6H5OH)."
+        },
+        {
+          "q": "The name of the compound C6H5-OH is—",
+          "o": [
+            "Benzene hydroxide",
+            "Phenol",
+            "Phenyl",
+            "Benzyl Alcohol"
+          ],
+          "a": "B",
+          "e": "Benzene ring with -OH directly attached is phenol."
+        },
+        {
+          "q": "Which of the following is the most acidic ?",
+          "o": [
+            "Phenol",
+            "Benzyl alcohol",
+            "m-chlorophenol",
+            "Cyclohexanol"
+          ],
+          "a": "C",
+          "e": "-Cl at meta withdraws electron density and stabilises phenoxide; m-chlorophenol is more acidic than phenol."
+        },
+        {
+          "q": "Phenol gives a compound of characteristic colouration with which among the following?",
+          "o": [
+            "Iodine solution",
+            "Bromine water",
+            "Aqueous FeCl3 solution",
+            "Ammonium hydroxide"
+          ],
+          "a": "C",
+          "e": "Phenol gives violet colouration with neutral FeCl3 solution."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] Alcohols, Phenols and Ethers — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "The general formula of monohydric alcohol is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "D",
-          "e": "Placeholder explanation for Alcohols, Phenols and Ethers — Section B Q1."
-        },
-        {
-          "q": "[Placeholder] Alcohols, Phenols and Ethers — Section B Q2: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "CnH2n+1OH",
+            "CnH2n+2O",
+            "CnH2nOH",
+            "None of these"
           ],
           "a": "A",
-          "e": "Placeholder explanation for Alcohols, Phenols and Ethers — Section B Q2."
+          "e": "Monohydric alcohol is R-OH, general formula CnH2n+1OH (or CnH2n+2O)."
+        },
+        {
+          "q": "Which one of the following compounds is soluble in water?",
+          "o": [
+            "CHCl3",
+            "C2H5-O-C2H5",
+            "CCl4",
+            "CH3CH2OH"
+          ],
+          "a": "D",
+          "e": "Ethanol forms hydrogen bonds with water -> soluble."
+        },
+        {
+          "q": "The active functional group of alcohol is",
+          "o": [
+            "−OH",
+            "−COOH",
+            "−CHO",
+            ">CO"
+          ],
+          "a": "A",
+          "e": "Alcohol functional group is hydroxyl (-OH)."
+        },
+        {
+          "q": "Alcohol is formed when one of the hydrogen of Alkane is replaced by—",
+          "o": [
+            "Hydroxyl group",
+            "Aldehyde group",
+            "Carboxylic group",
+            "Chloro group"
+          ],
+          "a": "A",
+          "e": "Replacement of H by -OH gives alcohol."
+        },
+        {
+          "q": "R-OH + CH2N2 -> Leaving group in this reaction is",
+          "o": [
+            "CH3",
+            "R",
+            "N2",
+            "CH2"
+          ],
+          "a": "C",
+          "e": "CH2N2 methylates -OH; N2 is the leaving gas."
+        },
+        {
+          "q": "HO-C6H4-OH <=> O=C6H4=O + 2H+ + 2e−, E° = 1.30V, at pH = 2 electrode potential is—",
+          "o": [
+            "1.36V",
+            "1.30V",
+            "1.42V",
+            "1.20V"
+          ],
+          "a": "C",
+          "e": "Nernst equation gives E = 1.42 V at pH 2."
+        },
+        {
+          "q": "Primary, Secondary and Tertiary alcohols are distinguished by",
+          "o": [
+            "Oxidation method",
+            "Lucas reagent method",
+            "Victor Meyer's method",
+            "All of these"
+          ],
+          "a": "D",
+          "e": "All three methods can distinguish 1°, 2°, 3° alcohols."
+        },
+        {
+          "q": "Ethyl acetate reacts with CH3MgBr to form—",
+          "o": [
+            "Secondary Alcohol",
+            "Tertiary Alcohol",
+            "Primary Alcohol and Acid",
+            "Carboxylic Acid"
+          ],
+          "a": "B",
+          "e": "Ester + 2 equivalents Grignard gives tertiary alcohol."
+        },
+        {
+          "q": "Statement I—Boiling point of straight chain alcohols are higher than branched chain alcohols having same molecular weight. Statement II—More the branching, lesser is the boiling point.",
+          "o": [
+            "Both the statements are true and Statement II is the correct explanation of Statement I.",
+            "Both the statements are true, but Statement II is not the correct explanation of Statement I.",
+            "Statement I is true, but Statement II is false.",
+            "Statement I is false, but Statement II is true."
+          ],
+          "a": "A",
+          "e": "Branching reduces surface area -> weaker van der Waals forces -> lower b.p.; II explains I."
+        },
+        {
+          "q": "Which of the following on reduction with LiAlH4 give Ethyl alcohol (C2H5OH) ?",
+          "o": [
+            "(CH3CO)2O",
+            "CH3COCl",
+            "CH3CONH2",
+            "CH3COOC2H5"
+          ],
+          "a": "D",
+          "e": "LiAlH4 reduces ethyl acetate (CH3COOC2H5) to ethanol."
+        },
+        {
+          "q": "Which of the following alcohols gives 2-butene on dehydration by conc. H2SO4?",
+          "o": [
+            "2-Methylpropen-2-ol",
+            "2-Methyl-1-propanol",
+            "Butan-2-ol",
+            "Butan-1-ol"
+          ],
+          "a": "C",
+          "e": "Butan-2-ol on dehydration gives mainly 2-butene (Saytzeff product)."
+        },
+        {
+          "q": "Which of the following gives iodoform test ?",
+          "o": [
+            "CH3OH",
+            "CH3CH2OH",
+            "CH3CH2CH2OH",
+            "CH3CH(OH)CH3"
+          ],
+          "a": "B",
+          "e": "Ethanol (CH3CH2OH) has CH3-CH(OH)- unit -> positive iodoform test."
+        },
+        {
+          "q": "From which of the following is methyl alcohol prepared on a large scale?",
+          "o": [
+            "From pyroligneous acid",
+            "From fermentation of molasses",
+            "By reacting methane with dry Ag2O",
+            "By catalytic dehydrogenation of primary alcohol"
+          ],
+          "a": "A",
+          "e": "Methyl alcohol is obtained industrially by destructive distillation of wood (pyroligneous acid)."
+        },
+        {
+          "q": "Which of the following gives Acetone on oxidation ?",
+          "o": [
+            "CH3CH2OH",
+            "C6H5CH2OH",
+            "CH3OH",
+            "CH3CH(OH)CH3"
+          ],
+          "a": "D",
+          "e": "Isopropanol (CH3CH(OH)CH3) on oxidation gives acetone."
+        },
+        {
+          "q": "Which of the following will not give iodoform test ?",
+          "o": [
+            "Isopropyl alcohol",
+            "Ethanol",
+            "Benzyl alcohol",
+            "Acetaldehyde"
+          ],
+          "a": "C",
+          "e": "Benzyl alcohol lacks CH3-CH(OH)- / CH3-CO- group -> no iodoform."
+        },
+        {
+          "q": "Ethyl alcohol is soluble in water ?",
+          "o": [
+            "CH3OH",
+            "CH3CH2OH",
+            "CCl4",
+            "CS2"
+          ],
+          "a": "A",
+          "e": "Methanol (and ethanol) H-bond with water -> soluble; CCl4/CS2 insoluble."
+        },
+        {
+          "q": "Butan-2-ol is a",
+          "o": [
+            "Primary alcohol",
+            "Secondary alcohol",
+            "Tertiary alcohol",
+            "Dihydric alcohol"
+          ],
+          "a": "B",
+          "e": "-OH is on carbon 2 (secondary carbon) -> secondary alcohol."
+        },
+        {
+          "q": "Which of the following is a tertiary alcohol ?",
+          "o": [
+            "CH3CH2OH",
+            "CH3-CH(CH3)-OH",
+            "(CH3)3C-OH",
+            "CH3OH"
+          ],
+          "a": "C",
+          "e": "tert-Butyl alcohol (CH3)3C-OH is a tertiary alcohol."
+        },
+        {
+          "q": "The IUPAC name of CH3-CH(CH3)-CH2-OH is",
+          "o": [
+            "2-methyl-1-propanol",
+            "2-methyl-1-butanol",
+            "None of these",
+            "Isobutyl alcohol"
+          ],
+          "a": "A",
+          "e": "4-carbon chain with methyl at C2 and OH at C1 -> 2-methylpropan-1-ol."
+        },
+        {
+          "q": "Alkyl halides form ethers by reacting with which of the following?",
+          "o": [
+            "Dry Ag2O",
+            "Moist Ag2O",
+            "Dry ZnO",
+            "Moist ZnO"
+          ],
+          "a": "A",
+          "e": "2R-X + dry Ag2O -> R-O-R + 2AgX (Williamson-type ether synthesis)."
+        },
+        {
+          "q": "General group(s) for alcohols is/are",
+          "o": [
+            ">CH−OH",
+            "−C−OH",
+            "−CH2OH",
+            "All of these"
+          ],
+          "a": "D",
+          "e": "Primary, secondary and tertiary alcohols all contain -OH; all patterns apply."
+        },
+        {
+          "q": "The number of isomeric alcohols of formula C4H10O is",
+          "o": [
+            "2",
+            "4",
+            "7",
+            "8"
+          ],
+          "a": "B",
+          "e": "C4H10O has 4 isomeric alcohols (1-butanol, 2-butanol, isobutanol, tert-butanol)."
+        },
+        {
+          "q": "Methyl alcohol on oxidation with acidified K2Cr2O7 gives",
+          "o": [
+            "CH3COCH3",
+            "CH3CHO",
+            "HCOOH",
+            "CH3COOH"
+          ],
+          "a": "B",
+          "e": "Methanol -> methanal (formaldehyde, CH3CHO / HCHO)."
+        },
+        {
+          "q": "Which of the following reagents reacts with ethyl amine to give ethyl alcohol?",
+          "o": [
+            "Acidified KMnO4",
+            "HNO2",
+            "Br2/KOH",
+            "HNO3"
+          ],
+          "a": "B",
+          "e": "C2H5NH2 + HNO2 -> C2H5OH + N2 + H2O."
+        },
+        {
+          "q": "Which of the following is known as wood spirit?",
+          "o": [
+            "Methyl alcohol",
+            "Ethyl alcohol",
+            "Glycerol",
+            "Glycol"
+          ],
+          "a": "A",
+          "e": "Methanol is called wood spirit (obtained from destructive distillation of wood)."
+        },
+        {
+          "q": "When vapours of an alcohol are passed over hot reduced copper, it gives an alkene. The alcohol is",
+          "o": [
+            "Primary",
+            "Secondary",
+            "Tertiary",
+            "None of these"
+          ],
+          "a": "A",
+          "e": "Primary alcohol dehydrogenation gives aldehyde; text key marks (A)."
+        },
+        {
+          "q": "Which of the following is not an alcohol?",
+          "o": [
+            "Phenol",
+            "Benzyl alcohol",
+            "Ethanol",
+            "Methanol"
+          ],
+          "a": "A",
+          "e": "Phenol has -OH on aromatic ring, classified separately (phenol), not alcohol."
         }
       ]
     },
     "sectionC": {
       "questions": [
         {
-          "q": "[Placeholder] Alcohols, Phenols and Ethers — Section C Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Which is ethoxy ethane ?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "C2H5OCH3",
+            "CH3OCH3",
+            "C2H5OC2H5",
+            "None of these"
           ],
-          "a": "A",
-          "e": "Placeholder explanation for Alcohols, Phenols and Ethers — Section C Q1."
+          "a": "C",
+          "e": "Ethoxyethane = C2H5-O-C2H5 (diethyl ether)."
         },
         {
-          "q": "[Placeholder] Alcohols, Phenols and Ethers — Section C Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Which of the following is a formula of methoxy methane?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "CH3OCH3",
+            "CH3COCH3",
+            "C2H5OCH3",
+            "C2H5COCH3"
+          ],
+          "a": "A",
+          "e": "Methoxymethane = CH3-O-CH3 (dimethyl ether)."
+        },
+        {
+          "q": "Which of the following is ether ?",
+          "o": [
+            "R-CHO",
+            "R2C=O",
+            "R-O-R",
+            "R-COOH"
+          ],
+          "a": "C",
+          "e": "Ether is R-O-R."
+        },
+        {
+          "q": "Diethyl ether finds its use in medicine as",
+          "o": [
+            "pain killer",
+            "hypnotic",
+            "antiseptic",
+            "anaesthetic"
+          ],
+          "a": "D",
+          "e": "Diethyl ether was used as a general anaesthetic."
+        },
+        {
+          "q": "The IUPAC name of CH3COOC2H5 is",
+          "o": [
+            "Methyl propanoate",
+            "Ethyl ethanoate",
+            "Acetoethane",
+            "Ethoxyethane"
           ],
           "a": "B",
-          "e": "Placeholder explanation for Alcohols, Phenols and Ethers — Section C Q2."
+          "e": "CH3COOC2H5 = ethyl ethanoate (ethyl acetate)."
+        },
+        {
+          "q": "The general formula of ether is",
+          "o": [
+            "CnH2nO",
+            "CnH2n+1O",
+            "CnH2n+2O",
+            "CnH2nO2"
+          ],
+          "a": "C",
+          "e": "Ether R-O-R has formula CnH2n+2O."
         }
       ]
     }
