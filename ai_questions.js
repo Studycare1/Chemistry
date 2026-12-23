@@ -5434,6 +5434,83 @@ const aiData = {
         ],
         "a": "A",
         "e": "Milk."
+      },
+      {
+        "q": "The adsorption of gases on solids is called",
+        "o": [
+          "physisorption or chemisorption",
+          "absorption only",
+          "desorption only",
+          "none of these"
+        ],
+        "a": "A",
+        "e": "Gases on solids: physisorption/chemisorption."
+      },
+      {
+        "q": "Which of the following is NOT a characteristic of physisorption?",
+        "o": [
+          "High specificity",
+          "Low enthalpy",
+          "Reversibility",
+          "Multilayer formation"
+        ],
+        "a": "A",
+        "e": "Physisorption is non-specific."
+      },
+      {
+        "q": "Which of the following is NOT a characteristic of chemisorption?",
+        "o": [
+          "Reversibility",
+          "High enthalpy",
+          "Monolayer formation",
+          "Specificity"
+        ],
+        "a": "A",
+        "e": "Chemisorption is irreversible."
+      },
+      {
+        "q": "Which of the following is a use of adsorption?",
+        "o": [
+          "All of these",
+          "Air purification",
+          "Gas masks",
+          "Chromatography"
+        ],
+        "a": "A",
+        "e": "Adsorption has many uses."
+      },
+      {
+        "q": "Which of the following is an adsorbent?",
+        "o": [
+          "Activated charcoal",
+          "Water",
+          "Alcohol",
+          "Ether"
+        ],
+        "a": "A",
+        "e": "Activated charcoal is an adsorbent."
+      },
+      {
+        "q": "Which of the following is an adsorbate?",
+        "o": [
+          "Gas on charcoal",
+          "Charcoal",
+          "Water",
+          "Alcohol"
+        ],
+        "a": "A",
+        "e": "Gas is the adsorbate."
+      },
+      {
+        "q": "Which of the following is a type of colloidal system?",
+        "o": [
+          "All of these",
+          "Sol",
+          "Gel",
+          "Emulsion"
+        ],
+        "a": "A",
+        "e": "All are types of colloids."
       }
     ]
   },
@@ -6484,6 +6561,61 @@ const aiData = {
         ],
         "a": "A",
         "e": "Carbonate -> oxide + CO₂ (decomposition)."
+      },
+      {
+        "q": "The process of heating the ore in the absence of air is",
+        "o": [
+          "calcination",
+          "roasting",
+          "smelting",
+          "leaching"
+        ],
+        "a": "A",
+        "e": "Calcination."
+      },
+      {
+        "q": "The process of heating the ore in the presence of air is",
+        "o": [
+          "roasting",
+          "calcination",
+          "smelting",
+          "leaching"
+        ],
+        "a": "A",
+        "e": "Roasting."
+      },
+      {
+        "q": "The process of reducing the metal oxide to metal is",
+        "o": [
+          "smelting",
+          "roasting",
+          "calcination",
+          "leaching"
+        ],
+        "a": "A",
+        "e": "Smelting."
+      },
+      {
+        "q": "The process of dissolving the ore in a suitable solvent is",
+        "o": [
+          "leaching",
+          "roasting",
+          "calcination",
+          "smelting"
+        ],
+        "a": "A",
+        "e": "Leaching."
+      },
+      {
+        "q": "The process of concentrating an ore by using a surfactant is",
+        "o": [
+          "froth floatation",
+          "gravity separation",
+          "magnetic separation",
+          "leaching"
+        ],
+        "a": "A",
+        "e": "Froth floatation."
       }
     ]
   },
@@ -7545,6 +7677,28 @@ const aiData = {
         ],
         "a": "A",
         "e": "I₂."
+      },
+      {
+        "q": "Which of the following is the strongest acid among the oxyacids of chlorine?",
+        "o": [
+          "HClO₄",
+          "HClO₃",
+          "HClO₂",
+          "HClO"
+        ],
+        "a": "A",
+        "e": "HClO₄."
+      },
+      {
+        "q": "Which of the following is the weakest acid among the oxyacids of chlorine?",
+        "o": [
+          "HClO",
+          "HClO₂",
+          "HClO₃",
+          "HClO₄"
+        ],
+        "a": "A",
+        "e": "HClO."
       }
     ]
   },
@@ -8584,6 +8738,50 @@ const aiData = {
         ],
         "a": "A",
         "e": "Ni."
+      },
+      {
+        "q": "Which of the following is a lanthanoid?",
+        "o": [
+          "Cerium",
+          "Thorium",
+          "Uranium",
+          "Plutonium"
+        ],
+        "a": "A",
+        "e": "Cerium."
+      },
+      {
+        "q": "Which of the following is an actinoid?",
+        "o": [
+          "Uranium",
+          "Lanthanum",
+          "Cerium",
+          "Neodymium"
+        ],
+        "a": "A",
+        "e": "Uranium."
+      },
+      {
+        "q": "Which of the following is a transition element?",
+        "o": [
+          "Fe",
+          "Na",
+          "Mg",
+          "Ca"
+        ],
+        "a": "A",
+        "e": "Fe."
+      },
+      {
+        "q": "Which of the following is an f-block element?",
+        "o": [
+          "Ce",
+          "Fe",
+          "Cu",
+          "Zn"
+        ],
+        "a": "A",
+        "e": "Ce."
       }
     ]
   },
@@ -9645,6 +9843,39 @@ const aiData = {
         ],
         "a": "A",
         "e": "sp³."
+      },
+      {
+        "q": "The coordination number of central metal in [Co(NH₃)₆]³⁺ is",
+        "o": [
+          "6",
+          "3",
+          "4",
+          "8"
+        ],
+        "a": "A",
+        "e": "6."
+      },
+      {
+        "q": "The coordination number of Ni in [Ni(CO)₄] is",
+        "o": [
+          "4",
+          "2",
+          "6",
+          "8"
+        ],
+        "a": "A",
+        "e": "4."
+      },
+      {
+        "q": "Which of the following is an ambidentate ligand?",
+        "o": [
+          "NO₂⁻",
+          "NH₃",
+          "H₂O",
+          "Cl⁻"
+        ],
+        "a": "A",
+        "e": "NO₂⁻."
       }
     ]
   },
@@ -10563,6 +10794,127 @@ const aiData = {
         ],
         "a": "A",
         "e": "tert-Butyl chloride."
+      },
+      {
+        "q": "Which of the following is used as a refrigerant?",
+        "o": [
+          "Freon",
+          "CCl₄",
+          "CHCl₃",
+          "CH₃Cl"
+        ],
+        "a": "A",
+        "e": "Freon."
+      },
+      {
+        "q": "Which of the following is used as a fire extinguisher?",
+        "o": [
+          "CCl₄",
+          "CHCl₃",
+          "CH₂Cl₂",
+          "CH₃Cl"
+        ],
+        "a": "A",
+        "e": "CCl₄."
+      },
+      {
+        "q": "Which of the following is used as an anaesthetic?",
+        "o": [
+          "CHCl₃",
+          "CCl₄",
+          "CH₃Cl",
+          "CH₂Cl₂"
+        ],
+        "a": "A",
+        "e": "CHCl₃."
+      },
+      {
+        "q": "Which of the following is used as a solvent?",
+        "o": [
+          "CCl₄",
+          "CHCl₃",
+          "Both",
+          "None"
+        ],
+        "a": "A",
+        "e": "CCl₄ and CHCl₃."
+      },
+      {
+        "q": "Which of the following is a chlorofluorocarbon?",
+        "o": [
+          "Freon",
+          "CHCl₃",
+          "CCl₄",
+          "CH₃Cl"
+        ],
+        "a": "A",
+        "e": "Freon."
+      },
+      {
+        "q": "Which of the following is used to produce Teflon?",
+        "o": [
+          "Tetrafluoroethylene",
+          "Vinyl chloride",
+          "Chloroprene",
+          "Isoprene"
+        ],
+        "a": "A",
+        "e": "Tetrafluoroethylene."
+      },
+      {
+        "q": "Which of the following is used to produce PVC?",
+        "o": [
+          "Vinyl chloride",
+          "Tetrafluoroethylene",
+          "Chloroprene",
+          "Isoprene"
+        ],
+        "a": "A",
+        "e": "Vinyl chloride."
+      },
+      {
+        "q": "Which of the following is used to produce Buna-S?",
+        "o": [
+          "Butadiene + styrene",
+          "Vinyl chloride",
+          "Chloroprene",
+          "Isoprene"
+        ],
+        "a": "A",
+        "e": "Butadiene + styrene."
+      },
+      {
+        "q": "Which of the following is used to produce Neoprene?",
+        "o": [
+          "Chloroprene",
+          "Vinyl chloride",
+          "Isoprene",
+          "Styrene"
+        ],
+        "a": "A",
+        "e": "Chloroprene."
+      },
+      {
+        "q": "Which of the following is used to produce natural rubber?",
+        "o": [
+          "Isoprene",
+          "Chloroprene",
+          "Vinyl chloride",
+          "Styrene"
+        ],
+        "a": "A",
+        "e": "Isoprene."
+      },
+      {
+        "q": "Which of the following is a haloarene?",
+        "o": [
+          "C₆H₅Cl",
+          "CH₃Cl",
+          "CH₂Cl₂",
+          "CCl₄"
+        ],
+        "a": "A",
+        "e": "Chlorobenzene."
       }
     ]
   },
@@ -12399,6 +12751,226 @@ const aiData = {
         ],
         "a": "A",
         "e": "Benzoic acid."
+      },
+      {
+        "q": "Which of the following gives silver mirror test?",
+        "o": [
+          "Aldehydes",
+          "Ketones",
+          "Alcohols",
+          "Ethers"
+        ],
+        "a": "A",
+        "e": "Aldehydes."
+      },
+      {
+        "q": "Which of the following gives Fehling's test?",
+        "o": [
+          "Aldehydes",
+          "Ketones",
+          "Alcohols",
+          "Ethers"
+        ],
+        "a": "A",
+        "e": "Aldehydes."
+      },
+      {
+        "q": "Which of the following gives iodoform test?",
+        "o": [
+          "Acetaldehyde",
+          "Formaldehyde",
+          "Benzaldehyde",
+          "Formic acid"
+        ],
+        "a": "A",
+        "e": "Acetaldehyde."
+      },
+      {
+        "q": "Which of the following is an aldose?",
+        "o": [
+          "Glucose",
+          "Fructose",
+          "Sucrose",
+          "Starch"
+        ],
+        "a": "A",
+        "e": "Glucose."
+      },
+      {
+        "q": "Which of the following is a disaccharide?",
+        "o": [
+          "Sucrose",
+          "Glucose",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "Sucrose."
+      },
+      {
+        "q": "Which of the following is a polysaccharide?",
+        "o": [
+          "Starch",
+          "Sucrose",
+          "Glucose",
+          "Fructose"
+        ],
+        "a": "A",
+        "e": "Starch."
+      },
+      {
+        "q": "Which of the following is an aromatic aldehyde?",
+        "o": [
+          "C₆H₅CHO",
+          "C₆H₅OH",
+          "C₆H₅CH₃",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "Benzaldehyde."
+      },
+      {
+        "q": "Which of the following is an aromatic acid?",
+        "o": [
+          "C₆H₅COOH",
+          "C₆H₅CHO",
+          "C₆H₅OH",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "Benzoic acid."
+      },
+      {
+        "q": "Which of the following is an ester?",
+        "o": [
+          "CH₃COOCH₃",
+          "CH₃COOH",
+          "CH₃CHO",
+          "CH₃OH"
+        ],
+        "a": "A",
+        "e": "Methyl acetate."
+      },
+      {
+        "q": "Which of the following is an amide?",
+        "o": [
+          "CH₃CONH₂",
+          "CH₃COOH",
+          "CH₃CHO",
+          "CH₃NH₂"
+        ],
+        "a": "A",
+        "e": "Acetamide."
+      },
+      {
+        "q": "Which of the following is an acid chloride?",
+        "o": [
+          "CH₃COCl",
+          "CH₃COOH",
+          "CH₃CHO",
+          "CH₃OH"
+        ],
+        "a": "A",
+        "e": "Acetyl chloride."
+      },
+      {
+        "q": "Which of the following is an anhydride?",
+        "o": [
+          "(CH₃CO)₂O",
+          "CH₃COOH",
+          "CH₃CHO",
+          "CH₃OH"
+        ],
+        "a": "A",
+        "e": "Acetic anhydride."
+      },
+      {
+        "q": "Which of the following is a nitrile?",
+        "o": [
+          "CH₃CN",
+          "CH₃COOH",
+          "CH₃CHO",
+          "CH₃OH"
+        ],
+        "a": "A",
+        "e": "Acetonitrile."
+      },
+      {
+        "q": "Which of the following is a dicarboxylic acid?",
+        "o": [
+          "Oxalic acid",
+          "Acetic acid",
+          "Formic acid",
+          "Benzoic acid"
+        ],
+        "a": "A",
+        "e": "Oxalic acid."
+      },
+      {
+        "q": "Which of the following is a tricarboxylic acid?",
+        "o": [
+          "Citric acid",
+          "Oxalic acid",
+          "Acetic acid",
+          "Benzoic acid"
+        ],
+        "a": "A",
+        "e": "Citric acid."
+      },
+      {
+        "q": "Which of the following is a hydroxy acid?",
+        "o": [
+          "Lactic acid",
+          "Acetic acid",
+          "Oxalic acid",
+          "Benzoic acid"
+        ],
+        "a": "A",
+        "e": "Lactic acid."
+      },
+      {
+        "q": "Which of the following is an unsaturated acid?",
+        "o": [
+          "Acrylic acid",
+          "Acetic acid",
+          "Oxalic acid",
+          "Benzoic acid"
+        ],
+        "a": "A",
+        "e": "Acrylic acid."
+      },
+      {
+        "q": "Which of the following is a fatty acid?",
+        "o": [
+          "Palmitic acid",
+          "Benzoic acid",
+          "Oxalic acid",
+          "Citric acid"
+        ],
+        "a": "A",
+        "e": "Palmitic acid."
+      },
+      {
+        "q": "Which of the following is an amino acid?",
+        "o": [
+          "Glycine",
+          "Acetic acid",
+          "Benzoic acid",
+          "Oxalic acid"
+        ],
+        "a": "A",
+        "e": "Glycine."
+      },
+      {
+        "q": "Which of the following is a keto acid?",
+        "o": [
+          "Pyruvic acid",
+          "Acetic acid",
+          "Benzoic acid",
+          "Oxalic acid"
+        ],
+        "a": "A",
+        "e": "Pyruvic acid."
       }
     ]
   },
@@ -12811,6 +13383,149 @@ const aiData = {
         ],
         "a": "A",
         "e": "Hinsberg test."
+      },
+      {
+        "q": "Which of the following is a primary amine?",
+        "o": [
+          "CH₃NH₂",
+          "(CH₃)₂NH",
+          "(CH₃)₃N",
+          "CH₃CN"
+        ],
+        "a": "A",
+        "e": "CH₃NH₂."
+      },
+      {
+        "q": "Which of the following is an aromatic amine?",
+        "o": [
+          "C₆H₅NH₂",
+          "CH₃NH₂",
+          "C₂H₅NH₂",
+          "NH₃"
+        ],
+        "a": "A",
+        "e": "Aniline."
+      },
+      {
+        "q": "Which of the following is a secondary amine?",
+        "o": [
+          "(CH₃)₂NH",
+          "CH₃NH₂",
+          "(CH₃)₃N",
+          "CH₃CN"
+        ],
+        "a": "A",
+        "e": "(CH₃)₂NH."
+      },
+      {
+        "q": "Which of the following is a tertiary amine?",
+        "o": [
+          "(CH₃)₃N",
+          "CH₃NH₂",
+          "(CH₃)₂NH",
+          "CH₃CN"
+        ],
+        "a": "A",
+        "e": "(CH₃)₃N."
+      },
+      {
+        "q": "Which of the following is a quaternary ammonium salt?",
+        "o": [
+          "(CH₃)₄N⁺Cl⁻",
+          "CH₃NH₂",
+          "(CH₃)₂NH",
+          "(CH₃)₃N"
+        ],
+        "a": "A",
+        "e": "(CH₃)₄N⁺Cl⁻."
+      },
+      {
+        "q": "Which of the following is an aliphatic amine?",
+        "o": [
+          "CH₃NH₂",
+          "C₆H₅NH₂",
+          "C₆H₅NHCH₃",
+          "C₆H₅N(CH₃)₂"
+        ],
+        "a": "A",
+        "e": "CH₃NH₂."
+      },
+      {
+        "q": "Which of the following is a heterocyclic amine?",
+        "o": [
+          "Pyridine",
+          "Aniline",
+          "Methylamine",
+          "Ethylamine"
+        ],
+        "a": "A",
+        "e": "Pyridine."
+      },
+      {
+        "q": "Which of the following is a diazonium salt?",
+        "o": [
+          "C₆H₅N₂⁺Cl⁻",
+          "C₆H₅NH₂",
+          "C₆H₅NO₂",
+          "C₆H₅CN"
+        ],
+        "a": "A",
+        "e": "Benzenediazonium chloride."
+      },
+      {
+        "q": "Which of the following is a coupling reaction?",
+        "o": [
+          "Diazonium + phenol -> azo dye",
+          "Diazonium + H₂O -> phenol",
+          "Diazonium + CuCl -> chlorobenzene",
+          "Diazonium + H₃PO₂ -> benzene"
+        ],
+        "a": "A",
+        "e": "Azo dye formation."
+      },
+      {
+        "q": "Which of the following is a Sandmeyer reaction?",
+        "o": [
+          "Diazonium + CuCl/HCl -> chlorobenzene",
+          "Diazonium + H₂O -> phenol",
+          "Diazonium + H₃PO₂ -> benzene",
+          "Diazonium + phenol -> azo dye"
+        ],
+        "a": "A",
+        "e": "Sandmeyer."
+      },
+      {
+        "q": "Which of the following is a Gattermann reaction?",
+        "o": [
+          "Diazonium + Cu powder/HCl -> chlorobenzene",
+          "Diazonium + H₂O -> phenol",
+          "Diazonium + H₃PO₂ -> benzene",
+          "Diazonium + phenol -> azo dye"
+        ],
+        "a": "A",
+        "e": "Gattermann."
+      },
+      {
+        "q": "Which of the following is a Balz-Schiemann reaction?",
+        "o": [
+          "Diazonium + HBF₄ -> fluorobenzene",
+          "Diazonium + CuCl/HCl -> chlorobenzene",
+          "Diazonium + H₂O -> phenol",
+          "Diazonium + H₃PO₂ -> benzene"
+        ],
+        "a": "A",
+        "e": "Balz-Schiemann."
+      },
+      {
+        "q": "Which of the following is an azo dye?",
+        "o": [
+          "Orange dye",
+          "Phenol",
+          "Aniline",
+          "Nitrobenzene"
+        ],
+        "a": "A",
+        "e": "Orange dye."
       }
     ]
   },
@@ -13311,6 +14026,248 @@ const aiData = {
         ],
         "a": "A",
         "e": "Burning feet syndrome."
+      },
+      {
+        "q": "Which of the following is a monosaccharide?",
+        "o": [
+          "Glucose",
+          "Sucrose",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "Glucose."
+      },
+      {
+        "q": "Which of the following is a polysaccharide?",
+        "o": [
+          "Starch",
+          "Sucrose",
+          "Glucose",
+          "Fructose"
+        ],
+        "a": "A",
+        "e": "Starch."
+      },
+      {
+        "q": "Which of the following is a disaccharide?",
+        "o": [
+          "Sucrose",
+          "Glucose",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "Sucrose."
+      },
+      {
+        "q": "Which of the following is a fat-soluble vitamin?",
+        "o": [
+          "Vitamin A",
+          "Vitamin B",
+          "Vitamin C",
+          "Vitamin H"
+        ],
+        "a": "A",
+        "e": "Vitamin A."
+      },
+      {
+        "q": "Which of the following is an aldose?",
+        "o": [
+          "Glucose",
+          "Fructose",
+          "Sucrose",
+          "Starch"
+        ],
+        "a": "A",
+        "e": "Glucose."
+      },
+      {
+        "q": "Which of the following is a ketose?",
+        "o": [
+          "Fructose",
+          "Glucose",
+          "Galactose",
+          "Ribose"
+        ],
+        "a": "A",
+        "e": "Fructose."
+      },
+      {
+        "q": "Which of the following is a pentose?",
+        "o": [
+          "Ribose",
+          "Glucose",
+          "Fructose",
+          "Sucrose"
+        ],
+        "a": "A",
+        "e": "Ribose."
+      },
+      {
+        "q": "Which of the following is a hexose?",
+        "o": [
+          "Glucose",
+          "Ribose",
+          "Sucrose",
+          "Starch"
+        ],
+        "a": "A",
+        "e": "Glucose."
+      },
+      {
+        "q": "Which of the following is a reducing sugar?",
+        "o": [
+          "Glucose",
+          "Sucrose",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "Glucose."
+      },
+      {
+        "q": "Which of the following is a non-reducing sugar?",
+        "o": [
+          "Sucrose",
+          "Glucose",
+          "Fructose",
+          "Maltose"
+        ],
+        "a": "A",
+        "e": "Sucrose."
+      },
+      {
+        "q": "Which of the following is a storage polysaccharide?",
+        "o": [
+          "Starch",
+          "Cellulose",
+          "Chitin",
+          "Glycogen"
+        ],
+        "a": "A",
+        "e": "Starch."
+      },
+      {
+        "q": "Which of the following is a structural polysaccharide?",
+        "o": [
+          "Cellulose",
+          "Starch",
+          "Glycogen",
+          "Sucrose"
+        ],
+        "a": "A",
+        "e": "Cellulose."
+      },
+      {
+        "q": "Which of the following is an amino acid?",
+        "o": [
+          "Glycine",
+          "Glucose",
+          "Fructose",
+          "Sucrose"
+        ],
+        "a": "A",
+        "e": "Glycine."
+      },
+      {
+        "q": "Which of the following is a protein?",
+        "o": [
+          "Insulin",
+          "Glucose",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "Insulin."
+      },
+      {
+        "q": "Which of the following is an enzyme?",
+        "o": [
+          "Amylase",
+          "Insulin",
+          "Glucose",
+          "Starch"
+        ],
+        "a": "A",
+        "e": "Amylase."
+      },
+      {
+        "q": "Which of the following is a nucleic acid?",
+        "o": [
+          "DNA",
+          "Glucose",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "DNA."
+      },
+      {
+        "q": "Which of the following is a nucleotide?",
+        "o": [
+          "AMP",
+          "Glucose",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "AMP."
+      },
+      {
+        "q": "Which of the following is a nucleoside?",
+        "o": [
+          "Adenosine",
+          "Glucose",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "Adenosine."
+      },
+      {
+        "q": "Which of the following is a purine?",
+        "o": [
+          "Adenine",
+          "Thymine",
+          "Cytosine",
+          "Uracil"
+        ],
+        "a": "A",
+        "e": "Adenine."
+      },
+      {
+        "q": "Which of the following is a pyrimidine?",
+        "o": [
+          "Cytosine",
+          "Adenine",
+          "Guanine",
+          "Ribose"
+        ],
+        "a": "A",
+        "e": "Cytosine."
+      },
+      {
+        "q": "Which of the following is a vitamin?",
+        "o": [
+          "Vitamin A",
+          "Glucose",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "Vitamin A."
+      },
+      {
+        "q": "Which of the following is a water-soluble vitamin?",
+        "o": [
+          "Vitamin B₁",
+          "Vitamin A",
+          "Vitamin D",
+          "Vitamin K"
+        ],
+        "a": "A",
+        "e": "Vitamin B₁."
       }
     ]
   },
@@ -13789,6 +14746,380 @@ const aiData = {
         ],
         "a": "A",
         "e": "Polylactic acid."
+      },
+      {
+        "q": "Which of the following is a natural polymer?",
+        "o": [
+          "Protein",
+          "Nylon-6",
+          "Buna-S",
+          "Terylene"
+        ],
+        "a": "A",
+        "e": "Protein."
+      },
+      {
+        "q": "Which of the following is a thermosetting polymer?",
+        "o": [
+          "Bakelite",
+          "Polyethene",
+          "PVC",
+          "Nylon-6"
+        ],
+        "a": "A",
+        "e": "Bakelite."
+      },
+      {
+        "q": "Which of the following is an addition polymer?",
+        "o": [
+          "Polyethene",
+          "Nylon-6",
+          "Terylene",
+          "Bakelite"
+        ],
+        "a": "A",
+        "e": "Polyethene."
+      },
+      {
+        "q": "Which of the following is used in non-stick cookware?",
+        "o": [
+          "Teflon",
+          "Bakelite",
+          "PVC",
+          "Nylon"
+        ],
+        "a": "A",
+        "e": "Teflon."
+      },
+      {
+        "q": "Which of the following is a synthetic rubber?",
+        "o": [
+          "Neoprene",
+          "Natural rubber",
+          "Gutta-percha",
+          "Latex"
+        ],
+        "a": "A",
+        "e": "Neoprene."
+      },
+      {
+        "q": "Which of the following is a condensation polymer?",
+        "o": [
+          "Nylon-6,6",
+          "Polyethene",
+          "PVC",
+          "Teflon"
+        ],
+        "a": "A",
+        "e": "Nylon-6,6."
+      },
+      {
+        "q": "Which of the following is a homopolymer?",
+        "o": [
+          "Polyethene",
+          "Buna-S",
+          "Buna-N",
+          "Nylon-6,6"
+        ],
+        "a": "A",
+        "e": "Polyethene."
+      },
+      {
+        "q": "Which of the following is a copolymer?",
+        "o": [
+          "Buna-S",
+          "Polyethene",
+          "PVC",
+          "Teflon"
+        ],
+        "a": "A",
+        "e": "Buna-S."
+      },
+      {
+        "q": "Which of the following is a natural rubber?",
+        "o": [
+          "Isoprene polymer",
+          "Buna-S",
+          "Neoprene",
+          "PVC"
+        ],
+        "a": "A",
+        "e": "Isoprene polymer."
+      },
+      {
+        "q": "Which of the following is a thermoplastic?",
+        "o": [
+          "Polyethene",
+          "Bakelite",
+          "Melamine",
+          "Urea-formaldehyde"
+        ],
+        "a": "A",
+        "e": "Polyethene."
+      },
+      {
+        "q": "Which of the following is a fibre?",
+        "o": [
+          "Nylon",
+          "Polyethene",
+          "PVC",
+          "Teflon"
+        ],
+        "a": "A",
+        "e": "Nylon."
+      },
+      {
+        "q": "Which of the following is an elastomer?",
+        "o": [
+          "Buna-S",
+          "Nylon",
+          "Polyethene",
+          "PVC"
+        ],
+        "a": "A",
+        "e": "Buna-S."
+      },
+      {
+        "q": "Which of the following is a polymer of chloroprene?",
+        "o": [
+          "Neoprene",
+          "Buna-S",
+          "Buna-N",
+          "Nylon"
+        ],
+        "a": "A",
+        "e": "Neoprene."
+      },
+      {
+        "q": "Which of the following is a polymer of acrylonitrile?",
+        "o": [
+          "Buna-N",
+          "Buna-S",
+          "Neoprene",
+          "Nylon"
+        ],
+        "a": "A",
+        "e": "Buna-N."
+      },
+      {
+        "q": "Which of the following is a polymer of styrene?",
+        "o": [
+          "Polystyrene",
+          "Buna-N",
+          "Neoprene",
+          "Nylon"
+        ],
+        "a": "A",
+        "e": "Polystyrene."
+      },
+      {
+        "q": "Which of the following is a polymer of vinyl acetate?",
+        "o": [
+          "PVA",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "PVA."
+      },
+      {
+        "q": "Which of the following is a polymer of methyl methacrylate?",
+        "o": [
+          "PMMA",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "PMMA."
+      },
+      {
+        "q": "Which of the following is a polymer of tetrafluoroethylene?",
+        "o": [
+          "Teflon",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Teflon."
+      },
+      {
+        "q": "Which of the following is a polymer of vinyl chloride?",
+        "o": [
+          "PVC",
+          "Teflon",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "PVC."
+      },
+      {
+        "q": "Which of the following is a polymer of ethene?",
+        "o": [
+          "Polyethene",
+          "PVC",
+          "PS",
+          "Teflon"
+        ],
+        "a": "A",
+        "e": "Polyethene."
+      },
+      {
+        "q": "Which of the following is a polymer of propene?",
+        "o": [
+          "Polypropene",
+          "PVC",
+          "PS",
+          "Teflon"
+        ],
+        "a": "A",
+        "e": "Polypropene."
+      },
+      {
+        "q": "Which of the following is a polymer of butadiene?",
+        "o": [
+          "Polybutadiene",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Polybutadiene."
+      },
+      {
+        "q": "Which of the following is a polymer of isoprene?",
+        "o": [
+          "Natural rubber",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Natural rubber."
+      },
+      {
+        "q": "Which of the following is a polymer of butadiene and styrene?",
+        "o": [
+          "Buna-S",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Buna-S."
+      },
+      {
+        "q": "Which of the following is a polymer of butadiene and acrylonitrile?",
+        "o": [
+          "Buna-N",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Buna-N."
+      },
+      {
+        "q": "Which of the following is a polymer of phenol and formaldehyde?",
+        "o": [
+          "Bakelite",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Bakelite."
+      },
+      {
+        "q": "Which of the following is a polymer of urea and formaldehyde?",
+        "o": [
+          "Urea-formaldehyde",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Urea-formaldehyde."
+      },
+      {
+        "q": "Which of the following is a polymer of melamine and formaldehyde?",
+        "o": [
+          "Melamine-formaldehyde",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Melamine-formaldehyde."
+      },
+      {
+        "q": "Which of the following is a polymer of adipic acid and hexamethylenediamine?",
+        "o": [
+          "Nylon-6,6",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Nylon-6,6."
+      },
+      {
+        "q": "Which of the following is a polymer of terephthalic acid and ethylene glycol?",
+        "o": [
+          "Terylene",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Terylene."
+      },
+      {
+        "q": "Which of the following is a polymer of caprolactam?",
+        "o": [
+          "Nylon-6",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Nylon-6."
+      },
+      {
+        "q": "Which of the following is a polymer of glycolic acid?",
+        "o": [
+          "PHBV",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "PHBV."
+      },
+      {
+        "q": "Which of the following is a polymer of 3-hydroxybutanoic acid?",
+        "o": [
+          "PHBV",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "PHBV."
+      },
+      {
+        "q": "Which of the following is a polymer of lactic acid?",
+        "o": [
+          "Polylactic acid",
+          "PVC",
+          "PS",
+          "PE"
+        ],
+        "a": "A",
+        "e": "Polylactic acid."
       }
     ]
   },
@@ -14050,6 +15381,237 @@ const aiData = {
       },
       {
         "q": "Which is a non-ionic detergent?",
+        "o": [
+          "Polyethylene glycol stearate",
+          "Sodium lauryl sulphate",
+          "CTAB",
+          "NaCl"
+        ],
+        "a": "A",
+        "e": "PEG stearate."
+      },
+      {
+        "q": "Which of the following is an analgesic?",
+        "o": [
+          "Aspirin",
+          "Penicillin",
+          "Chloroquine",
+          "Paracetamol"
+        ],
+        "a": "A",
+        "e": "Aspirin."
+      },
+      {
+        "q": "Which of the following is an antibiotic?",
+        "o": [
+          "Penicillin",
+          "Paracetamol",
+          "Aspirin",
+          "Chloroquine"
+        ],
+        "a": "A",
+        "e": "Penicillin."
+      },
+      {
+        "q": "Which of the following is an antacid?",
+        "o": [
+          "Mg(OH)₂",
+          "Aspirin",
+          "Penicillin",
+          "Chloroquine"
+        ],
+        "a": "A",
+        "e": "Mg(OH)₂."
+      },
+      {
+        "q": "Which of the following is an artificial sweetener?",
+        "o": [
+          "Saccharin",
+          "Sucrose",
+          "Glucose",
+          "Fructose"
+        ],
+        "a": "A",
+        "e": "Saccharin."
+      },
+      {
+        "q": "Which of the following is a disinfectant?",
+        "o": [
+          "Chloramine-T",
+          "Aspirin",
+          "Penicillin",
+          "Saccharin"
+        ],
+        "a": "A",
+        "e": "Chloramine-T."
+      },
+      {
+        "q": "Which of the following is a food preservative?",
+        "o": [
+          "Sodium benzoate",
+          "Saccharin",
+          "Aspartame",
+          "Citric acid"
+        ],
+        "a": "A",
+        "e": "Sodium benzoate."
+      },
+      {
+        "q": "Which of the following is a soap?",
+        "o": [
+          "Sodium stearate",
+          "Sodium chloride",
+          "Sodium hydroxide",
+          "Sodium sulphate"
+        ],
+        "a": "A",
+        "e": "Sodium stearate."
+      },
+      {
+        "q": "Which of the following is a detergent?",
+        "o": [
+          "Sodium lauryl sulphate",
+          "Sodium chloride",
+          "Sodium hydroxide",
+          "Sodium carbonate"
+        ],
+        "a": "A",
+        "e": "Sodium lauryl sulphate."
+      },
+      {
+        "q": "Which of the following is an antihistamine?",
+        "o": [
+          "Brompheniramine",
+          "Aspirin",
+          "Penicillin",
+          "Chloroquine"
+        ],
+        "a": "A",
+        "e": "Brompheniramine."
+      },
+      {
+        "q": "Which of the following is an antioxidant?",
+        "o": [
+          "Vitamin E",
+          "Sucrose",
+          "Glucose",
+          "Fructose"
+        ],
+        "a": "A",
+        "e": "Vitamin E."
+      },
+      {
+        "q": "Which of the following is a preservative?",
+        "o": [
+          "Sodium nitrite",
+          "Sucrose",
+          "Glucose",
+          "Saccharin"
+        ],
+        "a": "A",
+        "e": "Sodium nitrite."
+      },
+      {
+        "q": "Which of the following is a tranquilizer?",
+        "o": [
+          "Luminal",
+          "Aspirin",
+          "Penicillin",
+          "Chloroquine"
+        ],
+        "a": "A",
+        "e": "Luminal."
+      },
+      {
+        "q": "Which of the following is a drug?",
+        "o": [
+          "Aspirin",
+          "Glucose",
+          "Sucrose",
+          "Starch"
+        ],
+        "a": "A",
+        "e": "Aspirin."
+      },
+      {
+        "q": "Which of the following is a medicine?",
+        "o": [
+          "Paracetamol",
+          "Glucose",
+          "Sucrose",
+          "Starch"
+        ],
+        "a": "A",
+        "e": "Paracetamol."
+      },
+      {
+        "q": "Which of the following is an antipyretic?",
+        "o": [
+          "Paracetamol",
+          "Penicillin",
+          "Chloroquine",
+          "Aspirin"
+        ],
+        "a": "A",
+        "e": "Paracetamol."
+      },
+      {
+        "q": "Which of the following is an antimalarial?",
+        "o": [
+          "Quinine",
+          "Penicillin",
+          "Aspirin",
+          "Paracetamol"
+        ],
+        "a": "A",
+        "e": "Quinine."
+      },
+      {
+        "q": "Which of the following is an antiseptic?",
+        "o": [
+          "Dettol",
+          "Penicillin",
+          "Aspirin",
+          "Paracetamol"
+        ],
+        "a": "A",
+        "e": "Dettol."
+      },
+      {
+        "q": "Which of the following is an antidepressant?",
+        "o": [
+          "Tofranil",
+          "Penicillin",
+          "Aspirin",
+          "Paracetamol"
+        ],
+        "a": "A",
+        "e": "Tofranil."
+      },
+      {
+        "q": "Which of the following is a cationic detergent?",
+        "o": [
+          "Cetyltrimethylammonium bromide",
+          "Sodium lauryl sulphate",
+          "Sodium stearate",
+          "NaCl"
+        ],
+        "a": "A",
+        "e": "CTAB."
+      },
+      {
+        "q": "Which of the following is an anionic detergent?",
+        "o": [
+          "Sodium lauryl sulphate",
+          "CTAB",
+          "Benzalkonium chloride",
+          "NaCl"
+        ],
+        "a": "A",
+        "e": "Sodium lauryl sulphate."
+      },
+      {
+        "q": "Which of the following is a non-ionic detergent?",
         "o": [
           "Polyethylene glycol stearate",
           "Sodium lauryl sulphate",
