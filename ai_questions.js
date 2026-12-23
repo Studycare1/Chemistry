@@ -7318,39 +7318,84 @@ const aiData = {
     ]
   },
   "ch8": {
+    "title": "Ch 8 – The d- and f-Block Elements",
     "questions": [
       {
-        "q": "[Placeholder] The d- and f-Block Elements — AI Q1: Real question yahan aayega (photo se replace karna)",
+        "q": "The general electronic configuration of d-block elements is",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
+          "(n−1)d^(1–10) ns^(0–2)",
+          "(n−2)f^(1–14)",
+          "ns² np⁶",
+          "ns¹"
         ],
-        "a": "C",
-        "e": "Placeholder explanation for The d- and f-Block Elements — AI Q1."
+        "a": "A",
+        "e": "d-block: (n−1)d^(1–10) ns^(0–2)."
       },
       {
-        "q": "[Placeholder] The d- and f-Block Elements — AI Q2: Real question yahan aayega (photo se replace karna)",
+        "q": "The general electronic configuration of f-block elements is",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
+          "(n−2)f^(1–14) (n−1)d^(0–1) ns²",
+          "(n−1)d^(1–10) ns²",
+          "ns² np⁶",
+          "ns¹"
         ],
-        "a": "D",
-        "e": "Placeholder explanation for The d- and f-Block Elements — AI Q2."
+        "a": "A",
+        "e": "f-block: (n−2)f^(1–14) (n−1)d^(0–1) ns²."
       },
       {
-        "q": "Which of the following is a diamagnetic ion?",
+        "q": "Which of the following is NOT a transition element?",
         "o": [
-          "Cu2+",
-          "Zn2+",
-          "Fe3+",
-          "Mn2+"
+          "Zn",
+          "Fe",
+          "Cu",
+          "Cr"
         ],
-        "a": "B",
-        "e": "Zn2+ has 3d10 (0 unpaired e−) -> diamagnetic."
+        "a": "A",
+        "e": "Zn has fully filled 3d¹⁰ 4s²; not a true transition element."
+      },
+      {
+        "q": "Which of the following is a d-block element but not a transition element?",
+        "o": [
+          "Zn",
+          "Fe",
+          "Cu",
+          "Cr"
+        ],
+        "a": "A",
+        "e": "Zn (3d¹⁰ 4s²) is d-block but not transition."
+      },
+      {
+        "q": "The anomalous electronic configuration of Cr is",
+        "o": [
+          "[Ar]3d⁵ 4s¹",
+          "[Ar]3d⁴ 4s²",
+          "[Ar]3d⁶ 4s⁰",
+          "[Ar]3d³ 4s² 4p¹"
+        ],
+        "a": "A",
+        "e": "Cr: [Ar]3d⁵ 4s¹ (half-filled stability)."
+      },
+      {
+        "q": "The anomalous electronic configuration of Cu is",
+        "o": [
+          "[Ar]3d¹⁰ 4s¹",
+          "[Ar]3d⁹ 4s²",
+          "[Ar]3d¹⁰ 4s²",
+          "[Ar]3d⁸ 4s²"
+        ],
+        "a": "A",
+        "e": "Cu: [Ar]3d¹⁰ 4s¹ (fully filled stability)."
+      },
+      {
+        "q": "The most common oxidation state of transition elements is",
+        "o": [
+          "+2",
+          "+3",
+          "+4",
+          "+6"
+        ],
+        "a": "A",
+        "e": "+2 is the most common oxidation state."
       },
       {
         "q": "The highest oxidation state shown by Mn is",
@@ -7361,51 +7406,194 @@ const aiData = {
           "+4"
         ],
         "a": "A",
-        "e": "Mn shows +7 in KMnO4."
+        "e": "Mn: +7 (KMnO₄)."
       },
       {
-        "q": "Which of the following is a lanthanide?",
+        "q": "The highest oxidation state shown by Cr is",
         "o": [
-          "Ce",
-          "Th",
-          "U",
-          "Pu"
+          "+6",
+          "+3",
+          "+4",
+          "+2"
         ],
         "a": "A",
-        "e": "Cerium (Ce) is a lanthanide (4f series)."
+        "e": "Cr: +6 (K₂Cr₂O₇)."
       },
       {
-        "q": "The color of KMnO4 solution is",
+        "q": "The highest oxidation state shown by Fe is",
         "o": [
-          "Purple",
-          "Green",
-          "Blue",
-          "Yellow"
+          "+6",
+          "+3",
+          "+4",
+          "+2"
         ],
         "a": "A",
-        "e": "KMnO4 is purple/violet."
+        "e": "Fe: +6 (rare, e.g. ferrate)."
       },
       {
-        "q": "Which of the following is an actinide?",
+        "q": "Which of the following is a diamagnetic ion?",
         "o": [
-          "Uranium",
-          "Lanthanum",
-          "Cerium",
-          "Neodymium"
+          "Zn²⁺",
+          "Cu²⁺",
+          "Fe³⁺",
+          "Mn²⁺"
         ],
         "a": "A",
-        "e": "Uranium is an actinide (5f series)."
+        "e": "Zn²⁺: 3d¹⁰ (0 unpaired e⁻) -> diamagnetic."
       },
       {
-        "q": "The electronic configuration of Cr is",
+        "q": "Which of the following is a paramagnetic ion?",
         "o": [
-          "[Ar]3d5 4s1",
-          "[Ar]3d4 4s2",
-          "[Ar]3d6 4s0",
-          "[Ar]3d3 4s2 4p1"
+          "Cu²⁺",
+          "Zn²⁺",
+          "Sc³⁺",
+          "Ti⁴⁺"
         ],
         "a": "A",
-        "e": "Cr has anomalous config [Ar]3d5 4s1 (half-filled stability)."
+        "e": "Cu²⁺: 3d⁹ (1 unpaired e⁻) -> paramagnetic."
+      },
+      {
+        "q": "Which of the following ions is colourless?",
+        "o": [
+          "Cu⁺",
+          "Cu²⁺",
+          "Fe²⁺",
+          "Fe³⁺"
+        ],
+        "a": "A",
+        "e": "Cu⁺: 3d¹⁰ -> colourless."
+      },
+      {
+        "q": "Which of the following ions is coloured?",
+        "o": [
+          "Cu²⁺",
+          "Zn²⁺",
+          "Sc³⁺",
+          "Ti⁴⁺"
+        ],
+        "a": "A",
+        "e": "Cu²⁺: 3d⁹ -> coloured."
+      },
+      {
+        "q": "The number of unpaired electrons in Fe³⁺ is",
+        "o": [
+          "5",
+          "4",
+          "3",
+          "1"
+        ],
+        "a": "A",
+        "e": "Fe³⁺: 3d⁵ -> 5 unpaired e⁻."
+      },
+      {
+        "q": "The number of unpaired electrons in Mn²⁺ is",
+        "o": [
+          "5",
+          "4",
+          "3",
+          "2"
+        ],
+        "a": "A",
+        "e": "Mn²⁺: 3d⁵ -> 5 unpaired e⁻."
+      },
+      {
+        "q": "The number of unpaired electrons in Cu²⁺ is",
+        "o": [
+          "1",
+          "0",
+          "2",
+          "3"
+        ],
+        "a": "A",
+        "e": "Cu²⁺: 3d⁹ -> 1 unpaired e⁻."
+      },
+      {
+        "q": "The number of unpaired electrons in Ni²⁺ is",
+        "o": [
+          "2",
+          "1",
+          "3",
+          "4"
+        ],
+        "a": "A",
+        "e": "Ni²⁺: 3d⁸ -> 2 unpaired e⁻."
+      },
+      {
+        "q": "The number of unpaired electrons in Co²⁺ is",
+        "o": [
+          "3",
+          "2",
+          "1",
+          "4"
+        ],
+        "a": "A",
+        "e": "Co²⁺: 3d⁷ -> 3 unpaired e⁻."
+      },
+      {
+        "q": "The number of unpaired electrons in Cr³⁺ is",
+        "o": [
+          "3",
+          "2",
+          "4",
+          "5"
+        ],
+        "a": "A",
+        "e": "Cr³⁺: 3d³ -> 3 unpaired e⁻."
+      },
+      {
+        "q": "The magnetic moment of Fe³⁺ is approximately",
+        "o": [
+          "5.92 BM",
+          "4.90 BM",
+          "3.87 BM",
+          "1.73 BM"
+        ],
+        "a": "A",
+        "e": "5 unpaired e⁻ -> √35 ≈ 5.92 BM."
+      },
+      {
+        "q": "The magnetic moment of Cu²⁺ is approximately",
+        "o": [
+          "1.73 BM",
+          "2.83 BM",
+          "3.87 BM",
+          "4.90 BM"
+        ],
+        "a": "A",
+        "e": "1 unpaired e⁻ -> 1.73 BM."
+      },
+      {
+        "q": "The magnetic moment of Ni²⁺ is approximately",
+        "o": [
+          "2.83 BM",
+          "1.73 BM",
+          "3.87 BM",
+          "4.90 BM"
+        ],
+        "a": "A",
+        "e": "2 unpaired e⁻ -> 2.83 BM."
+      },
+      {
+        "q": "The magnetic moment of Co²⁺ is approximately",
+        "o": [
+          "3.87 BM",
+          "2.83 BM",
+          "1.73 BM",
+          "5.92 BM"
+        ],
+        "a": "A",
+        "e": "3 unpaired e⁻ -> 3.87 BM."
+      },
+      {
+        "q": "The magnetic moment of Mn²⁺ is approximately",
+        "o": [
+          "5.92 BM",
+          "4.90 BM",
+          "3.87 BM",
+          "1.73 BM"
+        ],
+        "a": "A",
+        "e": "5 unpaired e⁻ -> 5.92 BM."
       },
       {
         "q": "Which of the following is a coinage metal?",
@@ -7416,73 +7604,29 @@ const aiData = {
           "Mn"
         ],
         "a": "A",
-        "e": "Cu (along with Ag, Au) is a coinage metal."
+        "e": "Cu (with Ag, Au) is a coinage metal."
       },
       {
-        "q": "The oxidation state of Fe in K4[Fe(CN)6] is",
+        "q": "Which of the following is a lanthanide?",
         "o": [
-          "+2",
-          "+3",
-          "+4",
-          "+6"
+          "Ce",
+          "Th",
+          "U",
+          "Pu"
         ],
         "a": "A",
-        "e": "+2 (Fe2+)."
+        "e": "Cerium (Ce) is a lanthanide."
       },
       {
-        "q": "Which of the following ions is colourless?",
+        "q": "Which of the following is an actinide?",
         "o": [
-          "Cu+",
-          "Cu2+",
-          "Fe2+",
-          "Fe3+"
+          "Uranium",
+          "Lanthanum",
+          "Cerium",
+          "Neodymium"
         ],
         "a": "A",
-        "e": "Cu+ has 3d10 -> colourless."
-      },
-      {
-        "q": "The number of unpaired electrons in Fe3+ is",
-        "o": [
-          "5",
-          "4",
-          "3",
-          "1"
-        ],
-        "a": "A",
-        "e": "Fe3+ = 3d5 -> 5 unpaired electrons."
-      },
-      {
-        "q": "Which of the following is used as a catalyst in the contact process?",
-        "o": [
-          "V2O5",
-          "Fe",
-          "Ni",
-          "Pt"
-        ],
-        "a": "A",
-        "e": "V2O5 is used in contact process."
-      },
-      {
-        "q": "The general electronic configuration of transition elements is",
-        "o": [
-          "(n−1)d^(1–10) ns^(0–2)",
-          "ns2 np6",
-          "(n−2)f^(1–14)",
-          "ns1"
-        ],
-        "a": "A",
-        "e": "(n−1)d^(1–10) ns^(0–2)."
-      },
-      {
-        "q": "Which of the following is a strong reducing agent in aqueous solution?",
-        "o": [
-          "Cr2+",
-          "Fe3+",
-          "Mn2+",
-          "Zn2+"
-        ],
-        "a": "A",
-        "e": "Cr2+ is a strong reducing agent (Cr2+ -> Cr3+)."
+        "e": "Uranium is an actinide."
       },
       {
         "q": "The most common oxidation state of lanthanides is",
@@ -7493,18 +7637,601 @@ const aiData = {
           "+6"
         ],
         "a": "A",
-        "e": "+3 is most common and stable for lanthanides."
+        "e": "+3 is the most common oxidation state."
       },
       {
-        "q": "Which of the following is used in photography?",
+        "q": "Which of the following lanthanides is used in steel making?",
+        "o": [
+          "Lanthanum",
+          "Cerium",
+          "Neodymium",
+          "Praseodymium"
+        ],
+        "a": "A",
+        "e": "Lanthanum (misch metal) is used in steel making."
+      },
+      {
+        "q": "Misch metal is an alloy of",
+        "o": [
+          "Lanthanoids",
+          "Actinoids",
+          "Transition metals",
+          "Alkaline earth metals"
+        ],
+        "a": "A",
+        "e": "Misch metal is an alloy of lanthanoids."
+      },
+      {
+        "q": "Which of the following is used in photographic films?",
         "o": [
           "AgBr",
           "NaCl",
           "KBr",
-          "CaF2"
+          "CaF₂"
         ],
         "a": "A",
-        "e": "AgBr is light-sensitive and used in photographic film."
+        "e": "AgBr is used in photographic films."
+      },
+      {
+        "q": "Which of the following is used as a catalyst in the contact process?",
+        "o": [
+          "V₂O₅",
+          "Fe",
+          "Ni",
+          "Pt"
+        ],
+        "a": "A",
+        "e": "V₂O₅ is used in the contact process."
+      },
+      {
+        "q": "Which of the following is used as a catalyst in the Haber process?",
+        "o": [
+          "Fe with Mo",
+          "V₂O₅",
+          "Pt",
+          "Ni"
+        ],
+        "a": "A",
+        "e": "Fe with Mo promoter."
+      },
+      {
+        "q": "Which of the following is used as a catalyst in the Ostwald process?",
+        "o": [
+          "Pt",
+          "Fe",
+          "Ni",
+          "V₂O₅"
+        ],
+        "a": "A",
+        "e": "Pt."
+      },
+      {
+        "q": "Which of the following is used as a catalyst in hydrogenation?",
+        "o": [
+          "Ni",
+          "Fe",
+          "Pt",
+          "V₂O₅"
+        ],
+        "a": "A",
+        "e": "Ni."
+      },
+      {
+        "q": "The colour of KMnO₄ is",
+        "o": [
+          "Purple",
+          "Green",
+          "Blue",
+          "Yellow"
+        ],
+        "a": "A",
+        "e": "KMnO₄ is purple."
+      },
+      {
+        "q": "The colour of K₂Cr₂O₇ is",
+        "o": [
+          "Orange",
+          "Purple",
+          "Green",
+          "Blue"
+        ],
+        "a": "A",
+        "e": "K₂Cr₂O₇ is orange."
+      },
+      {
+        "q": "The colour of K₂CrO₄ is",
+        "o": [
+          "Yellow",
+          "Orange",
+          "Purple",
+          "Green"
+        ],
+        "a": "A",
+        "e": "K₂CrO₄ is yellow."
+      },
+      {
+        "q": "The oxidation state of Mn in KMnO₄ is",
+        "o": [
+          "+7",
+          "+6",
+          "+4",
+          "+2"
+        ],
+        "a": "A",
+        "e": "Mn: +7."
+      },
+      {
+        "q": "The oxidation state of Cr in K₂Cr₂O₇ is",
+        "o": [
+          "+6",
+          "+3",
+          "+2",
+          "+4"
+        ],
+        "a": "A",
+        "e": "Cr: +6."
+      },
+      {
+        "q": "The oxidation state of Cr in K₂CrO₄ is",
+        "o": [
+          "+6",
+          "+3",
+          "+2",
+          "+4"
+        ],
+        "a": "A",
+        "e": "Cr: +6."
+      },
+      {
+        "q": "The oxidation state of Fe in K₄[Fe(CN)₆] is",
+        "o": [
+          "+2",
+          "+3",
+          "+4",
+          "0"
+        ],
+        "a": "A",
+        "e": "Fe: +2."
+      },
+      {
+        "q": "The oxidation state of Fe in K₃[Fe(CN)₆] is",
+        "o": [
+          "+3",
+          "+2",
+          "+4",
+          "0"
+        ],
+        "a": "A",
+        "e": "Fe: +3."
+      },
+      {
+        "q": "Which of the following is a strong reducing agent?",
+        "o": [
+          "Cr²⁺",
+          "Fe³⁺",
+          "Mn²⁺",
+          "Zn²⁺"
+        ],
+        "a": "A",
+        "e": "Cr²⁺ is a strong reducing agent."
+      },
+      {
+        "q": "Which of the following is a strong oxidising agent?",
+        "o": [
+          "MnO₄⁻",
+          "Fe²⁺",
+          "Cr³⁺",
+          "Zn²⁺"
+        ],
+        "a": "A",
+        "e": "MnO₄⁻ is a strong oxidising agent."
+      },
+      {
+        "q": "The most abundant metal in the earth's crust is",
+        "o": [
+          "Aluminium",
+          "Iron",
+          "Calcium",
+          "Sodium"
+        ],
+        "a": "A",
+        "e": "Aluminium is the most abundant metal."
+      },
+      {
+        "q": "The most abundant transition metal in the earth's crust is",
+        "o": [
+          "Iron",
+          "Copper",
+          "Zinc",
+          "Nickel"
+        ],
+        "a": "A",
+        "e": "Iron is the most abundant transition metal."
+      },
+      {
+        "q": "Which of the following is a f-block element?",
+        "o": [
+          "Ce",
+          "Fe",
+          "Cu",
+          "Zn"
+        ],
+        "a": "A",
+        "e": "Ce is f-block (lanthanide)."
+      },
+      {
+        "q": "Which of the following is a d-block element?",
+        "o": [
+          "Fe",
+          "Na",
+          "Mg",
+          "Cl"
+        ],
+        "a": "A",
+        "e": "Fe is d-block."
+      },
+      {
+        "q": "The number of series in d-block elements is",
+        "o": [
+          "4",
+          "3",
+          "2",
+          "5"
+        ],
+        "a": "A",
+        "e": "4 series: 3d, 4d, 5d, 6d."
+      },
+      {
+        "q": "The number of series in f-block elements is",
+        "o": [
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "a": "A",
+        "e": "2 series: 4f (lanthanides), 5f (actinides)."
+      },
+      {
+        "q": "The most common oxidation state of actinides is",
+        "o": [
+          "+3",
+          "+2",
+          "+4",
+          "+6"
+        ],
+        "a": "A",
+        "e": "+3 is common for actinides (also +4, +5, +6)."
+      },
+      {
+        "q": "Which of the following lanthanide ions is colourless?",
+        "o": [
+          "La³⁺",
+          "Ce³⁺",
+          "Pr³⁺",
+          "Nd³⁺"
+        ],
+        "a": "A",
+        "e": "La³⁺ has 4f⁰ -> colourless."
+      },
+      {
+        "q": "Which of the following lanthanide ions is coloured?",
+        "o": [
+          "Ce³⁺",
+          "La³⁺",
+          "Lu³⁺",
+          "Yb²⁺"
+        ],
+        "a": "A",
+        "e": "Ce³⁺ has 4f¹ -> coloured."
+      },
+      {
+        "q": "The lanthanide contraction is due to",
+        "o": [
+          "Poor shielding of 4f electrons",
+          "Poor shielding of 3d electrons",
+          "Poor shielding of 5d electrons",
+          "Poor shielding of 6s electrons"
+        ],
+        "a": "A",
+        "e": "Poor shielding of 4f electrons -> lanthanide contraction."
+      },
+      {
+        "q": "The lanthanide contraction is responsible for",
+        "o": [
+          "Similarity in size of Zr and Hf",
+          "Similarity in size of Fe and Ru",
+          "Similarity in size of Ni and Pd",
+          "Similarity in size of Cu and Ag"
+        ],
+        "a": "A",
+        "e": "Zr and Hf have similar sizes due to lanthanide contraction."
+      },
+      {
+        "q": "Which of the following is used in the treatment of cancer?",
+        "o": [
+          "Radioactive isotopes of Co",
+          "Iron",
+          "Copper",
+          "Zinc"
+        ],
+        "a": "A",
+        "e": "Co-60 is used in cancer treatment."
+      },
+      {
+        "q": "Which of the following is used as a catalyst in the manufacture of ammonia?",
+        "o": [
+          "Fe with Mo",
+          "V₂O₅",
+          "Pt",
+          "Ni"
+        ],
+        "a": "A",
+        "e": "Fe with Mo promoter."
+      },
+      {
+        "q": "The oxidation state of Fe in Fe₂O₃ is",
+        "o": [
+          "+3",
+          "+2",
+          "+4",
+          "0"
+        ],
+        "a": "A",
+        "e": "Fe: +3."
+      },
+      {
+        "q": "The oxidation state of Fe in Fe₃O₄ is",
+        "o": [
+          "+2 and +3",
+          "+2 only",
+          "+3 only",
+          "+4"
+        ],
+        "a": "A",
+        "e": "Fe₃O₄: mixed +2/+3."
+      },
+      {
+        "q": "The oxidation state of Cu in CuSO₄ is",
+        "o": [
+          "+2",
+          "+1",
+          "+3",
+          "0"
+        ],
+        "a": "A",
+        "e": "Cu: +2."
+      },
+      {
+        "q": "The oxidation state of Zn in ZnO is",
+        "o": [
+          "+2",
+          "+1",
+          "+3",
+          "0"
+        ],
+        "a": "A",
+        "e": "Zn: +2."
+      },
+      {
+        "q": "The oxidation state of Cr in CrO₅ is",
+        "o": [
+          "+6",
+          "+3",
+          "+4",
+          "+2"
+        ],
+        "a": "A",
+        "e": "Cr: +6."
+      },
+      {
+        "q": "The oxidation state of Mn in MnO₂ is",
+        "o": [
+          "+4",
+          "+2",
+          "+6",
+          "+7"
+        ],
+        "a": "A",
+        "e": "Mn: +4."
+      },
+      {
+        "q": "Which of the following is a basic oxide?",
+        "o": [
+          "FeO",
+          "Fe₂O₃",
+          "CrO₃",
+          "MnO₂"
+        ],
+        "a": "A",
+        "e": "FeO is basic."
+      },
+      {
+        "q": "Which of the following is an acidic oxide?",
+        "o": [
+          "CrO₃",
+          "FeO",
+          "CuO",
+          "MnO"
+        ],
+        "a": "A",
+        "e": "CrO₃ is acidic."
+      },
+      {
+        "q": "Which of the following is an amphoteric oxide?",
+        "o": [
+          "Cr₂O₃",
+          "FeO",
+          "CuO",
+          "MnO"
+        ],
+        "a": "A",
+        "e": "Cr₂O₃ is amphoteric."
+      },
+      {
+        "q": "Which of the following is a neutral oxide?",
+        "o": [
+          "CO",
+          "FeO",
+          "CuO",
+          "MgO"
+        ],
+        "a": "A",
+        "e": "CO is neutral."
+      },
+      {
+        "q": "Which of the following is a colourless ion?",
+        "o": [
+          "Sc³⁺",
+          "Cu²⁺",
+          "Fe³⁺",
+          "Mn²⁺"
+        ],
+        "a": "A",
+        "e": "Sc³⁺: 3d⁰ -> colourless."
+      },
+      {
+        "q": "Which of the following is a coloured ion?",
+        "o": [
+          "Ti³⁺",
+          "Sc³⁺",
+          "Zn²⁺",
+          "Cu⁺"
+        ],
+        "a": "A",
+        "e": "Ti³⁺: 3d¹ -> coloured."
+      },
+      {
+        "q": "The paramagnetic behaviour of transition metal ions is due to",
+        "o": [
+          "Unpaired d electrons",
+          "Paired d electrons",
+          "Empty d orbitals",
+          "Filled d orbitals"
+        ],
+        "a": "A",
+        "e": "Unpaired d electrons cause paramagnetism."
+      },
+      {
+        "q": "The colour of transition metal ions is due to",
+        "o": [
+          "d-d transition",
+          "s-s transition",
+          "p-p transition",
+          "f-f transition"
+        ],
+        "a": "A",
+        "e": "d-d transition causes colour."
+      },
+      {
+        "q": "Which of the following is an inner transition element?",
+        "o": [
+          "Lanthanide",
+          "Transition metal",
+          "Alkali metal",
+          "Alkaline earth metal"
+        ],
+        "a": "A",
+        "e": "Lanthanides are inner transition elements."
+      },
+      {
+        "q": "The general electronic configuration of lanthanides is",
+        "o": [
+          "[Xe]4f^(1–14) 5d^(0–1) 6s²",
+          "[Xe]4f⁰ 5d¹ 6s²",
+          "[Xe]4f¹⁴ 5d¹ 6s²",
+          "[Xe]4f⁰ 5d⁰ 6s²"
+        ],
+        "a": "A",
+        "e": "Lanthanides: [Xe]4f^(1–14) 5d^(0–1) 6s²."
+      },
+      {
+        "q": "The general electronic configuration of actinides is",
+        "o": [
+          "[Rn]5f^(1–14) 6d^(0–1) 7s²",
+          "[Rn]5f⁰ 6d¹ 7s²",
+          "[Rn]5f¹⁴ 6d¹ 7s²",
+          "[Rn]5f⁰ 6d⁰ 7s²"
+        ],
+        "a": "A",
+        "e": "Actinides: [Rn]5f^(1–14) 6d^(0–1) 7s²."
+      },
+      {
+        "q": "Which of the following is a use of K₂Cr₂O₇?",
+        "o": [
+          "Oxidising agent",
+          "Reducing agent",
+          "Catalyst",
+          "Solvent"
+        ],
+        "a": "A",
+        "e": "K₂Cr₂O₇ is used as an oxidising agent."
+      },
+      {
+        "q": "Which of the following is a use of KMnO₄?",
+        "o": [
+          "Oxidising agent",
+          "Reducing agent",
+          "Catalyst",
+          "Solvent"
+        ],
+        "a": "A",
+        "e": "KMnO₄ is used as an oxidising agent."
+      },
+      {
+        "q": "The equivalent weight of KMnO₄ in acidic medium is",
+        "o": [
+          "158/5 = 31.6",
+          "158/3 = 52.7",
+          "158/1 = 158",
+          "158/2 = 79"
+        ],
+        "a": "A",
+        "e": "KMnO₄ in acidic medium: 5 electrons -> Eq wt = 158/5."
+      },
+      {
+        "q": "The equivalent weight of K₂Cr₂O₇ in acidic medium is",
+        "o": [
+          "294/6 = 49",
+          "294/3 = 98",
+          "294/2 = 147",
+          "294/1 = 294"
+        ],
+        "a": "A",
+        "e": "K₂Cr₂O₇ in acidic medium: 6 electrons -> Eq wt = 294/6 = 49."
+      },
+      {
+        "q": "The oxidation of Fe²⁺ to Fe³⁺ by KMnO₄ in acidic medium involves",
+        "o": [
+          "5Fe²⁺ + MnO₄⁻ + 8H⁺ -> 5Fe³⁺ + Mn²⁺ + 4H₂O",
+          "Fe²⁺ + MnO₄⁻ -> Fe³⁺ + Mn²⁺",
+          "2Fe²⁺ + MnO₄⁻ + 8H⁺ -> 2Fe³⁺ + Mn²⁺ + 4H₂O",
+          "5Fe²⁺ + 2MnO₄⁻ + 16H⁺ -> 5Fe³⁺ + 2Mn²⁺ + 8H₂O"
+        ],
+        "a": "A",
+        "e": "5Fe²⁺ + MnO₄⁻ + 8H⁺ -> 5Fe³⁺ + Mn²⁺ + 4H₂O."
+      },
+      {
+        "q": "The oxidation of Fe²⁺ to Fe³⁺ by K₂Cr₂O₇ in acidic medium involves",
+        "o": [
+          "6Fe²⁺ + Cr₂O₇²⁻ + 14H⁺ -> 6Fe³⁺ + 2Cr³⁺ + 7H₂O",
+          "Fe²⁺ + Cr₂O₇²⁻ -> Fe³⁺ + Cr³⁺",
+          "2Fe²⁺ + Cr₂O₇²⁻ + 14H⁺ -> 2Fe³⁺ + 2Cr³⁺ + 7H₂O",
+          "6Fe²⁺ + 2Cr₂O₇²⁻ + 14H⁺ -> 6Fe³⁺ + 4Cr³⁺ + 7H₂O"
+        ],
+        "a": "A",
+        "e": "6Fe²⁺ + Cr₂O₇²⁻ + 14H⁺ -> 6Fe³⁺ + 2Cr³⁺ + 7H₂O."
+      },
+      {
+        "q": "The oxidation of oxalate by KMnO₄ in acidic medium involves",
+        "o": [
+          "5C₂O₄²⁻ + 2MnO₄⁻ + 16H⁺ -> 10CO₂ + 2Mn²⁺ + 8H₂O",
+          "C₂O₄²⁻ + MnO₄⁻ -> 2CO₂ + Mn²⁺",
+          "5C₂O₄²⁻ + MnO₄⁻ + 8H⁺ -> 10CO₂ + Mn²⁺ + 4H₂O",
+          "2C₂O₄²⁻ + MnO₄⁻ + 16H⁺ -> 4CO₂ + Mn²⁺ + 8H₂O"
+        ],
+        "a": "A",
+        "e": "5C₂O₄²⁻ + 2MnO₄⁻ + 16H⁺ -> 10CO₂ + 2Mn²⁺ + 8H₂O."
       }
     ]
   },
