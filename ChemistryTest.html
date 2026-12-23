@@ -5,7 +5,7 @@
 (function(){
   window.__studycareErrors = [];
   var DEBUG_KEY = 'studycare_chem_debug';
-  function isDebugOn(){ return false; }
+  function isDebugOn(){ try { return false; } catch(_){ return false; } }
 
   function paintErrBox(){
     if (!isDebugOn()) return;
@@ -31,13 +31,41 @@
   };
   window.addEventListener('unhandledrejection', function(e){
     logErr('Promise: ' + (e.reason && e.reason.message ? e.reason.message : e.reason));
+  });
 
   function showDebugModal(){ return; }
+
   function buildDebugButtons(){ return; }
+
+  function removeDebugUI(){
+    var sec = document.getElementById('sc-debug-section'); if (sec) sec.remove();
+    var e = document.getElementById('sc-err-box'); if (e) e.remove();
+    var m = document.getElementById('sc-debug-modal'); if (m) m.remove();
+  }
+
+  window.enableDebug = function(){ try { localStorage.setItem(DEBUG_KEY,'1'); } catch(_){} buildDebugButtons(); };
+  window.disableDebug = function(){ try { localStorage.setItem(DEBUG_KEY,'0'); } catch(_){} removeDebugUI(); };
+
+  var _taps = 0, _lastTap = 0;
+  function bindHeroToggle(){
+    var badge = document.querySelector('.hero-badge');
+    if (!badge || badge.__debugBound) return;
+    badge.__debugBound = true;
+    badge.addEventListener('click', function(){
+      var now = Date.now();
+      if (now - _lastTap < 1200) _taps++; else _taps = 1;
+      _lastTap = now;
+      if (_taps >= 5){
+        _taps = 0;
+        if (isDebugOn()) window.disableDebug(); else window.enableDebug();
+      }
+    });
+  }
+
   function init(){
     bindHeroToggle();
-    setTimeout(function(){ bindHeroToggle(); /*/*buildDebugButtons();*/*/ }, 1200);
-    /*/*setTimeout(buildDebugButtons, 2500);*/*/
+    setTimeout(function(){ bindHeroToggle(); buildDebugButtons(); }, 1200);
+    setTimeout(buildDebugButtons, 2500);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
@@ -2898,8 +2926,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798036526"></script>
-<script src="ai_questions.js?v=1798036526"></script>
+<script src="questions.js?v=1798036564"></script>
+<script src="ai_questions.js?v=1798036564"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -2940,6 +2968,7 @@ function launchConfetti(duration) {
       rot: Math.random() * Math.PI * 2,
       shape: Math.random() > 0.5 ? 'rect' : 'circle'
     });
+  }
   const start = Date.now();
   function animate() {
     if (Date.now() - start > duration) {
@@ -3481,6 +3510,7 @@ function submitCurrentSection() {
         ts: Date.now(), dateStr: new Date().toLocaleString(),
         device: window._getDeviceInfo(), details: details
       });
+    }
   } catch(e) {}
   renderQuestions();
 }
@@ -3611,6 +3641,7 @@ function installPWA() {
     }
     deferredPrompt = null;
   });
+}
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('sw.js').then(reg => {
@@ -3626,6 +3657,7 @@ if ('serviceWorker' in navigator) {
               showUpdateBanner();
             }
           });
+        }
       });
     }).catch(() => {});
     
@@ -3643,6 +3675,7 @@ if ('serviceWorker' in navigator) {
       }
     });
   });
+}
 
 function showUpdateBanner() {
   if (document.getElementById('update-banner')) return;
@@ -4039,6 +4072,7 @@ window.submitCurrentSection = function() {
         ts: Date.now(), dateStr: new Date().toLocaleString(),
         device: window._getDeviceInfo(), details: details
       });
+    }
   } catch(e) {}
   renderQuestions();
   // Update history area
@@ -4142,6 +4176,7 @@ if (window._db) {
     localStorage.setItem('studycare_chem_last_popup', String(data.ts));
     showAdminPopup(data.message);
   });
+}
 
 function showAdminPopup(msg) {
   // Remove existing
@@ -4168,6 +4203,7 @@ if (window._db && window._userId) {
       window._db.ref('studycare_physics/users/' + window._userId + '/personalMessage/seen').set(true);
     });
   });
+}
 
 // Sound for popup
 function playPopupBeep() {
@@ -4281,6 +4317,7 @@ function loadUserChat() {
     const lastTs = Math.max(...arr.map(m => m.ts || 0));
     localStorage.setItem('studycare_chem_chat_last_seen', String(lastTs));
   });
+}
 function sendUserReply() {
   try {
     var inp = document.getElementById('user-chat-input');
@@ -4364,6 +4401,7 @@ if (window._db && window._userId) {
       }
     }
   });
+}
 
 </script>
 
@@ -4426,6 +4464,7 @@ if ('serviceWorker' in navigator) {
       }
     });
   });
+}
 
 // === Admin message toast (while app open) ===
 if (window._db && window._userId) {
@@ -4443,6 +4482,7 @@ if (window._db && window._userId) {
     document.body.appendChild(toast);
     setTimeout(() => toast.remove(), 6000);
   });
+}
 
 // === Phase 1 Extra Features (User) ===
 let _userTypingTimer = null;
@@ -4457,6 +4497,7 @@ setTimeout(() => {
         window._db.ref('studycare_physics/chats/' + window._userId + '/userTyping').set(false);
       }, 2000);
     });
+  }
 }, 1500);
 
 // Listen for admin typing
@@ -4466,6 +4507,7 @@ if (window._db && window._userId) {
     if (!el) return;
     el.style.display = snap.val() ? 'block' : 'none';
   });
+}
 
 // Sound + vibration for new admin message
 function userPlayBeep() {
@@ -4506,6 +4548,7 @@ if (window._db && window._userId) {
     }
     _lastMsgCount = arr.length;
   });
+}
 
 // ══════════════════════════════════════════════════════════
 // PHASE 2 & 3 — User
@@ -4551,6 +4594,7 @@ function editUserMsg(id, oldText) {
   window._db.ref('studycare_physics/chats/' + window._userId + '/messages/' + id).update({
     text: newText.trim(), edited: true, editedTs: Date.now()
   });
+}
 function deleteUserMsgForAll(id) {
   if (!confirm('Delete for everyone?')) return;
   window._db.ref('studycare_physics/chats/' + window._userId + '/messages/' + id).remove();
@@ -4876,6 +4920,7 @@ function generateCertificate(chapterTitle, score, pct) {
     a.click();
     URL.revokeObjectURL(url);
   });
+}
 
 // Override renderAICoach to include streak + chart + best
 var _origRenderAICoach = renderAICoach;
@@ -4895,6 +4940,7 @@ renderAICoach = function() {
     high.slice(0, 3).forEach(h => {
       box.innerHTML += `<button onclick="generateCertificate('${h.chapter.replace(/'/g, "\\'")}', ${h.score}, ${h.pct})" class="ai-advice-item" style="display:block;width:100%;text-align:left;cursor:pointer;border:none;">🎓 ${h.chapter.substring(0, 35)} — ${h.pct}% → Download</button>`;
     });
+  }
 };
 
 // ══════════════════════════════════════════════
@@ -5164,6 +5210,7 @@ function setUserReaction(msgId, emoji) {
       const picker = document.getElementById('emoji-picker');
       if (picker) picker.remove();
     });
+}
 
 // ══════════════════════════════════════════════════════════
 // FEATURE 2: Daily Quiz / Random Challenge
@@ -5218,7 +5265,9 @@ function startMockTest() {
         ch[sec].questions.forEach((q, idx) => {
           pyqAll.push({ ...q, _chKey: chKey, _chTitle: ch.title, _sec: sec, _idx: idx, _fromAI: false });
         });
+      }
     });
+  }
   
   // Gather all AI questions
   const aiAll = [];
@@ -5229,6 +5278,7 @@ function startMockTest() {
           const chTitle = (pyqData[chKey] ? pyqData[chKey].title : chKey);
           aiAll.push({ ...q, _chKey: chKey, _chTitle: chTitle, _sec: 'ai', _idx: idx, _fromAI: true });
         });
+      }
     }
   }
   
@@ -5726,6 +5776,7 @@ if (window._db && window._userId) {
       window._db.ref('studycare_physics/users/' + window._userId + '/mockTestTrigger/seen').set(true);
     }
   });
+}
 
 // ══════════════════════════════════════════════════════════
 // Global Mock Test Listener (from Admin)
@@ -5776,6 +5827,7 @@ if (window._db && window._userId) {
       localStorage.removeItem('studycare_chem_last_global_mock');
     };
   });
+}
 
 // Auto-init daily quiz on page load
 if (document.readyState === 'loading') {
@@ -6249,7 +6301,9 @@ window.autoInitDailyQuiz = function() {
                 _chKey: chKey, _chTitle: ch.title || chKey, _sec: sec, _idx: idx
               });
             });
+          }
         });
+      }
     }
     if (allPyq.length === 0) {
       console.warn('⚠️ autoInitDailyQuiz: pyqData empty');
@@ -6425,7 +6479,9 @@ window.startDailyQuiz = function() {
                       allPyq.push({ q: q.q, o: q.o, a: q.a, e: q.e || '', _chTitle: ch.title || chKey, _sec: sec });
                     }
                   });
+                }
               });
+            }
           }
           if (allPyq.length === 0) {
             showError('❌ pyqData empty — questions.js load nahi hua');
@@ -6472,6 +6528,7 @@ window.startDailyQuiz = function() {
     window.addEventListener('load', function() {
       setTimeout(fixDailyQuiz, 500);
     });
+  }
 
   // Also try 2 seconds later (in case scripts load async)
   setTimeout(fixDailyQuiz, 2000);
@@ -6653,6 +6710,7 @@ window.addEventListener('load', function() {
           score: score, total: qs.length,
           date: new Date().toLocaleString()
         });
+      }
       if (typeof renderDetailedCustomResult === 'function') {
         renderDetailedCustomResult(qs, details, score, correct, wrong, skipped, percentage, window._customQuiz.title);
       } else {
@@ -6830,7 +6888,9 @@ window.aiQuickAction = function(type) {
                   _qLookup[q.q.trim()] = { o: q.o, e: q.e || '', chTitle: ch.title || chKey };
                 }
               });
+            }
           });
+        }
       }
     } catch(e) { console.error('lookup error:', e); }
     return _qLookup;
@@ -7477,7 +7537,9 @@ window.aiQuickAction = function(type) {
               ch[sec].questions.forEach(function(q, idx) {
                 if (q && q.q) pyqAll.push(Object.assign({}, q, { _chKey: chKey, _chTitle: ch.title, _sec: sec, _idx: idx, _fromAI: false }));
               });
+            }
           });
+        }
       }
 
       var aiAll = [];
@@ -7488,6 +7550,7 @@ window.aiQuickAction = function(type) {
             aiData[k].questions.forEach(function(q, idx) {
               if (q && q.q) aiAll.push(Object.assign({}, q, { _chKey: k, _chTitle: chTitle, _sec: 'ai', _idx: idx, _fromAI: true }));
             });
+          }
         }
       }
 
@@ -7921,6 +7984,7 @@ window.aiQuickAction = function(type) {
       var isResultCard = rawText.indexOf('📊 Test Result') === 0;
       window.openWaMsgMenu(msgId, isUser, rawText, isResultCard);
     });
+  }
 
   // Re-bind after loadUserChat re-renders
   var _origLoad = window.loadUserChat;
@@ -8128,6 +8192,7 @@ window.aiQuickAction = function(type) {
           + '<button onclick="event.stopPropagation(); deleteGroupConfirm(\'' + gid + '\')" style="padding:6px 9px;border-radius:10px;border:none;background:#fee2e2;color:#b91c1c;font-weight:900;font-size:12px;cursor:pointer;">🗑</button>'
           + '</div>';
       });
+    }
     html += '</div>';
     box.innerHTML = html;
     box.scrollTop = 0;
@@ -8682,11 +8747,13 @@ window.addEventListener('load', function(){
             if (ch[s] && Array.isArray(ch[s].questions)) pyqCount += ch[s].questions.length;
           });
         });
+      }
       var aiCount = 0;
       if (typeof aiData !== 'undefined') {
         Object.keys(aiData).forEach(function(k){
           if (aiData[k] && Array.isArray(aiData[k].questions)) aiCount += aiData[k].questions.length;
         });
+      }
       var vals = document.querySelectorAll('.hero-stats .hero-stat .val');
       if (vals.length >= 3) {
         vals[0].innerText = chCount;
@@ -8884,7 +8951,9 @@ window.addEventListener('load', function(){
               if (!window._isRealPyqQ(q)) return;
               out.push(Object.assign({}, q, { _chKey: chKey, _chTitle: ch.title || chKey, _sec: sec, _idx: idx, _fromAI: false }));
             });
+          }
         });
+      }
     }
     return out;
   };
@@ -8899,6 +8968,7 @@ window.addEventListener('load', function(){
           if (!window._isRealAiQ(q)) return;
           out.push(Object.assign({}, q, { _chKey: chKey, _chTitle: title, _sec: 'ai', _idx: idx, _fromAI: true }));
         });
+      }
     }
     return out;
   };
@@ -9093,6 +9163,7 @@ window.addEventListener('load', function(){
           if (typeof window.sendUserReply === 'function') window.sendUserReply();
         }
       });
+    }
   }
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', bindSendButton);
@@ -9166,6 +9237,7 @@ window.addEventListener('load', function(){
         window.saveUserName();
       }
     });
+  }
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', bindEnterOnName);
   } else {
