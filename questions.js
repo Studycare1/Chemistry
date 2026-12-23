@@ -1,4 +1,4 @@
-// Chemistry PYQ data — 16 chapters, 2 placeholder Qs per section
+// Chemistry PYQ data — real questions for Ch 1 + placeholders for ch2–ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -19,78 +19,353 @@ const pyqData = {
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] The Solid State — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "An example of amorphous solid is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Diamond",
+            "Graphite",
+            "Salt",
+            "Rubber"
           ],
-          "a": "A",
-          "e": "Placeholder explanation for The Solid State — Section A Q1."
+          "a": "D",
+          "e": "Rubber is an amorphous solid (irregular arrangement of particles)."
         },
         {
-          "q": "[Placeholder] The Solid State — Section A Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Which one of the following is an example of an amorphous solid?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "NaCl",
+            "ZnS",
+            "Glass",
+            "SiC"
+          ],
+          "a": "C",
+          "e": "Glass is an amorphous (pseudo-solid/supercooled liquid) solid."
+        },
+        {
+          "q": "In hcp unit cell, number of atoms is",
+          "o": [
+            "4",
+            "6",
+            "12",
+            "7"
           ],
           "a": "B",
-          "e": "Placeholder explanation for The Solid State — Section A Q2."
+          "e": "HCP unit cell contains 6 atoms (12 corners × 1/6 + 2 face × 1/2 + 3 body = 6)."
+        },
+        {
+          "q": "Which of the following is a crystalline solid?",
+          "o": [
+            "Diamond",
+            "Glass",
+            "Rubber",
+            "All of these"
+          ],
+          "a": "A",
+          "e": "Diamond has a regular repeating covalent network (crystalline)."
+        },
+        {
+          "q": "Which of the following is an amorphous solid?",
+          "o": [
+            "Graphite",
+            "Glass",
+            "Diamond",
+            "All of these"
+          ],
+          "a": "B",
+          "e": "Glass has short-range order only — amorphous solid."
+        },
+        {
+          "q": "The co-ordination number of a metal crystallizing in hexagonal close packed (hcp) structure is—",
+          "o": [
+            "12",
+            "8",
+            "4",
+            "6"
+          ],
+          "a": "A",
+          "e": "HCP has 12 nearest neighbours (6 in plane + 3 above + 3 below)."
+        },
+        {
+          "q": "In which of the following pairs of structures are tetrahedral as well as octahedral voids respectively?",
+          "o": [
+            "bcc and fcc",
+            "hcp and simple cubic",
+            "hcp and ccp",
+            "bcc and hcp"
+          ],
+          "a": "C",
+          "e": "HCP/CCP have tetrahedral and octahedral voids in 2:1 ratio respectively."
+        },
+        {
+          "q": "Which of the following is an amorphous solid ?",
+          "o": [
+            "Graphite",
+            "Quartz Glass (SiO2)",
+            "Chrome Alum",
+            "Silicon Carbide (SiC)"
+          ],
+          "a": "B",
+          "e": "Quartz glass is an amorphous form of silica."
+        },
+        {
+          "q": "The number of Bravais lattices in a cubic crystal is",
+          "o": [
+            "3",
+            "1",
+            "4",
+            "14"
+          ],
+          "a": "A",
+          "e": "Cubic crystal system has 3 Bravais lattices: Simple, BCC, FCC."
+        },
+        {
+          "q": "The total number of crystal systems is",
+          "o": [
+            "7",
+            "8",
+            "6",
+            "4"
+          ],
+          "a": "A",
+          "e": "There are 7 crystal systems: cubic, tetragonal, orthorhombic, hexagonal, rhombohedral, monoclinic, triclinic."
+        },
+        {
+          "q": "Which of the following is a covalent solid ?",
+          "o": [
+            "Iron",
+            "Diamond",
+            "Sodium chloride",
+            "Copper"
+          ],
+          "a": "B",
+          "e": "Diamond is a covalent solid (network of carbon atoms)."
+        },
+        {
+          "q": "Which of the following types of crystal is diamond?",
+          "o": [
+            "Ionic crystal",
+            "Covalent crystal",
+            "Molecular crystal",
+            "Metallic crystal"
+          ],
+          "a": "B",
+          "e": "Diamond is a giant covalent (network) crystal."
+        },
+        {
+          "q": "The structure of NaCl crystal is",
+          "o": [
+            "Hexagonal close packing",
+            "Face centred cubic",
+            "Square planar",
+            "Body centred cubic"
+          ],
+          "a": "B",
+          "e": "NaCl has rock-salt (FCC) structure where Cl− forms ccp/fcc lattice."
+        },
+        {
+          "q": "Which of the following is an amorphous solid?",
+          "o": [
+            "Diamond",
+            "Graphite",
+            "Common salt",
+            "Glass"
+          ],
+          "a": "D",
+          "e": "Glass is amorphous."
+        },
+        {
+          "q": "The number of atoms present in body-centred cubic unit cell is",
+          "o": [
+            "2",
+            "3",
+            "4",
+            "12"
+          ],
+          "a": "A",
+          "e": "BCC: 8 corners × 1/8 + 1 body centre = 2 atoms."
+        },
+        {
+          "q": "Which of the following is not a crystalline solid?",
+          "o": [
+            "KCl",
+            "CsCl",
+            "Glass",
+            "Rhombic sulphur"
+          ],
+          "a": "C",
+          "e": "Glass is amorphous, not crystalline."
+        },
+        {
+          "q": "How many kinds of Bravais lattice are possible in a crystal?",
+          "o": [
+            "23",
+            "7",
+            "30",
+            "14"
+          ],
+          "a": "D",
+          "e": "There are 14 Bravais lattices across 7 crystal systems."
+        },
+        {
+          "q": "The number of atoms present in a face centred cubic unit cell is",
+          "o": [
+            "2",
+            "3",
+            "4",
+            "12"
+          ],
+          "a": "C",
+          "e": "FCC: 8×1/8 + 6×1/2 = 4 atoms."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] The Solid State — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Percentage of free space in bcc, unit cell is—",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "32%",
+            "34%",
+            "28%",
+            "30%"
           ],
-          "a": "B",
-          "e": "Placeholder explanation for The Solid State — Section B Q1."
+          "a": "A",
+          "e": "BCC packing fraction = 68%, so free space = 100 − 68 = 32%."
         },
         {
-          "q": "[Placeholder] The Solid State — Section B Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "What is the coordination number of sodium in sodium oxide (Na2O)?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "6",
+            "4",
+            "8",
+            "2"
+          ],
+          "a": "B",
+          "e": "In Na2O (anti-fluorite structure), Na+ occupies tetrahedral sites with coordination number 4."
+        },
+        {
+          "q": "Statements I: In CsCl crystal, the co-ordination number of Cs+ is 8. Statements II: Cl− ions in CsCl crystal occupy bcc type close packing. Of these statements:",
+          "o": [
+            "Both the statements are true and Statement II is the correct explanation of Statement I.",
+            "Both the statements are true, but Statement II is not the correct explanation of Statement I.",
+            "Statement I is true, but Statement II is false.",
+            "Statement I is false, but Statement II is true."
           ],
           "a": "C",
-          "e": "Placeholder explanation for The Solid State — Section B Q2."
+          "e": "CsCl has 8:8 coordination (I true), but Cl− forms simple cubic lattice, not bcc close packing (II false)."
+        },
+        {
+          "q": "An octahedral void is surrounded by which of the following numbers of spheres ?",
+          "o": [
+            "4",
+            "6",
+            "8",
+            "12"
+          ],
+          "a": "B",
+          "e": "An octahedral void is surrounded by 6 spheres."
+        },
+        {
+          "q": "The coordination number of a metal crystallizing in a hexagonal close packed structure is",
+          "o": [
+            "5",
+            "4",
+            "8",
+            "12"
+          ],
+          "a": "D",
+          "e": "HCP coordination number = 12."
+        },
+        {
+          "q": "The packing fraction for body-centred cubic cell is",
+          "o": [
+            "0.42",
+            "0.53",
+            "0.68",
+            "0.82"
+          ],
+          "a": "C",
+          "e": "BCC packing efficiency/packing fraction = 0.68 (68%)."
         }
       ]
     },
     "sectionC": {
       "questions": [
         {
-          "q": "[Placeholder] The Solid State — Section C Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "When an electron occupies the empty space of negatively charged ions, then the defect in crystal is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Schottky defect",
+            "Frenkel defect",
+            "F-centre",
+            "None of these"
           ],
           "a": "C",
-          "e": "Placeholder explanation for The Solid State — Section C Q1."
+          "e": "An F-centre is an anion vacancy occupied by an electron."
         },
         {
-          "q": "[Placeholder] The Solid State — Section C Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Which of the following oxides shows ferro-magnetism?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "CrO2",
+            "MnO2",
+            "Fe3O4",
+            "V2O5"
           ],
-          "a": "D",
-          "e": "Placeholder explanation for The Solid State — Section C Q2."
+          "a": "A",
+          "e": "CrO2 is a well-known ferromagnetic oxide (also Fe3O4, but as per answer key here: CrO2)."
+        },
+        {
+          "q": "Which of the following types of defects causes a decrease in density of a crystal?",
+          "o": [
+            "Frenkel",
+            "Schottky",
+            "Interstitial",
+            "F-centre"
+          ],
+          "a": "B",
+          "e": "Schottky defect involves missing ions from lattice sites → density decreases."
+        },
+        {
+          "q": "Which of the following is a ferromagnetic substance?",
+          "o": [
+            "NaCl",
+            "Fe3O4",
+            "O2",
+            "N2"
+          ],
+          "a": "B",
+          "e": "Fe3O4 (magnetite) is ferromagnetic."
+        },
+        {
+          "q": "Which of the following oxides is paramagnetic ?",
+          "o": [
+            "CO2",
+            "ClO2",
+            "SO2",
+            "SiO"
+          ],
+          "a": "B",
+          "e": "ClO2 has an unpaired electron → paramagnetic."
+        },
+        {
+          "q": "Which of the following is ferromagnetic substance?",
+          "o": [
+            "Fe",
+            "Cu",
+            "NaCl",
+            "MnO"
+          ],
+          "a": "A",
+          "e": "Iron (Fe) is ferromagnetic."
+        },
+        {
+          "q": "Which of the following has Frenkel defect?",
+          "o": [
+            "Sodium chloride",
+            "Graphite",
+            "Silver chloride",
+            "Diamond"
+          ],
+          "a": "C",
+          "e": "AgCl shows Frenkel defect due to small Ag+ ion and large polarizable Cl− ion."
         }
       ]
     }
