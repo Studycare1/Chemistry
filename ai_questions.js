@@ -5280,6 +5280,39 @@ const aiData = {
           "No heat change",
           "Increase in temperature"
         ]
+      },
+      {
+        "q": "Critical micelle concentration (CMC) is the concentration above which",
+        "o": "Above CMC micelles form.",
+        "a": "A",
+        "e": [
+          "Micelles are formed",
+          "Colloid coagulates",
+          "Solution becomes saturated",
+          "Dialysis occurs"
+        ]
+      },
+      {
+        "q": "The coagulation of a colloidal sol by adding electrolyte is called",
+        "o": "Flocculation/coagulation.",
+        "a": "A",
+        "e": [
+          "Flocculation",
+          "Peptisation",
+          "Dialysis",
+          "Electrophoresis"
+        ]
+      },
+      {
+        "q": "According to Hardy-Schulze rule, coagulation power of an ion increases with",
+        "o": "Coagulation power ∝ valence.",
+        "a": "A",
+        "e": [
+          "Its valence",
+          "Its size",
+          "Its mass",
+          "Its colour"
+        ]
       }
     ]
   },
