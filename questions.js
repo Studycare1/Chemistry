@@ -1,4 +1,4 @@
-// Chemistry PYQ data — real questions for Ch 1–4 + placeholders for ch5–ch16
+// Chemistry PYQ data — real questions for Ch 1–5 + placeholders for ch6–ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -1581,78 +1581,309 @@ const pyqData = {
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] Surface Chemistry — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "In Physical adsorption the approximate heat energy evolved in kJ/mol is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "20-40",
+            "40-60",
+            "60-80",
+            "40-400"
           ],
           "a": "A",
-          "e": "Placeholder explanation for Surface Chemistry — Section A Q1."
+          "e": "Physisorption involves weak van der Waals forces and evolves about 20–40 kJ/mol heat."
         },
         {
-          "q": "[Placeholder] Surface Chemistry — Section A Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "How many layers are involved in chemical adsorption?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "One",
+            "Two",
+            "Many",
+            "Zero"
+          ],
+          "a": "A",
+          "e": "Chemisorption forms a unimolecular layer (only one layer)."
+        },
+        {
+          "q": "Chemical adsorption reaction is",
+          "o": [
+            "reversible",
+            "irreversible",
+            "polymerisation",
+            "none of these"
           ],
           "a": "B",
-          "e": "Placeholder explanation for Surface Chemistry — Section A Q2."
+          "e": "Chemisorption involves strong chemical bonding and is generally irreversible."
+        },
+        {
+          "q": "Which gas is absorbed strongly by charcoal ?",
+          "o": [
+            "CO",
+            "NH3",
+            "NCl3",
+            "H2"
+          ],
+          "a": "B",
+          "e": "Easily liquefiable gases like NH3 are adsorbed strongly by charcoal."
+        },
+        {
+          "q": "Statement I : Physical adsorption is reversible. Statement II : Chemical adsorption is also reversible.",
+          "o": [
+            "Both the statements are true and Statement II is the correct explanation of Statement I.",
+            "Both the statements are true, but Statement II is not the correct explanation of Statement I.",
+            "Statement I is true, but Statement II is false.",
+            "Statement I is false, but Statement II is true."
+          ],
+          "a": "C",
+          "e": "Physical adsorption is reversible, while chemical adsorption is irreversible."
+        },
+        {
+          "q": "The rate of chemisorption",
+          "o": [
+            "decreases with increase in pressure",
+            "is independent of pressure",
+            "is maximum at one atmospheric pressure",
+            "increases with increase in pressure"
+          ],
+          "a": "D",
+          "e": "Rate of chemisorption increases with increase in pressure."
+        },
+        {
+          "q": "The highest volume of which of the following gases would be adsorbed by 1g of charcoal at 298 K ?",
+          "o": [
+            "H2",
+            "CH4",
+            "CO2",
+            "NH3"
+          ],
+          "a": "D",
+          "e": "NH3 is most easily liquefiable, so its extent of adsorption is highest."
+        },
+        {
+          "q": "According to Freundlich adsorption isotherm",
+          "o": [
+            "x/m = kp^(1/n)",
+            "m/x = k·p^n",
+            "xm = kp^(1/n)",
+            "x/m = k/(p^(1/n))"
+          ],
+          "a": "A",
+          "e": "Freundlich adsorption isotherm: x/m = k·P^(1/n)."
+        },
+        {
+          "q": "Which of the following adsorptions forms multimolecular layer ?",
+          "o": [
+            "Physical adsorption",
+            "Chemical adsorption",
+            "Both (A) and (B)",
+            "None of these"
+          ],
+          "a": "A",
+          "e": "Physical adsorption forms multimolecular layers due to weak van der Waals forces."
+        },
+        {
+          "q": "The volumes of gases H2, CH4, CO2 and NH3 adsorbed by 1 g of charcoal at 288 K are in the order",
+          "o": [
+            "H2 > CH4 > CO2 > NH3",
+            "CH4 > CO2 > NH3 > H2",
+            "CO2 > NH3 > H2 > CH4",
+            "NH3 > CO2 > CH4 > H2"
+          ],
+          "a": "D",
+          "e": "Higher critical temperature / easy liquefaction => more adsorption: NH3 > CO2 > CH4 > H2."
+        },
+        {
+          "q": "The correct expression for Langmuir's adsorption isotherm is",
+          "o": [
+            "x/m = (1+aP)/b",
+            "x/m = aP/(1+bP)",
+            "x/m = (1+aP)/(1+bP)",
+            "x/m = 1/a + bP/a"
+          ],
+          "a": "B",
+          "e": "Langmuir isotherm: x/m = aP / (1 + bP)."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] Surface Chemistry — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "In any reaction, catalyst",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "B",
-          "e": "Placeholder explanation for Surface Chemistry — Section B Q1."
-        },
-        {
-          "q": "[Placeholder] Surface Chemistry — Section B Q2: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "retards the rate of reaction",
+            "increases the rate of reaction",
+            "both increases and decreases the rate of reaction",
+            "none of these"
           ],
           "a": "C",
-          "e": "Placeholder explanation for Surface Chemistry — Section B Q2."
+          "e": "Positive catalyst increases the rate while negative catalyst decreases the rate of reaction."
+        },
+        {
+          "q": "A catalyst is a substance which—",
+          "o": [
+            "Increase the equilibrium concentration of the product",
+            "Change the equilibrium constant of reaction",
+            "Shortens the time to reach equilibrium",
+            "Supplies energy to the reaction."
+          ],
+          "a": "C",
+          "e": "A catalyst speeds up forward and backward reactions equally, shortening time to reach equilibrium without changing K."
         }
       ]
     },
     "sectionC": {
       "questions": [
         {
-          "q": "[Placeholder] Surface Chemistry — Section C Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Milk is an example of—",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "emulsion",
+            "suspension",
+            "sol",
+            "none of these"
           ],
-          "a": "C",
-          "e": "Placeholder explanation for Surface Chemistry — Section C Q1."
+          "a": "A",
+          "e": "Milk is an emulsion of liquid fat dispersed in water."
         },
         {
-          "q": "[Placeholder] Surface Chemistry — Section C Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Tyndall effect is observed in",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Solution",
+            "Precipitate",
+            "Sol",
+            "Vapours"
+          ],
+          "a": "C",
+          "e": "Colloidal sols scatter light and exhibit the Tyndall effect."
+        },
+        {
+          "q": "Tyndall effect is not found in",
+          "o": [
+            "sugar solution",
+            "colloidal solution of gold",
+            "suspension",
+            "emulsion"
+          ],
+          "a": "A",
+          "e": "Sugar solution is a true solution; its particles are too small to scatter light."
+        },
+        {
+          "q": "When NaCl solution is added to [Fe(OH)3] colloidal solution then—",
+          "o": [
+            "[Fe(OH)3]Fe3+ is formed",
+            "[Fe(OH)3]Cl- is formed",
+            "[Fe(OH)3]Na+ is formed",
+            "Fe(OH)3 is coagulated"
           ],
           "a": "D",
-          "e": "Placeholder explanation for Surface Chemistry — Section C Q2."
+          "e": "NaCl neutralises the charge on positively charged Fe(OH)3 sol, causing coagulation."
+        },
+        {
+          "q": "Which one of the following is a lyophilic colloid?",
+          "o": [
+            "Milk",
+            "Gum",
+            "Fog",
+            "Blood"
+          ],
+          "a": "B",
+          "e": "Gum is a macromolecular lyophilic colloid (solvent-loving)."
+        },
+        {
+          "q": "Which of the following is not a lyophilic colloid ?",
+          "o": [
+            "Milk",
+            "Gum",
+            "Fog",
+            "Blood"
+          ],
+          "a": "C",
+          "e": "Fog is an aerosol (liquid in gas) and is lyophobic in nature."
+        },
+        {
+          "q": "The size of the colloidal particles is in between which of the following?",
+          "o": [
+            "10^-7–10^-9 cm",
+            "10^-9–10^-11 cm",
+            "10^-5–10^-7 cm",
+            "10^-2–10^-3 cm"
+          ],
+          "a": "C",
+          "e": "Colloidal particle size is 1 nm–100 nm, i.e., 10^-5 to 10^-7 cm."
+        },
+        {
+          "q": "By which of the following processes colloidal sols are purified?",
+          "o": [
+            "Peptisation",
+            "Coagulation",
+            "Dialysis",
+            "Flocculation"
+          ],
+          "a": "C",
+          "e": "Dialysis removes dissolved electrolytes/impurities from colloidal sol through semipermeable membrane."
+        },
+        {
+          "q": "Milk is",
+          "o": [
+            "fat dispersed in water",
+            "water dispersed in fat",
+            "water dispersed in oil",
+            "fat dispersed in fat."
+          ],
+          "a": "A",
+          "e": "Milk is an oil-in-water emulsion: fat droplets dispersed in water."
+        },
+        {
+          "q": "Which of the following electrolytes is the least effective in causing coagulation of colloidal solution of ferric hydroxide?",
+          "o": [
+            "KBr",
+            "K2SO4",
+            "K2CrO4",
+            "K3[Fe(CN)6]"
+          ],
+          "a": "A",
+          "e": "Fe(OH)3 sol is positively charged; coagulating power increases with anion charge: Br− < SO4^2− ≈ CrO4^2− < [Fe(CN)6]^3−. KBr (Br−) is least effective."
+        },
+        {
+          "q": "Which of the following is an emulsifier?",
+          "o": [
+            "Soap",
+            "Oil",
+            "NaCl",
+            "Water"
+          ],
+          "a": "A",
+          "e": "Soap acts as an emulsifying agent stabilizing oil-water emulsion."
+        },
+        {
+          "q": "The size of colloidal particle is",
+          "o": [
+            "1 nm – 10 nm",
+            "10 nm – 100 nm",
+            "1 nm – 100 nm",
+            "10 nm – 1000 nm"
+          ],
+          "a": "D",
+          "e": "As per book answer key (D); colloidal particles generally lie in 1–100 nm range (10–1000 nm by book scale)."
+        },
+        {
+          "q": "Smoke is a colloidal state in which",
+          "o": [
+            "a gas is dispersed in solid",
+            "a solid is dispersed in gas",
+            "a gas is dispersed in gas",
+            "a liquid is dispersed in gas"
+          ],
+          "a": "B",
+          "e": "Smoke is an aerosol of solid particles (carbon/ash) dispersed in gas (air)."
+        },
+        {
+          "q": "Butter is an example of",
+          "o": [
+            "Gel",
+            "Emulsion",
+            "Sol",
+            "Foam"
+          ],
+          "a": "A",
+          "e": "Butter is an example of a gel (liquid dispersed in solid)."
         }
       ]
     }
