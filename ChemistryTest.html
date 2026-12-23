@@ -6,8 +6,6 @@
   window.__studycareErrors = [];
   var DEBUG_KEY = 'studycare_chem_debug';
   function isDebugOn(){ return false; }
-    b.textContent = '⚠️ JS ERROR:\n' + window.__studycareErrors.slice(-5).join('\n---\n');
-  }
   function logErr(msg){
     window.__studycareErrors.push(msg);
     if (window.__studycareErrors.length > 20) window.__studycareErrors.shift();
@@ -23,29 +21,12 @@
   });
 
   function showDebugModal(){ return; }
-
-  window.enableDebug = function(){};
-  window.disableDebug = function(){};
-
-  var _taps = 0, _lastTap = 0;
-  function bindHeroToggle(){
-    var badge = document.querySelector('.hero-badge');
-    if (!badge || badge.__debugBound) return;
-    badge.__debugBound = true;
-    badge.addEventListener('click', function(){
-      var now = Date.now();
-      if (now - _lastTap < 1200) _taps++; else _taps = 1;
-      _lastTap = now;
-      if (_taps >= 5){
-        _taps = 0;
-        if (isDebugOn()) window.disableDebug(); else window.enableDebug();
-      }
     });
   }
 
   function init(){
     bindHeroToggle();
-    setTimeout(function(){ bindHeroToggle(); /*/*buildDebugButtons();*/*/ }, 1200);
+    setTimeout(function(){ bindHeroToggle(); /*/*/*buildDebugButtons();*/*/*/ }, 1200);
     setTimeout(buildDebugButtons, 2500);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
@@ -2907,8 +2888,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798035654"></script>
-<script src="ai_questions.js?v=1798035654"></script>
+<script src="questions.js?v=1798035711"></script>
+<script src="ai_questions.js?v=1798035711"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -6534,7 +6515,7 @@ window.addEventListener('load', function() {
       const box = document.createElement('div');
       box.id = 'debug-info-box';
       box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;background:#0f172a;color:#fff;padding:14px;border-radius:12px;font-family:monospace;font-size:12px;z-index:999999;line-height:1.6;box-shadow:0 8px 24px rgba(0,0,0,.5);border:2px solid #10b981;';
-      let html = '<div style="font-weight:900;color:#10b981;margin-bottom:8px;">🔍 DEBUG INFO (tap to close)</div>';
+      let html = '';
       for (const [k, v] of Object.entries(info)) {
         const ok = v !== 'undefined' && v !== 'NONE' && v !== 'MISSING';
         const color = ok ? '#10b981' : '#ef4444';
@@ -9284,7 +9265,7 @@ window.addEventListener('load', function(){
       var box = document.createElement('div');
       box.id = 'chemistry-debug-info-box';
       box.style.cssText = 'position:fixed;top:10px;left:10px;right:10px;background:#0f172a;color:#fff;padding:14px;border-radius:12px;font-family:monospace;font-size:12px;z-index:999999;line-height:1.6;box-shadow:0 8px 24px rgba(0,0,0,.5);border:2px solid #10b981;max-height:60vh;overflow:auto;';
-      var html = '<div style="font-weight:900;color:#10b981;margin-bottom:8px;">🔍 DEBUG INFO (tap to close)</div>';
+      var html = '';
       for (var k in info) {
         var v = info[k];
         var ok = v !== 'undefined' && v !== 'NONE' && v !== 'MISSING' && v !== 'function missing';
