@@ -1,4 +1,4 @@
-// Chemistry PYQ data — real questions for Ch 1–5 + placeholders for ch6–ch16
+// Chemistry PYQ data — real questions for Ch 1–6 + placeholders for ch7–ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -1899,80 +1899,310 @@ const pyqData = {
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] General Principles and Processes of Isolation of Elements — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Galena is an ore of",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Sn",
+            "Pb",
+            "Si",
+            "Ag"
           ],
           "a": "B",
-          "e": "Placeholder explanation for General Principles and Processes of Isolation of Elements — Section A Q1."
+          "e": "Galena is PbS (lead sulphide), an ore of lead (Pb)."
         },
         {
-          "q": "[Placeholder] General Principles and Processes of Isolation of Elements — Section A Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "The metal always found in free state is:",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Gold",
+            "Silver",
+            "Copper",
+            "Sodium"
+          ],
+          "a": "A",
+          "e": "Gold (Au) is a noble metal always found in native/free state in nature."
+        },
+        {
+          "q": "The formula of copper pyrite is",
+          "o": [
+            "CuFeS",
+            "CuFeS2",
+            "Cu2S",
+            "Cu2FeS2"
+          ],
+          "a": "B",
+          "e": "Copper pyrite (chalcopyrite) is CuFeS2."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "o": [
+            "All ores are minerals",
+            "All minerals are ore",
+            "All alkalis are not bases",
+            "All of these"
+          ],
+          "a": "A",
+          "e": "Every ore is a mineral from which metal can be extracted profitably, so all ores are minerals."
+        },
+        {
+          "q": "Which one of the following is not an ore of zinc?",
+          "o": [
+            "Zinc blende",
+            "Calamine",
+            "Zincite",
+            "Bauxite"
+          ],
+          "a": "D",
+          "e": "Bauxite is an ore of aluminium (Al2O3·2H2O), not zinc."
+        },
+        {
+          "q": "Mineral from which metal is extracted, is called—",
+          "o": [
+            "Ore",
+            "Gangue",
+            "Slag",
+            "none of these"
+          ],
+          "a": "A",
+          "e": "A mineral from which a metal can be extracted profitably is called an ore."
+        },
+        {
+          "q": "Malachite is an ore of—",
+          "o": [
+            "Iron",
+            "Copper",
+            "Zinc",
+            "Silver"
+          ],
+          "a": "B",
+          "e": "Malachite is CuCO3·Cu(OH)2, an ore of copper."
+        },
+        {
+          "q": "Ore of aluminium is",
+          "o": [
+            "Bauxite",
+            "Haematite",
+            "Dolomite",
+            "None of these"
+          ],
+          "a": "A",
+          "e": "Bauxite (Al2O3·2H2O) is the main ore of aluminium."
+        },
+        {
+          "q": "The important ore of Aluminium (Al) is/are",
+          "o": [
+            "Bauxite",
+            "Cryolite",
+            "Feldspar",
+            "Malachite"
+          ],
+          "a": "A",
+          "e": "Bauxite is the chief/important ore of aluminium."
+        },
+        {
+          "q": "Sulphide ores are generally concentrated by which of the following?",
+          "o": [
+            "Gravity separation process",
+            "Magnetic separation process",
+            "Froth flotation process",
+            "Carbon reduction process"
           ],
           "a": "C",
-          "e": "Placeholder explanation for General Principles and Processes of Isolation of Elements — Section A Q2."
+          "e": "Sulphide ores are concentrated by froth flotation process using pine oil, xanthate, etc."
+        },
+        {
+          "q": "Pyrolusite is an ore of which of the following?",
+          "o": [
+            "Magnesium",
+            "Manganese",
+            "Zinc",
+            "Iron"
+          ],
+          "a": "B",
+          "e": "Pyrolusite is MnO2, an ore of manganese."
+        },
+        {
+          "q": "The important oxide ore of iron is",
+          "o": [
+            "Siderite",
+            "Haematite",
+            "Pyrite",
+            "Bauxite"
+          ],
+          "a": "B",
+          "e": "Haematite (Fe2O3) is the important oxide ore of iron."
+        },
+        {
+          "q": "Electrometallurgical process is used for the extraction of which of the following metals ?",
+          "o": [
+            "Iron",
+            "Lead",
+            "Silver",
+            "Sodium"
+          ],
+          "a": "D",
+          "e": "Highly reactive metals like Na, K, Ca, Mg, Al are extracted by electrometallurgy (electrolysis of molten salts)."
+        },
+        {
+          "q": "An ore having two different metal atoms is",
+          "o": [
+            "Haematite",
+            "Galena",
+            "Magnetite",
+            "Copper pyrite"
+          ],
+          "a": "D",
+          "e": "Copper pyrite (CuFeS2) contains two different metals: Cu and Fe."
+        },
+        {
+          "q": "Impurities present in an ore are called",
+          "o": [
+            "Flux",
+            "Gangue",
+            "Alloy",
+            "Slag"
+          ],
+          "a": "B",
+          "e": "Unwanted earthy impurities in an ore are called gangue or matrix."
+        },
+        {
+          "q": "Which of the following metals is extracted by leaching the ore with dilute cyanide solution?",
+          "o": [
+            "Silver",
+            "Titanium",
+            "Vanadium",
+            "Zinc"
+          ],
+          "a": "A",
+          "e": "Silver and gold are extracted by cyanide leaching (MacArthur-Forrest cyanide process)."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] General Principles and Processes of Isolation of Elements — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "The process of smelting involves reduction of metal oxide with",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Al",
+            "C",
+            "Mg",
+            "CO"
           ],
-          "a": "C",
-          "e": "Placeholder explanation for General Principles and Processes of Isolation of Elements — Section B Q1."
+          "a": "B",
+          "e": "Smelting involves reduction of roasted/calcined ore with carbon (coke) or CO."
         },
         {
-          "q": "[Placeholder] General Principles and Processes of Isolation of Elements — Section B Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Which of the following oxides is reduced in blast furnace?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Oxide of iron",
+            "Oxide of copper",
+            "Sodium oxide",
+            "Zinc oxide"
+          ],
+          "a": "A",
+          "e": "Iron oxide (haematite/magnetite) is reduced in a blast furnace using coke, limestone, and hot air."
+        },
+        {
+          "q": "Chief ore of Iron is—",
+          "o": [
+            "Magnetite",
+            "Siderite",
+            "Haematite",
+            "All"
+          ],
+          "a": "C",
+          "e": "Haematite (Fe2O3) is the chief/principal ore of iron."
+        },
+        {
+          "q": "Statement I—Zone refining of metals are based on the fractional crystallisation theory. Statement II—By Van Arkel method Titanium (Ti) and Germanium (Ge) are found in the highest degree of purity.",
+          "o": [
+            "Both the statements are true and statement II is the correct explanation of statement I.",
+            "Both the statements are true, but statement II not the correct explanation of statement I.",
+            "Statement I is true, but statement II is false.",
+            "Statement I is false, but statement II is true."
+          ],
+          "a": "C",
+          "e": "Zone refining is based on fractional crystallisation (I true). Van Arkel method gives ultra-pure Ti/Zr, not Ge (II false as per key)."
+        },
+        {
+          "q": "Which of the following metals is not extracted by the process of electrolysis ?",
+          "o": [
+            "Na",
+            "Mg",
+            "Al",
+            "Fe"
           ],
           "a": "D",
-          "e": "Placeholder explanation for General Principles and Processes of Isolation of Elements — Section B Q2."
+          "e": "Fe (iron) is extracted by smelting/reduction in blast furnace, not electrolysis."
+        },
+        {
+          "q": "Which of the following metals is purified by Hoope's process?",
+          "o": [
+            "Cu",
+            "Al",
+            "Fe",
+            "Zn"
+          ],
+          "a": "B",
+          "e": "Hoope's electrolytic refining process is used for purifying Aluminium (Al)."
+        },
+        {
+          "q": "The process of reduction of a metal oxide by carbon or carbon monoxide to the metal is called",
+          "o": [
+            "Smelting",
+            "Roasting",
+            "Calcination",
+            "Leaching"
+          ],
+          "a": "A",
+          "e": "Reduction of oxide ore to metal using C or CO at high temperature is called smelting."
+        },
+        {
+          "q": "Cyanide process is used for the extraction of which of the following metals ?",
+          "o": [
+            "Cr",
+            "Ag",
+            "Cu",
+            "Zn"
+          ],
+          "a": "B",
+          "e": "Cyanide process (leaching with NaCN) is used for extraction of silver (Ag) and gold."
+        },
+        {
+          "q": "The process of purification of metal represented by the following equation is called Ti + 2I2 --773K--> TiI4 --1675K--> Ti + 2I2",
+          "o": [
+            "Cupellation",
+            "Poling",
+            "Van Arkel",
+            "Zone refining"
+          ],
+          "a": "C",
+          "e": "This is Van Arkel-de Boer method (iodide process) for refining titanium."
+        },
+        {
+          "q": "Which of the following is a shape selective catalyst?",
+          "o": [
+            "V2O5",
+            "Cr2O3",
+            "MnO2",
+            "ZSM-5"
+          ],
+          "a": "D",
+          "e": "ZSM-5 is a zeolite used as a shape-selective catalyst."
+        },
+        {
+          "q": "In thermite process, reducing agent is",
+          "o": [
+            "C",
+            "Zn",
+            "Na",
+            "Al"
+          ],
+          "a": "D",
+          "e": "Thermite process uses aluminium powder as a strong reducing agent (aluminothermic process)."
         }
       ]
     },
     "sectionC": {
-      "questions": [
-        {
-          "q": "[Placeholder] General Principles and Processes of Isolation of Elements — Section C Q1: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "D",
-          "e": "Placeholder explanation for General Principles and Processes of Isolation of Elements — Section C Q1."
-        },
-        {
-          "q": "[Placeholder] General Principles and Processes of Isolation of Elements — Section C Q2: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "A",
-          "e": "Placeholder explanation for General Principles and Processes of Isolation of Elements — Section C Q2."
-        }
-      ]
+      "questions": []
     }
   },
   "ch7": {
