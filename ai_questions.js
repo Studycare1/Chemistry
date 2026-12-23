@@ -2689,94 +2689,469 @@ const aiData = {
     ]
   },
   "ch4": {
+    "title": "Ch 4 – Chemical Kinetics",
     "questions": [
       {
-        "q": "[Placeholder] Chemical Kinetics — AI Q1: Real question yahan aayega (photo se replace karna)",
+        "q": "For a reaction A -> B, the rate law is rate = k[A]². The order of the reaction is",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
+          "0",
+          "1",
+          "2",
+          "3"
         ],
         "a": "C",
-        "e": "Placeholder explanation for Chemical Kinetics — AI Q1."
+        "e": "Order = sum of powers in rate law = 2."
       },
       {
-        "q": "[Placeholder] Chemical Kinetics — AI Q2: Real question yahan aayega (photo se replace karna)",
+        "q": "The unit of zero-order rate constant is",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
+          "mol L⁻¹ s⁻¹",
+          "s⁻¹",
+          "L mol⁻¹ s⁻¹",
+          "L² mol⁻² s⁻¹"
         ],
-        "a": "D",
-        "e": "Placeholder explanation for Chemical Kinetics — AI Q2."
+        "a": "A",
+        "e": "For zero order: rate = k, unit mol L⁻¹ s⁻¹."
+      },
+      {
+        "q": "The unit of first-order rate constant is",
+        "o": [
+          "s⁻¹",
+          "mol L⁻¹ s⁻¹",
+          "L mol⁻¹ s⁻¹",
+          "L² mol⁻² s⁻¹"
+        ],
+        "a": "A",
+        "e": "First-order: k has unit s⁻¹."
+      },
+      {
+        "q": "The unit of second-order rate constant is",
+        "o": [
+          "L mol⁻¹ s⁻¹",
+          "s⁻¹",
+          "mol L⁻¹ s⁻¹",
+          "L² mol⁻² s⁻¹"
+        ],
+        "a": "A",
+        "e": "Second-order: L mol⁻¹ s⁻¹."
+      },
+      {
+        "q": "For a first-order reaction, the half-life is",
+        "o": [
+          "Independent of initial concentration",
+          "Proportional to [A]₀",
+          "Inversely proportional to [A]₀",
+          "Proportional to [A]₀²"
+        ],
+        "a": "A",
+        "e": "t₁/₂ = 0.693/k, independent of [A]₀."
+      },
+      {
+        "q": "For a zero-order reaction, the half-life is",
+        "o": [
+          "Proportional to [A]₀",
+          "Independent of [A]₀",
+          "Inversely proportional to [A]₀",
+          "Proportional to [A]₀²"
+        ],
+        "a": "A",
+        "e": "t₁/₂ = [A]₀/2k, proportional to [A]₀."
+      },
+      {
+        "q": "For a first-order reaction, the time required for 99.9% completion is approximately",
+        "o": [
+          "10 half-lives",
+          "3 half-lives",
+          "6 half-lives",
+          "2 half-lives"
+        ],
+        "a": "A",
+        "e": "0.1% remaining ~ 10 half-lives."
+      },
+      {
+        "q": "If the half-life of a first-order reaction is 10 min, the time for 75% completion is",
+        "o": [
+          "20 min",
+          "10 min",
+          "15 min",
+          "30 min"
+        ],
+        "a": "A",
+        "e": "75% completion = 2 half-lives = 20 min."
+      },
+      {
+        "q": "A first-order reaction is 50% complete in 20 minutes. The rate constant is",
+        "o": [
+          "0.03465 min⁻¹",
+          "0.693 min⁻¹",
+          "0.00693 min⁻¹",
+          "0.3465 min⁻¹"
+        ],
+        "a": "A",
+        "e": "k = 0.693/20 = 0.03465 min⁻¹."
+      },
+      {
+        "q": "The rate constant of a reaction doubles when the temperature is increased from 298 K to 308 K. The activation energy is approximately",
+        "o": [
+          "52.9 kJ mol⁻¹",
+          "5.29 kJ mol⁻¹",
+          "105.8 kJ mol⁻¹",
+          "26.5 kJ mol⁻¹"
+        ],
+        "a": "A",
+        "e": "Using Arrhenius, Ea ≈ 52.9 kJ/mol for doubling every 10 K."
+      },
+      {
+        "q": "The Arrhenius equation is",
+        "o": [
+          "k = A e^(−Ea/RT)",
+          "k = A e^(Ea/RT)",
+          "k = A RT/Ea",
+          "k = A e^(−RT/Ea)"
+        ],
+        "a": "A",
+        "e": "Arrhenius: k = A e^(−Ea/RT)."
+      },
+      {
+        "q": "The slope of the plot of ln k vs 1/T is",
+        "o": [
+          "−Ea/R",
+          "Ea/R",
+          "−Ea",
+          "Ea"
+        ],
+        "a": "A",
+        "e": "Slope = −Ea/R."
+      },
+      {
+        "q": "The slope of the plot of log₁₀ k vs 1/T is",
+        "o": [
+          "−Ea/(2.303R)",
+          "Ea/(2.303R)",
+          "−Ea/R",
+          "Ea/R"
+        ],
+        "a": "A",
+        "e": "Slope = −Ea/(2.303R)."
+      },
+      {
+        "q": "The intercept of ln k vs 1/T plot is",
+        "o": [
+          "ln A",
+          "A",
+          "−ln A",
+          "Ea/R"
+        ],
+        "a": "A",
+        "e": "Intercept = ln A (frequency factor)."
+      },
+      {
+        "q": "A catalyst increases the rate of reaction by",
+        "o": [
+          "Lowering the activation energy",
+          "Increasing activation energy",
+          "Increasing temperature",
+          "Increasing concentration"
+        ],
+        "a": "A",
+        "e": "Catalyst provides alternative path with lower Ea."
+      },
+      {
+        "q": "A catalyst at the end of the reaction is",
+        "o": [
+          "Unchanged in mass and chemical composition",
+          "Consumed completely",
+          "Changed in composition",
+          "Increased in mass"
+        ],
+        "a": "A",
+        "e": "Catalyst remains chemically unchanged."
+      },
+      {
+        "q": "A positive catalyst",
+        "o": [
+          "Increases the rate of reaction",
+          "Decreases the rate of reaction",
+          "Has no effect",
+          "Stops the reaction"
+        ],
+        "a": "A",
+        "e": "Positive catalyst increases rate."
+      },
+      {
+        "q": "A negative catalyst",
+        "o": [
+          "Decreases the rate of reaction",
+          "Increases the rate",
+          "Has no effect",
+          "Stops the reaction"
+        ],
+        "a": "A",
+        "e": "Negative catalyst (inhibitor) decreases rate."
+      },
+      {
+        "q": "A promoter is a substance that",
+        "o": [
+          "Increases the efficiency of a catalyst",
+          "Decreases the efficiency of a catalyst",
+          "Acts as a catalyst itself",
+          "Acts as a reactant"
+        ],
+        "a": "A",
+        "e": "Promoter increases catalyst efficiency."
+      },
+      {
+        "q": "A poison is a substance that",
+        "o": [
+          "Decreases the efficiency of a catalyst",
+          "Increases catalyst efficiency",
+          "Acts as catalyst",
+          "Inhibits reaction"
+        ],
+        "a": "A",
+        "e": "Poison (catalyst poison) decreases catalyst efficiency."
+      },
+      {
+        "q": "The molecularity of a reaction is",
+        "o": [
+          "Number of reacting species in an elementary step",
+          "Sum of powers in rate law",
+          "Order of reaction",
+          "Rate constant"
+        ],
+        "a": "A",
+        "e": "Molecularity = number of species colliding in elementary step."
+      },
+      {
+        "q": "The molecularity of a reaction can never be",
+        "o": [
+          "Fractional",
+          "Zero",
+          "One",
+          "Two"
+        ],
+        "a": "A",
+        "e": "Molecularity is always a whole number; never fractional or zero."
       },
       {
         "q": "The order of a reaction can be",
         "o": [
-          "Zero",
-          "Fractional",
-          "Negative",
-          "All of these"
+          "Zero, fractional, or negative",
+          "Only positive integer",
+          "Only zero",
+          "Only whole number"
         ],
-        "a": "D",
+        "a": "A",
         "e": "Order can be zero, fractional, negative, or integer."
       },
       {
-        "q": "The unit of rate constant for a first-order reaction is",
+        "q": "For a reaction A + B -> Products, the rate law is rate = k[A][B]. The overall order is",
         "o": [
-          "s−1",
-          "mol L−1 s−1",
-          "L mol−1 s−1",
-          "mol L−1"
+          "2",
+          "1",
+          "0",
+          "3"
         ],
         "a": "A",
-        "e": "For first-order: k has unit s−1."
+        "e": "Order = 1 + 1 = 2."
       },
       {
-        "q": "The half-life of a first-order reaction is",
+        "q": "For a reaction A + B -> Products, the rate law is rate = k[A]². The order with respect to B is",
         "o": [
-          "Independent of initial concentration",
-          "Proportional to initial concentration",
-          "Inversely proportional to initial concentration",
-          "Proportional to square of initial concentration"
+          "0",
+          "1",
+          "2",
+          "3"
         ],
         "a": "A",
-        "e": "t1/2 = 0.693/k (independent of [A]0)."
+        "e": "B not present in rate law -> order 0."
       },
       {
-        "q": "Which of the following is a catalyst that increases the rate of reaction by providing an alternative pathway?",
+        "q": "For a zero-order reaction, the plot of [A] vs time is",
         "o": [
-          "Positive catalyst",
-          "Negative catalyst",
-          "Inhibitor",
-          "Promoter"
+          "Straight line with negative slope",
+          "Exponential curve",
+          "Straight line with positive slope",
+          "Parabola"
         ],
         "a": "A",
-        "e": "Positive catalyst provides alternative path with lower Ea."
+        "e": "[A] = [A]₀ − kt, straight line."
       },
       {
-        "q": "The rate of a reaction is defined as",
+        "q": "For a first-order reaction, the plot of ln[A] vs time is",
+        "o": [
+          "Straight line with negative slope",
+          "Exponential curve",
+          "Straight line with positive slope",
+          "Parabola"
+        ],
+        "a": "A",
+        "e": "ln[A] = ln[A]₀ − kt."
+      },
+      {
+        "q": "For a first-order reaction, the plot of log[A] vs time is",
+        "o": [
+          "Straight line with slope −k/2.303",
+          "Straight line with slope −k",
+          "Straight line with slope +k",
+          "Curve"
+        ],
+        "a": "A",
+        "e": "log[A] = log[A]₀ − kt/2.303."
+      },
+      {
+        "q": "The rate of reaction is defined as",
         "o": [
           "Change in concentration per unit time",
           "Change in mass per unit time",
-          "Change in pressure per unit time",
-          "Change in temperature per unit time"
+          "Change in volume per unit time",
+          "Change in pressure per unit time"
         ],
         "a": "A",
-        "e": "Rate = change in concentration / time."
+        "e": "Rate = Δc/Δt."
       },
       {
-        "q": "Activation energy is the energy required to",
+        "q": "The average rate of reaction is",
         "o": [
-          "Form the activated complex",
-          "Break all bonds",
-          "Form products",
-          "Break the catalyst"
+          "Δ[R]/Δt",
+          "d[R]/dt",
+          "−d[R]/dt",
+          "R/t"
         ],
         "a": "A",
-        "e": "Ea is energy needed to form activated complex."
+        "e": "Average rate = Δ[R]/Δt."
+      },
+      {
+        "q": "The instantaneous rate of reaction is",
+        "o": [
+          "d[R]/dt",
+          "Δ[R]/Δt",
+          "R/t",
+          "[R]/t"
+        ],
+        "a": "A",
+        "e": "Instantaneous rate = d[R]/dt."
+      },
+      {
+        "q": "The rate of a reaction generally increases with",
+        "o": [
+          "Increase in temperature",
+          "Decrease in temperature",
+          "Increase in activation energy",
+          "Decrease in concentration"
+        ],
+        "a": "A",
+        "e": "Higher T -> more collisions with sufficient energy."
+      },
+      {
+        "q": "For a reaction, rate constant k = 1.2 × 10⁻² s⁻¹. The order is",
+        "o": [
+          "First",
+          "Zero",
+          "Second",
+          "Third"
+        ],
+        "a": "A",
+        "e": "Unit s⁻¹ -> first-order."
+      },
+      {
+        "q": "For a reaction, rate constant k = 1.2 × 10⁻² mol L⁻¹ s⁻¹. The order is",
+        "o": [
+          "Zero",
+          "First",
+          "Second",
+          "Third"
+        ],
+        "a": "A",
+        "e": "Unit mol L⁻¹ s⁻¹ -> zero-order."
+      },
+      {
+        "q": "For a reaction, rate constant k = 1.2 × 10⁻² L mol⁻¹ s⁻¹. The order is",
+        "o": [
+          "Second",
+          "Zero",
+          "First",
+          "Third"
+        ],
+        "a": "A",
+        "e": "Unit L mol⁻¹ s⁻¹ -> second-order."
+      },
+      {
+        "q": "The rate constant k is independent of",
+        "o": [
+          "Concentration of reactants",
+          "Temperature",
+          "Catalyst",
+          "Nature of reactants"
+        ],
+        "a": "A",
+        "e": "k depends on T, catalyst, nature, not concentration."
+      },
+      {
+        "q": "Which of the following is an example of a zero-order reaction?",
+        "o": [
+          "Photochemical combination of H₂ and Cl₂",
+          "Hydrolysis of ester",
+          "Decomposition of N₂O₅",
+          "Formation of HI"
+        ],
+        "a": "A",
+        "e": "Photochemical H₂ + Cl₂ is zero-order."
+      },
+      {
+        "q": "Which of the following is a first-order reaction?",
+        "o": [
+          "Decomposition of N₂O₅",
+          "Photochemical H₂ + Cl₂",
+          "Hydrolysis of ester in excess water",
+          "All of these"
+        ],
+        "a": "A",
+        "e": "Decomposition of N₂O₅ is first-order."
+      },
+      {
+        "q": "Hydrolysis of ester in acidic medium is an example of",
+        "o": [
+          "Pseudo first-order reaction",
+          "Zero-order reaction",
+          "Second-order reaction",
+          "Third-order reaction"
+        ],
+        "a": "A",
+        "e": "Excess water -> pseudo first-order."
+      },
+      {
+        "q": "The rate of a pseudo first-order reaction depends on",
+        "o": [
+          "Concentration of one reactant only (effectively)",
+          "Concentration of two reactants",
+          "Temperature only",
+          "Pressure only"
+        ],
+        "a": "A",
+        "e": "One reactant in large excess -> rate effectively depends on one concentration."
+      },
+      {
+        "q": "The rate-determining step is the",
+        "o": [
+          "Slowest step",
+          "Fastest step",
+          "First step always",
+          "Last step always"
+        ],
+        "a": "A",
+        "e": "Slowest step controls the overall rate."
+      },
+      {
+        "q": "The rate law is determined",
+        "o": [
+          "Experimentally",
+          "By stoichiometry",
+          "By molecularity",
+          "By order only"
+        ],
+        "a": "A",
+        "e": "Rate law must be determined experimentally."
       },
       {
         "q": "For a zero-order reaction, the rate is",
@@ -2790,92 +3165,246 @@ const aiData = {
         "e": "Zero-order: rate = k (independent of concentration)."
       },
       {
-        "q": "The Arrhenius equation is",
+        "q": "For a first-order reaction, the rate is",
         "o": [
-          "k = A e^(−Ea/RT)",
-          "k = A e^(Ea/RT)",
-          "k = A RT/Ea",
-          "k = A e^(−RT/Ea)"
+          "Proportional to concentration",
+          "Independent of concentration",
+          "Proportional to square of concentration",
+          "Inversely proportional to concentration"
         ],
         "a": "A",
-        "e": "k = A e^(−Ea/RT)."
+        "e": "First-order: rate ∝ [A]."
       },
       {
-        "q": "Which of the following is an example of a pseudo first-order reaction?",
+        "q": "For a second-order reaction, the rate is",
         "o": [
-          "Hydrolysis of ester in acidic medium",
-          "Decomposition of H2O2",
-          "Combustion of methane",
-          "Formation of HI from H2 and I2"
+          "Proportional to square of concentration",
+          "Proportional to concentration",
+          "Independent of concentration",
+          "Inversely proportional to concentration"
         ],
         "a": "A",
-        "e": "Ester hydrolysis in excess water is pseudo first-order."
-      },
-      {
-        "q": "The rate of reaction generally increases with",
-        "o": [
-          "Increase in temperature",
-          "Decrease in temperature",
-          "Increase in activation energy",
-          "Decrease in concentration"
-        ],
-        "a": "A",
-        "e": "Rate increases with temperature due to more collisions."
-      },
-      {
-        "q": "The molecularity of a reaction is",
-        "o": [
-          "Always a whole number",
-          "Always fractional",
-          "Always zero",
-          "Always negative"
-        ],
-        "a": "A",
-        "e": "Molecularity is always a whole number (number of species in elementary step)."
+        "e": "Second-order: rate ∝ [A]²."
       },
       {
         "q": "Which factor does NOT affect the rate of reaction?",
         "o": [
+          "Time",
           "Nature of reactants",
           "Temperature",
-          "Concentration of reactants",
-          "Time"
+          "Concentration of reactants"
         ],
-        "a": "D",
+        "a": "A",
         "e": "Rate is independent of time."
       },
       {
-        "q": "The half-life of a zero-order reaction is",
+        "q": "The relation between rate and rate constant for a first-order reaction is",
         "o": [
-          "Proportional to initial concentration",
-          "Independent of initial concentration",
-          "Inversely proportional to initial concentration",
-          "Proportional to square of initial concentration"
+          "Rate = k[A]",
+          "Rate = k",
+          "Rate = k[A]²",
+          "Rate = k/[A]"
         ],
         "a": "A",
-        "e": "t1/2 = [A]0/2k."
+        "e": "First-order: rate = k[A]."
       },
       {
-        "q": "A catalyst at the end of a reaction is",
+        "q": "The relation between rate and rate constant for a zero-order reaction is",
         "o": [
-          "Unchanged in mass and composition",
-          "Consumed completely",
-          "Changed in composition",
-          "Increased in mass"
+          "Rate = k",
+          "Rate = k[A]",
+          "Rate = k[A]²",
+          "Rate = k/[A]"
         ],
         "a": "A",
-        "e": "Catalyst remains chemically unchanged at the end."
+        "e": "Zero-order: rate = k."
       },
       {
-        "q": "The slope of ln k vs 1/T plot is",
+        "q": "The relation between rate and rate constant for a second-order reaction is",
         "o": [
-          "−Ea/R",
-          "Ea/R",
-          "−Ea",
-          "Ea"
+          "Rate = k[A]²",
+          "Rate = k",
+          "Rate = k[A]",
+          "Rate = k/[A]"
         ],
         "a": "A",
-        "e": "Slope = −Ea/R."
+        "e": "Second-order: rate = k[A]²."
+      },
+      {
+        "q": "For a reaction, the rate constant doubles when temperature increases from 298 K to 308 K. The activation energy is approximately",
+        "o": [
+          "52.9 kJ/mol",
+          "5.29 kJ/mol",
+          "105.8 kJ/mol",
+          "26.5 kJ/mol"
+        ],
+        "a": "A",
+        "e": "Using Arrhenius, Ea ≈ 52.9 kJ/mol."
+      },
+      {
+        "q": "The energy of activation for a reaction with rate constant k = 1.0 × 10⁻³ s⁻¹ at 300 K and k = 2.0 × 10⁻³ s⁻¹ at 310 K is approximately",
+        "o": [
+          "53 kJ/mol",
+          "5 kJ/mol",
+          "100 kJ/mol",
+          "200 kJ/mol"
+        ],
+        "a": "A",
+        "e": "Doubling of k over 10 K -> Ea ≈ 53 kJ/mol."
+      },
+      {
+        "q": "The collision theory of reaction rates is based on",
+        "o": [
+          "Effective collisions between molecules",
+          "Molecularity",
+          "Order",
+          "Activation energy only"
+        ],
+        "a": "A",
+        "e": "Collision theory: effective collisions (sufficient energy + proper orientation)."
+      },
+      {
+        "q": "Which of the following is an example of a reaction with zero activation energy?",
+        "o": [
+          "Ionic reactions in solution",
+          "Combustion of methane",
+          "Decomposition of N₂O₅",
+          "Hydrolysis of ester"
+        ],
+        "a": "A",
+        "e": "Ionic reactions in solution have zero or near-zero Ea."
+      },
+      {
+        "q": "The rate constant of a reaction is independent of",
+        "o": [
+          "Concentration of reactants",
+          "Temperature",
+          "Catalyst",
+          "Nature of reactants"
+        ],
+        "a": "A",
+        "e": "k depends on T, catalyst, nature, not concentration."
+      },
+      {
+        "q": "Which of the following is an example of a reaction with negative order?",
+        "o": [
+          "Reaction with inhibitor",
+          "Photochemical reaction",
+          "Zero-order reaction",
+          "First-order reaction"
+        ],
+        "a": "A",
+        "e": "Inhibitor can give negative order."
+      },
+      {
+        "q": "The half-life of a reaction is the time required for the reactant concentration to fall to",
+        "o": [
+          "Half of its initial value",
+          "Zero",
+          "One-fourth",
+          "Double"
+        ],
+        "a": "A",
+        "e": "t₁/₂: concentration becomes half."
+      },
+      {
+        "q": "The rate of a reaction is proportional to the product of concentrations of reactants raised to some powers, known as",
+        "o": [
+          "Rate law",
+          "Order of reaction",
+          "Molecularity",
+          "Half-life"
+        ],
+        "a": "A",
+        "e": "Rate law."
+      },
+      {
+        "q": "A catalyst that increases the rate of reaction is called",
+        "o": [
+          "Positive catalyst",
+          "Negative catalyst",
+          "Inhibitor",
+          "Promoter"
+        ],
+        "a": "A",
+        "e": "Positive catalyst."
+      },
+      {
+        "q": "A catalyst that decreases the rate of reaction is called",
+        "o": [
+          "Negative catalyst",
+          "Positive catalyst",
+          "Promoter",
+          "Activator"
+        ],
+        "a": "A",
+        "e": "Negative catalyst (inhibitor)."
+      },
+      {
+        "q": "The rate constant of a reaction is also called",
+        "o": [
+          "Specific rate constant",
+          "Velocity constant",
+          "Both",
+          "None"
+        ],
+        "a": "A",
+        "e": "Specific rate constant (velocity constant)."
+      },
+      {
+        "q": "The half-life of a first-order reaction is given by",
+        "o": [
+          "0.693/k",
+          "k/0.693",
+          "1/k",
+          "[A]₀/2k"
+        ],
+        "a": "A",
+        "e": "t₁/₂ = 0.693/k."
+      },
+      {
+        "q": "The half-life of a zero-order reaction is given by",
+        "o": [
+          "[A]₀/2k",
+          "0.693/k",
+          "k/0.693",
+          "1/k"
+        ],
+        "a": "A",
+        "e": "t₁/₂ = [A]₀/2k."
+      },
+      {
+        "q": "The unit of rate of reaction is",
+        "o": [
+          "mol L⁻¹ s⁻¹",
+          "s⁻¹",
+          "L mol⁻¹ s⁻¹",
+          "mol"
+        ],
+        "a": "A",
+        "e": "Rate unit: mol L⁻¹ s⁻¹."
+      },
+      {
+        "q": "The order of a reaction with rate law rate = k[A]^(1/2)[B] is",
+        "o": [
+          "1.5",
+          "1",
+          "2",
+          "0.5"
+        ],
+        "a": "A",
+        "e": "Order = 0.5 + 1 = 1.5."
+      },
+      {
+        "q": "The order of a reaction with rate law rate = k[A]^0[B] is",
+        "o": [
+          "1",
+          "0",
+          "2",
+          "0.5"
+        ],
+        "a": "A",
+        "e": "Order = 0 + 1 = 1."
       }
     ]
   },
