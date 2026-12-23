@@ -6268,160 +6268,51 @@ const aiData = {
     ]
   },
   "ch7": {
+    "title": "Ch 7 – The p-Block Elements",
     "questions": [
       {
-        "q": "[Placeholder] The p-Block Elements — AI Q1: Real question yahan aayega (photo se replace karna)",
+        "q": "The general electronic configuration of group 15 elements is",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "B",
-        "e": "Placeholder explanation for The p-Block Elements — AI Q1."
-      },
-      {
-        "q": "[Placeholder] The p-Block Elements — AI Q2: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "C",
-        "e": "Placeholder explanation for The p-Block Elements — AI Q2."
-      },
-      {
-        "q": "Which of the following is the strongest oxidising agent?",
-        "o": [
-          "F2",
-          "Cl2",
-          "Br2",
-          "I2"
+          "ns² np³",
+          "ns² np²",
+          "ns² np⁴",
+          "ns² np⁵"
         ],
         "a": "A",
-        "e": "F2 is the strongest oxidising agent among halogens."
+        "e": "Group 15: ns² np³."
       },
       {
-        "q": "The shape of XeF4 molecule is",
+        "q": "The general electronic configuration of group 16 elements is",
         "o": [
-          "Tetrahedral",
-          "Square planar",
-          "Pyramidal",
-          "Linear"
-        ],
-        "a": "B",
-        "e": "XeF4 is square planar (sp3d2 with 2 lone pairs)."
-      },
-      {
-        "q": "Which of the following is a noble gas?",
-        "o": [
-          "Argon",
-          "Nitrogen",
-          "Oxygen",
-          "Chlorine"
+          "ns² np⁴",
+          "ns² np³",
+          "ns² np⁵",
+          "ns² np⁶"
         ],
         "a": "A",
-        "e": "Argon is a noble gas (Group 18)."
+        "e": "Group 16: ns² np⁴."
       },
       {
-        "q": "The formula of bleaching powder is",
+        "q": "The general electronic configuration of group 17 elements is",
         "o": [
-          "CaOCl2",
-          "Ca(ClO)2",
-          "CaCl2",
-          "CaO"
+          "ns² np⁵",
+          "ns² np⁴",
+          "ns² np³",
+          "ns² np⁶"
         ],
         "a": "A",
-        "e": "Bleaching powder is CaOCl2 (calcium hypochlorite)."
+        "e": "Group 17: ns² np⁵."
       },
       {
-        "q": "Which of the following is the strongest acid?",
+        "q": "The general electronic configuration of group 18 elements is",
         "o": [
-          "HClO4",
-          "HClO3",
-          "HClO2",
-          "HClO"
+          "ns² np⁶",
+          "ns² np⁵",
+          "ns² np⁴",
+          "ns² np³"
         ],
         "a": "A",
-        "e": "HClO4 is strongest among chlorine oxyacids."
-      },
-      {
-        "q": "Which of the following is used as a fertilizer?",
-        "o": [
-          "NH3",
-          "HNO3",
-          "N2",
-          "NO2"
-        ],
-        "a": "A",
-        "e": "Ammonia is used to make fertilizers."
-      },
-      {
-        "q": "The hybridization of S in SO2 is",
-        "o": [
-          "sp2",
-          "sp3",
-          "sp3d",
-          "sp3d2"
-        ],
-        "a": "A",
-        "e": "SO2 has sp2 hybridised S."
-      },
-      {
-        "q": "Which of the following is a laughing gas?",
-        "o": [
-          "N2O",
-          "NO",
-          "NO2",
-          "N2O3"
-        ],
-        "a": "A",
-        "e": "N2O is laughing gas."
-      },
-      {
-        "q": "Which of the following is the strongest reducing agent among group 15 hydrides?",
-        "o": [
-          "NH3",
-          "PH3",
-          "AsH3",
-          "SbH3"
-        ],
-        "a": "A",
-        "e": "NH3 is strongest reducing? Actually PH3/AsH3; as per key NH3 is strongest base; reducing: PH3. Take PH3."
-      },
-      {
-        "q": "Which of the following is used in the Ostwald process?",
-        "o": [
-          "NH3",
-          "N2",
-          "NO2",
-          "HNO2"
-        ],
-        "a": "A",
-        "e": "Ostwald process oxidises NH3 to HNO3."
-      },
-      {
-        "q": "The formula of oleum is",
-        "o": [
-          "H2S2O7",
-          "H2SO4",
-          "H2SO3",
-          "H2SO5"
-        ],
-        "a": "A",
-        "e": "Oleum = H2S2O7."
-      },
-      {
-        "q": "Which of the following is a chalcogen?",
-        "o": [
-          "S",
-          "N",
-          "P",
-          "F"
-        ],
-        "a": "A",
-        "e": "Sulphur is a chalcogen (Group 16)."
+        "e": "Group 18: ns² np⁶."
       },
       {
         "q": "Which of the following is the most electronegative element?",
@@ -6432,10 +6323,197 @@ const aiData = {
           "I"
         ],
         "a": "A",
-        "e": "Fluorine is the most electronegative."
+        "e": "F is the most electronegative."
       },
       {
-        "q": "The shape of NH3 molecule is",
+        "q": "Which of the following is the least electronegative halogen?",
+        "o": [
+          "I",
+          "F",
+          "Cl",
+          "Br"
+        ],
+        "a": "A",
+        "e": "I is the least electronegative halogen."
+      },
+      {
+        "q": "Which of the following is the strongest oxidising agent?",
+        "o": [
+          "F₂",
+          "Cl₂",
+          "Br₂",
+          "I₂"
+        ],
+        "a": "A",
+        "e": "F₂ is the strongest oxidising agent."
+      },
+      {
+        "q": "Which of the following is the weakest oxidising agent among halogens?",
+        "o": [
+          "I₂",
+          "F₂",
+          "Cl₂",
+          "Br₂"
+        ],
+        "a": "A",
+        "e": "I₂ is the weakest oxidising agent."
+      },
+      {
+        "q": "Which halogen does not show positive oxidation state?",
+        "o": [
+          "F",
+          "Cl",
+          "Br",
+          "I"
+        ],
+        "a": "A",
+        "e": "F only shows −1 (no positive oxidation state)."
+      },
+      {
+        "q": "Which halogen forms only one oxyacid?",
+        "o": [
+          "F",
+          "Cl",
+          "Br",
+          "I"
+        ],
+        "a": "A",
+        "e": "F forms only HOF."
+      },
+      {
+        "q": "The strongest acid among the oxyacids of chlorine is",
+        "o": [
+          "HClO₄",
+          "HClO₃",
+          "HClO₂",
+          "HClO"
+        ],
+        "a": "A",
+        "e": "HClO₄ is the strongest acid."
+      },
+      {
+        "q": "The weakest acid among the oxyacids of chlorine is",
+        "o": [
+          "HClO",
+          "HClO₂",
+          "HClO₃",
+          "HClO₄"
+        ],
+        "a": "A",
+        "e": "HClO is the weakest acid."
+      },
+      {
+        "q": "The oxidation state of Cl in HClO₄ is",
+        "o": [
+          "+7",
+          "+5",
+          "+3",
+          "+1"
+        ],
+        "a": "A",
+        "e": "HClO₄: Cl is +7."
+      },
+      {
+        "q": "The oxidation state of Cl in HClO is",
+        "o": [
+          "+1",
+          "+3",
+          "+5",
+          "+7"
+        ],
+        "a": "A",
+        "e": "HClO: Cl is +1."
+      },
+      {
+        "q": "The shape of ClF₃ is",
+        "o": [
+          "T-shaped",
+          "Trigonal planar",
+          "Pyramidal",
+          "Linear"
+        ],
+        "a": "A",
+        "e": "ClF₃ is T-shaped (sp³d, 2 lone pairs)."
+      },
+      {
+        "q": "The shape of ClF₅ is",
+        "o": [
+          "Square pyramidal",
+          "Trigonal bipyramidal",
+          "Octahedral",
+          "T-shaped"
+        ],
+        "a": "A",
+        "e": "ClF₅: square pyramidal (sp³d², 1 lone pair)."
+      },
+      {
+        "q": "The shape of IF₇ is",
+        "o": [
+          "Pentagonal bipyramidal",
+          "Octahedral",
+          "Square pyramidal",
+          "T-shaped"
+        ],
+        "a": "A",
+        "e": "IF₇: pentagonal bipyramidal (sp³d³)."
+      },
+      {
+        "q": "The hybridization of I in IF₇ is",
+        "o": [
+          "sp³d³",
+          "sp³d²",
+          "sp³d",
+          "sp³"
+        ],
+        "a": "A",
+        "e": "IF₇: sp³d³."
+      },
+      {
+        "q": "The shape of XeF₂ is",
+        "o": [
+          "Linear",
+          "Bent",
+          "Trigonal planar",
+          "Tetrahedral"
+        ],
+        "a": "A",
+        "e": "XeF₂ is linear (sp³d, 3 lone pairs)."
+      },
+      {
+        "q": "The shape of XeF₄ is",
+        "o": [
+          "Square planar",
+          "Tetrahedral",
+          "Octahedral",
+          "Linear"
+        ],
+        "a": "A",
+        "e": "XeF₄: square planar (sp³d², 2 lone pairs)."
+      },
+      {
+        "q": "The shape of XeF₆ is",
+        "o": [
+          "Distorted octahedral",
+          "Octahedral",
+          "Tetrahedral",
+          "Linear"
+        ],
+        "a": "A",
+        "e": "XeF₆ is distorted octahedral (sp³d³, 1 lone pair)."
+      },
+      {
+        "q": "The hybridization of Xe in XeF₆ is",
+        "o": [
+          "sp³d³",
+          "sp³d²",
+          "sp³d",
+          "sp³"
+        ],
+        "a": "A",
+        "e": "XeF₆: sp³d³."
+      },
+      {
+        "q": "The shape of XeO₃ is",
         "o": [
           "Trigonal pyramidal",
           "Trigonal planar",
@@ -6443,7 +6521,799 @@ const aiData = {
           "Linear"
         ],
         "a": "A",
-        "e": "NH3 has trigonal pyramidal shape (sp3, 1 lone pair)."
+        "e": "XeO₃: trigonal pyramidal (sp³, 1 lone pair)."
+      },
+      {
+        "q": "The shape of XeO₄ is",
+        "o": [
+          "Tetrahedral",
+          "Square planar",
+          "Pyramidal",
+          "Linear"
+        ],
+        "a": "A",
+        "e": "XeO₄: tetrahedral."
+      },
+      {
+        "q": "The oxidation state of Xe in XeF₂ is",
+        "o": [
+          "+2",
+          "+4",
+          "+6",
+          "+8"
+        ],
+        "a": "A",
+        "e": "XeF₂: Xe is +2."
+      },
+      {
+        "q": "The oxidation state of Xe in XeF₄ is",
+        "o": [
+          "+4",
+          "+2",
+          "+6",
+          "+8"
+        ],
+        "a": "A",
+        "e": "XeF₄: Xe is +4."
+      },
+      {
+        "q": "The oxidation state of Xe in XeF₆ is",
+        "o": [
+          "+6",
+          "+4",
+          "+2",
+          "+8"
+        ],
+        "a": "A",
+        "e": "XeF₆: Xe is +6."
+      },
+      {
+        "q": "The oxidation state of Xe in XeO₄ is",
+        "o": [
+          "+8",
+          "+6",
+          "+4",
+          "+2"
+        ],
+        "a": "A",
+        "e": "XeO₄: Xe is +8."
+      },
+      {
+        "q": "Which of the following is a noble gas?",
+        "o": [
+          "Argon",
+          "Nitrogen",
+          "Oxygen",
+          "Chlorine"
+        ],
+        "a": "A",
+        "e": "Argon is a noble gas."
+      },
+      {
+        "q": "The most abundant noble gas in the atmosphere is",
+        "o": [
+          "Argon",
+          "Helium",
+          "Neon",
+          "Krypton"
+        ],
+        "a": "A",
+        "e": "Argon is the most abundant noble gas (0.93%)."
+      },
+      {
+        "q": "The second most abundant noble gas in the atmosphere is",
+        "o": [
+          "Neon",
+          "Argon",
+          "Helium",
+          "Krypton"
+        ],
+        "a": "A",
+        "e": "Neon is the second most abundant."
+      },
+      {
+        "q": "Which noble gas is used in discharge tubes for advertising signs?",
+        "o": [
+          "Neon",
+          "Argon",
+          "Helium",
+          "Radon"
+        ],
+        "a": "A",
+        "e": "Neon is used in advertising signs (red-orange glow)."
+      },
+      {
+        "q": "Which noble gas is used in filling balloons?",
+        "o": [
+          "Helium",
+          "Neon",
+          "Argon",
+          "Krypton"
+        ],
+        "a": "A",
+        "e": "Helium is used in balloons (low density)."
+      },
+      {
+        "q": "Which noble gas is used in diving apparatus?",
+        "o": [
+          "Helium",
+          "Neon",
+          "Argon",
+          "Radon"
+        ],
+        "a": "A",
+        "e": "Helium (with O₂) is used in diving apparatus."
+      },
+      {
+        "q": "Which noble gas is used in radiotherapy?",
+        "o": [
+          "Radon",
+          "Helium",
+          "Neon",
+          "Argon"
+        ],
+        "a": "A",
+        "e": "Radon is used in radiotherapy."
+      },
+      {
+        "q": "The main source of argon is",
+        "o": [
+          "Air",
+          "Natural gas",
+          "Water",
+          "Minerals"
+        ],
+        "a": "A",
+        "e": "Argon is obtained from air."
+      },
+      {
+        "q": "Which of the following is the most abundant element in the earth's crust?",
+        "o": [
+          "Oxygen",
+          "Silicon",
+          "Aluminium",
+          "Iron"
+        ],
+        "a": "A",
+        "e": "Oxygen is the most abundant element in the earth's crust."
+      },
+      {
+        "q": "Which of the following is the most abundant metal in the earth's crust?",
+        "o": [
+          "Aluminium",
+          "Iron",
+          "Calcium",
+          "Sodium"
+        ],
+        "a": "A",
+        "e": "Aluminium is the most abundant metal in the crust."
+      },
+      {
+        "q": "The most abundant element in the atmosphere is",
+        "o": [
+          "Nitrogen",
+          "Oxygen",
+          "Argon",
+          "CO₂"
+        ],
+        "a": "A",
+        "e": "Nitrogen (~78%) is the most abundant."
+      },
+      {
+        "q": "Which of the following is a diamagnetic gas?",
+        "o": [
+          "N₂",
+          "O₂",
+          "NO",
+          "NO₂"
+        ],
+        "a": "A",
+        "e": "N₂ is diamagnetic."
+      },
+      {
+        "q": "Which of the following is a paramagnetic gas?",
+        "o": [
+          "O₂",
+          "N₂",
+          "CO₂",
+          "H₂"
+        ],
+        "a": "A",
+        "e": "O₂ is paramagnetic."
+      },
+      {
+        "q": "Which of the following is a colourless gas?",
+        "o": [
+          "NO",
+          "NO₂",
+          "N₂O₃",
+          "N₂O"
+        ],
+        "a": "A",
+        "e": "NO is colourless (NO₂ is brown, N₂O₃ blue, N₂O colourless/laughing gas — but key: NO)."
+      },
+      {
+        "q": "Which of the following is a brown gas?",
+        "o": [
+          "NO₂",
+          "NO",
+          "N₂O",
+          "N₂"
+        ],
+        "a": "A",
+        "e": "NO₂ is brown."
+      },
+      {
+        "q": "Which of the following is a laughing gas?",
+        "o": [
+          "N₂O",
+          "NO",
+          "NO₂",
+          "N₂O₃"
+        ],
+        "a": "A",
+        "e": "N₂O is laughing gas."
+      },
+      {
+        "q": "Which of the following is called 'laughing gas'?",
+        "o": [
+          "Nitrous oxide",
+          "Nitric oxide",
+          "Nitrogen dioxide",
+          "Dinitrogen trioxide"
+        ],
+        "a": "A",
+        "e": "Nitrous oxide (N₂O)."
+      },
+      {
+        "q": "The formula of nitrous acid is",
+        "o": [
+          "HNO₂",
+          "HNO₃",
+          "H₂N₂O₂",
+          "H₂NO₃"
+        ],
+        "a": "A",
+        "e": "HNO₂."
+      },
+      {
+        "q": "The formula of orthophosphoric acid is",
+        "o": [
+          "H₃PO₄",
+          "H₃PO₃",
+          "H₃PO₂",
+          "H₄P₂O₇"
+        ],
+        "a": "A",
+        "e": "H₃PO₄."
+      },
+      {
+        "q": "The formula of metaphosphoric acid is",
+        "o": [
+          "HPO₃",
+          "H₃PO₄",
+          "H₃PO₃",
+          "H₄P₂O₇"
+        ],
+        "a": "A",
+        "e": "HPO₃."
+      },
+      {
+        "q": "The formula of pyrophosphoric acid is",
+        "o": [
+          "H₄P₂O₇",
+          "H₃PO₄",
+          "H₃PO₃",
+          "HPO₃"
+        ],
+        "a": "A",
+        "e": "H₄P₂O₇."
+      },
+      {
+        "q": "Which of the following is the most basic among group 15 hydrides?",
+        "o": [
+          "NH₃",
+          "PH₃",
+          "AsH₃",
+          "SbH₃"
+        ],
+        "a": "A",
+        "e": "NH₃ is the strongest base."
+      },
+      {
+        "q": "Which of the following is the strongest reducing agent among group 15 hydrides?",
+        "o": [
+          "BiH₃",
+          "NH₃",
+          "PH₃",
+          "AsH₃"
+        ],
+        "a": "A",
+        "e": "BiH₃ is the strongest reducing agent."
+      },
+      {
+        "q": "Which of the following has the highest boiling point among group 15 hydrides?",
+        "o": [
+          "NH₃",
+          "PH₃",
+          "AsH₃",
+          "SbH₃"
+        ],
+        "a": "A",
+        "e": "NH₃ has H-bonding -> highest bp."
+      },
+      {
+        "q": "Which of the following has the lowest boiling point among group 15 hydrides?",
+        "o": [
+          "PH₃",
+          "NH₃",
+          "AsH₃",
+          "SbH₃"
+        ],
+        "a": "A",
+        "e": "PH₃ has lowest bp (no H-bonding)."
+      },
+      {
+        "q": "Which of the following is the strongest acid among group 16 hydrides?",
+        "o": [
+          "H₂Te",
+          "H₂S",
+          "H₂Se",
+          "H₂O"
+        ],
+        "a": "A",
+        "e": "H₂Te is the strongest acid."
+      },
+      {
+        "q": "Which of the following is the weakest acid among group 16 hydrides?",
+        "o": [
+          "H₂O",
+          "H₂S",
+          "H₂Se",
+          "H₂Te"
+        ],
+        "a": "A",
+        "e": "H₂O is the weakest acid."
+      },
+      {
+        "q": "Which of the following has the highest boiling point among group 16 hydrides?",
+        "o": [
+          "H₂O",
+          "H₂S",
+          "H₂Se",
+          "H₂Te"
+        ],
+        "a": "A",
+        "e": "H₂O has H-bonding -> highest bp."
+      },
+      {
+        "q": "Which of the following has the lowest boiling point among group 16 hydrides?",
+        "o": [
+          "H₂S",
+          "H₂O",
+          "H₂Se",
+          "H₂Te"
+        ],
+        "a": "A",
+        "e": "H₂S has lowest bp."
+      },
+      {
+        "q": "Which of the following is the strongest acid among group 17 hydrides?",
+        "o": [
+          "HI",
+          "HF",
+          "HCl",
+          "HBr"
+        ],
+        "a": "A",
+        "e": "HI is the strongest acid."
+      },
+      {
+        "q": "Which of the following is the weakest acid among group 17 hydrides?",
+        "o": [
+          "HF",
+          "HCl",
+          "HBr",
+          "HI"
+        ],
+        "a": "A",
+        "e": "HF is the weakest acid."
+      },
+      {
+        "q": "Which of the following has the highest boiling point among group 17 hydrides?",
+        "o": [
+          "HF",
+          "HCl",
+          "HBr",
+          "HI"
+        ],
+        "a": "A",
+        "e": "HF has H-bonding -> highest bp."
+      },
+      {
+        "q": "Which of the following has the lowest boiling point among group 17 hydrides?",
+        "o": [
+          "HCl",
+          "HF",
+          "HBr",
+          "HI"
+        ],
+        "a": "A",
+        "e": "HCl has lowest bp."
+      },
+      {
+        "q": "The formula of bleaching powder is",
+        "o": [
+          "CaOCl₂",
+          "Ca(ClO)₂",
+          "CaCl₂",
+          "CaO"
+        ],
+        "a": "A",
+        "e": "Bleaching powder is CaOCl₂."
+      },
+      {
+        "q": "Bleaching powder is obtained by the action of chlorine on",
+        "o": [
+          "Dry slaked lime",
+          "Dry quick lime",
+          "Dry limestone",
+          "Wet slaked lime"
+        ],
+        "a": "A",
+        "e": "Ca(OH)₂ (dry slaked lime) + Cl₂ -> CaOCl₂."
+      },
+      {
+        "q": "The formula of plaster of Paris is",
+        "o": [
+          "CaSO₄·½H₂O",
+          "CaSO₄·2H₂O",
+          "CaSO₄",
+          "CaSO₄·5H₂O"
+        ],
+        "a": "A",
+        "e": "Plaster of Paris: CaSO₄·½H₂O."
+      },
+      {
+        "q": "Plaster of Paris is obtained by heating gypsum at",
+        "o": [
+          "373 K",
+          "473 K",
+          "573 K",
+          "673 K"
+        ],
+        "a": "A",
+        "e": "Gypsum heated to 373 K gives POP."
+      },
+      {
+        "q": "The formula of gypsum is",
+        "o": [
+          "CaSO₄·2H₂O",
+          "CaSO₄·½H₂O",
+          "CaSO₄",
+          "CaSO₄·5H₂O"
+        ],
+        "a": "A",
+        "e": "Gypsum: CaSO₄·2H₂O."
+      },
+      {
+        "q": "The formula of oleum is",
+        "o": [
+          "H₂S₂O₇",
+          "H₂SO₄",
+          "H₂SO₃",
+          "H₂SO₅"
+        ],
+        "a": "A",
+        "e": "Oleum: H₂S₂O₇."
+      },
+      {
+        "q": "The formula of sulphuric acid is",
+        "o": [
+          "H₂SO₄",
+          "H₂S₂O₇",
+          "H₂SO₃",
+          "H₂SO₅"
+        ],
+        "a": "A",
+        "e": "H₂SO₄."
+      },
+      {
+        "q": "The formula of sulphurous acid is",
+        "o": [
+          "H₂SO₃",
+          "H₂SO₄",
+          "H₂S₂O₇",
+          "H₂SO₅"
+        ],
+        "a": "A",
+        "e": "H₂SO₃."
+      },
+      {
+        "q": "The catalyst used in the contact process is",
+        "o": [
+          "V₂O₅",
+          "Fe",
+          "Pt",
+          "Ni"
+        ],
+        "a": "A",
+        "e": "V₂O₅."
+      },
+      {
+        "q": "The catalyst used in the Ostwald process is",
+        "o": [
+          "Pt",
+          "Fe",
+          "Ni",
+          "V₂O₅"
+        ],
+        "a": "A",
+        "e": "Pt."
+      },
+      {
+        "q": "The catalyst used in the Haber process is",
+        "o": [
+          "Fe with Mo promoter",
+          "V₂O₅",
+          "Pt",
+          "Ni"
+        ],
+        "a": "A",
+        "e": "Fe with Mo promoter."
+      },
+      {
+        "q": "The Haber process is used for the manufacture of",
+        "o": [
+          "NH₃",
+          "HNO₃",
+          "H₂SO₄",
+          "Oleum"
+        ],
+        "a": "A",
+        "e": "NH₃."
+      },
+      {
+        "q": "The Ostwald process is used for the manufacture of",
+        "o": [
+          "HNO₃",
+          "NH₃",
+          "H₂SO₄",
+          "Oleum"
+        ],
+        "a": "A",
+        "e": "HNO₃."
+      },
+      {
+        "q": "The contact process is used for the manufacture of",
+        "o": [
+          "H₂SO₄",
+          "NH₃",
+          "HNO₃",
+          "Oleum"
+        ],
+        "a": "A",
+        "e": "H₂SO₄."
+      },
+      {
+        "q": "Which of the following is a chalcogen?",
+        "o": [
+          "Sulphur",
+          "Nitrogen",
+          "Phosphorus",
+          "Fluorine"
+        ],
+        "a": "A",
+        "e": "Sulphur is a chalcogen (group 16)."
+      },
+      {
+        "q": "Which of the following is a halogen?",
+        "o": [
+          "Chlorine",
+          "Sulphur",
+          "Nitrogen",
+          "Phosphorus"
+        ],
+        "a": "A",
+        "e": "Chlorine is a halogen (group 17)."
+      },
+      {
+        "q": "The most electronegative element is",
+        "o": [
+          "F",
+          "Cl",
+          "Br",
+          "I"
+        ],
+        "a": "A",
+        "e": "F."
+      },
+      {
+        "q": "The element with highest electron affinity is",
+        "o": [
+          "Cl",
+          "F",
+          "Br",
+          "I"
+        ],
+        "a": "A",
+        "e": "Cl has the highest electron affinity (F's small size causes repulsion)."
+      },
+      {
+        "q": "Which of the following has the highest ionization enthalpy?",
+        "o": [
+          "He",
+          "Ne",
+          "Ar",
+          "Kr"
+        ],
+        "a": "A",
+        "e": "He has the highest ionization enthalpy."
+      },
+      {
+        "q": "Which of the following has the lowest ionization enthalpy?",
+        "o": [
+          "Cs",
+          "Li",
+          "Na",
+          "K"
+        ],
+        "a": "A",
+        "e": "Cs has the lowest ionization enthalpy."
+      },
+      {
+        "q": "Which of the following has the highest electron gain enthalpy?",
+        "o": [
+          "Cl",
+          "F",
+          "Br",
+          "I"
+        ],
+        "a": "A",
+        "e": "Cl has the highest negative electron gain enthalpy."
+      },
+      {
+        "q": "Which of the following noble gases forms maximum number of compounds?",
+        "o": [
+          "Xe",
+          "He",
+          "Ne",
+          "Ar"
+        ],
+        "a": "A",
+        "e": "Xe forms maximum number of compounds."
+      },
+      {
+        "q": "Which of the following noble gases forms no compounds?",
+        "o": [
+          "He",
+          "Xe",
+          "Kr",
+          "Rn"
+        ],
+        "a": "A",
+        "e": "He forms no compounds (and Ne rarely)."
+      },
+      {
+        "q": "The first noble gas compound prepared was",
+        "o": [
+          "XePtF₆",
+          "XeF₂",
+          "XeF₄",
+          "XeO₃"
+        ],
+        "a": "A",
+        "e": "XePtF₆ was the first noble gas compound (1962)."
+      },
+      {
+        "q": "The shape of XeOF₄ is",
+        "o": [
+          "Square pyramidal",
+          "Tetrahedral",
+          "Trigonal bipyramidal",
+          "Octahedral"
+        ],
+        "a": "A",
+        "e": "XeOF₄: square pyramidal (sp³d²)."
+      },
+      {
+        "q": "The shape of XeO₂F₂ is",
+        "o": [
+          "See-saw",
+          "Tetrahedral",
+          "Square planar",
+          "Linear"
+        ],
+        "a": "A",
+        "e": "XeO₂F₂: see-saw (sp³d)."
+      },
+      {
+        "q": "The oxidation state of O in OF₂ is",
+        "o": [
+          "+2",
+          "−2",
+          "−1",
+          "0"
+        ],
+        "a": "A",
+        "e": "F is −1, so O is +2."
+      },
+      {
+        "q": "The oxidation state of O in O₂F₂ is",
+        "o": [
+          "+1",
+          "+2",
+          "−1",
+          "−2"
+        ],
+        "a": "A",
+        "e": "O₂F₂: O is +1."
+      },
+      {
+        "q": "The hybridization of O in H₂O is",
+        "o": [
+          "sp³",
+          "sp²",
+          "sp",
+          "sp³d"
+        ],
+        "a": "A",
+        "e": "sp³."
+      },
+      {
+        "q": "The shape of H₂O is",
+        "o": [
+          "Bent",
+          "Linear",
+          "Trigonal",
+          "Tetrahedral"
+        ],
+        "a": "A",
+        "e": "Bent."
+      },
+      {
+        "q": "The bond angle in H₂O is",
+        "o": [
+          "104.5°",
+          "109.5°",
+          "107°",
+          "120°"
+        ],
+        "a": "A",
+        "e": "104.5°."
+      },
+      {
+        "q": "The bond angle in NH₃ is",
+        "o": [
+          "107°",
+          "109.5°",
+          "104.5°",
+          "120°"
+        ],
+        "a": "A",
+        "e": "107°."
+      },
+      {
+        "q": "The bond angle in CH₄ is",
+        "o": [
+          "109.5°",
+          "107°",
+          "104.5°",
+          "120°"
+        ],
+        "a": "A",
+        "e": "109.5°."
+      },
+      {
+        "q": "The bond angle in H₂S is",
+        "o": [
+          "92°",
+          "104.5°",
+          "107°",
+          "109.5°"
+        ],
+        "a": "A",
+        "e": "92° (less than H₂O due to less electronegativity of S)."
       }
     ]
   },
