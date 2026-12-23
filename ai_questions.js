@@ -8815,6 +8815,28 @@ const aiData = {
         ],
         "a": "A",
         "e": "Ce."
+      },
+      {
+        "q": "Which of the following ions has a 3d⁵ electronic configuration?",
+        "o": [
+          "Mn²⁺",
+          "Fe²⁺",
+          "Co²⁺",
+          "Ni²⁺"
+        ],
+        "a": "A",
+        "e": "Mn²⁺: 3d⁵."
+      },
+      {
+        "q": "Which of the following transition metal ions is colourless in aqueous solution?",
+        "o": [
+          "Sc³⁺",
+          "Ti³⁺",
+          "V³⁺",
+          "Cr³⁺"
+        ],
+        "a": "A",
+        "e": "Sc³⁺ (3d⁰) is colourless."
       }
     ]
   },
@@ -10970,6 +10992,61 @@ const aiData = {
         ],
         "a": "A",
         "e": "Chloromethane."
+      },
+      {
+        "q": "Which of the following reactions is an example of nucleophilic substitution?",
+        "o": [
+          "R-X + OH⁻ -> R-OH + X⁻",
+          "R-X + alc. KOH -> alkene",
+          "R-X + Mg -> Grignard",
+          "R-X + Zn -> R-R"
+        ],
+        "a": "A",
+        "e": "Nucleophilic substitution."
+      },
+      {
+        "q": "The product of reaction of ethyl bromide with alcoholic KOH is",
+        "o": [
+          "Ethene",
+          "Ethanol",
+          "Ethane",
+          "Diethyl ether"
+        ],
+        "a": "A",
+        "e": "Ethene."
+      },
+      {
+        "q": "The product of reaction of ethyl bromide with aqueous KOH is",
+        "o": [
+          "Ethanol",
+          "Ethene",
+          "Ethane",
+          "Diethyl ether"
+        ],
+        "a": "A",
+        "e": "Ethanol."
+      },
+      {
+        "q": "The product of reaction of ethyl bromide with Mg in dry ether followed by H₂O is",
+        "o": [
+          "Ethane",
+          "Ethene",
+          "Ethanol",
+          "Ethanal"
+        ],
+        "a": "A",
+        "e": "Ethane."
+      },
+      {
+        "q": "Which of the following alkyl halides undergoes SN2 reaction fastest?",
+        "o": [
+          "CH₃Cl",
+          "(CH₃)₂CHCl",
+          "(CH₃)₃CCl",
+          "C₆H₅Cl"
+        ],
+        "a": "A",
+        "e": "Primary methyl chloride."
       }
     ]
   },
@@ -13026,6 +13103,138 @@ const aiData = {
         ],
         "a": "A",
         "e": "Pyruvic acid."
+      },
+      {
+        "q": "Which of the following is a ketone?",
+        "o": [
+          "Propanone",
+          "Ethanal",
+          "Methanal",
+          "Ethanoic acid"
+        ],
+        "a": "A",
+        "e": "Propanone."
+      },
+      {
+        "q": "Which of the following is an aldehyde?",
+        "o": [
+          "Ethanal",
+          "Propanone",
+          "Ethanoic acid",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Ethanal."
+      },
+      {
+        "q": "Which of the following is a carboxylic acid?",
+        "o": [
+          "Ethanoic acid",
+          "Ethanal",
+          "Methanol",
+          "Propanone"
+        ],
+        "a": "A",
+        "e": "Ethanoic acid."
+      },
+      {
+        "q": "Which of the following compounds gives a positive iodoform test?",
+        "o": [
+          "Ethanal",
+          "Methanal",
+          "Benzoic acid",
+          "Ethanol"
+        ],
+        "a": "A",
+        "e": "Ethanal has CH₃CO- group."
+      },
+      {
+        "q": "Which of the following compounds does not give a positive Tollen's test?",
+        "o": [
+          "Acetone",
+          "Ethanal",
+          "Methanal",
+          "Benzaldehyde"
+        ],
+        "a": "A",
+        "e": "Ketones do not give Tollen's test."
+      },
+      {
+        "q": "Which of the following reagents is used in the Rosenmund reduction?",
+        "o": [
+          "H₂/Pd-BaSO₄",
+          "Zn-Hg/HCl",
+          "NH₂NH₂/KOH",
+          "LiAlH₄"
+        ],
+        "a": "A",
+        "e": "H₂/Pd-BaSO₄."
+      },
+      {
+        "q": "Which of the following reagents is used in Clemmensen reduction?",
+        "o": [
+          "Zn-Hg/HCl",
+          "H₂/Pd-BaSO₄",
+          "NH₂NH₂/KOH",
+          "LiAlH₄"
+        ],
+        "a": "A",
+        "e": "Zn-Hg/HCl."
+      },
+      {
+        "q": "Which of the following reagents is used in Wolff-Kishner reduction?",
+        "o": [
+          "NH₂NH₂/KOH",
+          "H₂/Pd-BaSO₄",
+          "Zn-Hg/HCl",
+          "LiAlH₄"
+        ],
+        "a": "A",
+        "e": "NH₂NH₂/KOH."
+      },
+      {
+        "q": "The IUPAC name of CH₃CH₂CHO is",
+        "o": [
+          "Propanal",
+          "Ethanal",
+          "Butanal",
+          "Propanone"
+        ],
+        "a": "A",
+        "e": "Propanal."
+      },
+      {
+        "q": "The IUPAC name of CH₃CH₂COOH is",
+        "o": [
+          "Propanoic acid",
+          "Ethanoic acid",
+          "Butanoic acid",
+          "Methanoic acid"
+        ],
+        "a": "A",
+        "e": "Propanoic acid."
+      },
+      {
+        "q": "The IUPAC name of CH₃COCH₂CH₃ is",
+        "o": [
+          "Butanone",
+          "Propanone",
+          "Pentanal",
+          "Butanal"
+        ],
+        "a": "A",
+        "e": "Butanone."
+      },
+      {
+        "q": "Which of the following is an aromatic carboxylic acid?",
+        "o": [
+          "Benzoic acid",
+          "Benzaldehyde",
+          "Phenol",
+          "Toluene"
+        ],
+        "a": "A",
+        "e": "Benzoic acid."
       }
     ]
   },
@@ -13581,6 +13790,501 @@ const aiData = {
         ],
         "a": "A",
         "e": "Orange dye."
+      },
+      {
+        "q": "The general formula of aliphatic amine is",
+        "o": [
+          "CnH2n+3N",
+          "CnH2n+1N",
+          "CnH2n+2N",
+          "CnH2nN"
+        ],
+        "a": "A",
+        "e": "CnH2n+3N."
+      },
+      {
+        "q": "Which of the following is a primary aromatic amine?",
+        "o": [
+          "C₆H₅NH₂",
+          "C₆H₅NHCH₃",
+          "C₆H₅N(CH₃)₂",
+          "C₆H₅CN"
+        ],
+        "a": "A",
+        "e": "Aniline."
+      },
+      {
+        "q": "Which of the following is a secondary aromatic amine?",
+        "o": [
+          "C₆H₅NHCH₃",
+          "C₆H₅NH₂",
+          "C₆H₅N(CH₃)₂",
+          "C₆H₅CN"
+        ],
+        "a": "A",
+        "e": "N-Methylaniline."
+      },
+      {
+        "q": "Which of the following is a tertiary aromatic amine?",
+        "o": [
+          "C₆H₅N(CH₃)₂",
+          "C₆H₅NH₂",
+          "C₆H₅NHCH₃",
+          "C₆H₅CN"
+        ],
+        "a": "A",
+        "e": "N,N-Dimethylaniline."
+      },
+      {
+        "q": "Which of the following is used as a diazotizing agent?",
+        "o": [
+          "NaNO₂ + HCl",
+          "HNO₃ + H₂SO₄",
+          "Br₂ + KOH",
+          "LiAlH₄"
+        ],
+        "a": "A",
+        "e": "NaNO₂ + HCl at 0–5°C."
+      },
+      {
+        "q": "The reaction of a primary amine with nitrous acid gives",
+        "o": [
+          "Alcohol + N₂",
+          "Alkane + N₂O",
+          "Aldehyde + N₂",
+          "Acid + N₂"
+        ],
+        "a": "A",
+        "e": "R-OH + N₂."
+      },
+      {
+        "q": "The reaction of a secondary amine with nitrous acid gives",
+        "o": [
+          "N-Nitrosamine",
+          "Alcohol + N₂",
+          "Alkane + N₂O",
+          "Aldehyde + N₂"
+        ],
+        "a": "A",
+        "e": "N-Nitrosamine."
+      },
+      {
+        "q": "The reaction of a tertiary amine with nitrous acid gives",
+        "o": [
+          "No visible reaction",
+          "Alcohol + N₂",
+          "Alkane + N₂O",
+          "Aldehyde + N₂"
+        ],
+        "a": "A",
+        "e": "No visible reaction."
+      },
+      {
+        "q": "The carbylamine reaction is given by",
+        "o": [
+          "Primary amines",
+          "Secondary amines",
+          "Tertiary amines",
+          "Quaternary salts"
+        ],
+        "a": "A",
+        "e": "Primary amines."
+      },
+      {
+        "q": "The Hinsberg reagent is",
+        "o": [
+          "C₆H₅SO₂Cl",
+          "C₆H₅SO₃H",
+          "CH₃COCl",
+          "(COOEt)₂"
+        ],
+        "a": "A",
+        "e": "Benzenesulphonyl chloride."
+      },
+      {
+        "q": "The Hofmann bromamide reaction converts",
+        "o": [
+          "Amide to primary amine",
+          "Amine to amide",
+          "Nitrile to amine",
+          "Amine to nitrile"
+        ],
+        "a": "A",
+        "e": "Amide -> primary amine."
+      },
+      {
+        "q": "The reduction of nitrobenzene with Sn/HCl gives",
+        "o": [
+          "Aniline",
+          "Nitrosobenzene",
+          "Phenol",
+          "Benzene"
+        ],
+        "a": "A",
+        "e": "Aniline."
+      },
+      {
+        "q": "The reduction of nitrobenzene with Zn/NH₄Cl gives",
+        "o": [
+          "Phenylhydroxylamine",
+          "Aniline",
+          "Nitrosobenzene",
+          "Phenol"
+        ],
+        "a": "A",
+        "e": "Phenylhydroxylamine."
+      },
+      {
+        "q": "The reaction of aniline with bromine water gives",
+        "o": [
+          "2,4,6-Tribromoaniline",
+          "Bromobenzene",
+          "p-Bromoaniline",
+          "Benzene"
+        ],
+        "a": "A",
+        "e": "2,4,6-Tribromoaniline."
+      },
+      {
+        "q": "The reaction of aniline with acetic anhydride gives",
+        "o": [
+          "Acetanilide",
+          "Nitroaniline",
+          "Phenol",
+          "Benzoic acid"
+        ],
+        "a": "A",
+        "e": "Acetanilide."
+      },
+      {
+        "q": "The reaction of aniline with CHCl₃ and alcoholic KOH gives",
+        "o": [
+          "Phenyl isocyanide",
+          "Nitrobenzene",
+          "Phenol",
+          "Chlorobenzene"
+        ],
+        "a": "A",
+        "e": "Phenyl isocyanide."
+      },
+      {
+        "q": "The reaction of aniline with HNO₂/HCl at 0–5°C gives",
+        "o": [
+          "Benzenediazonium chloride",
+          "Nitrobenzene",
+          "Phenol",
+          "Chlorobenzene"
+        ],
+        "a": "A",
+        "e": "Benzenediazonium chloride."
+      },
+      {
+        "q": "The reaction of benzenediazonium chloride with water gives",
+        "o": [
+          "Phenol",
+          "Aniline",
+          "Nitrobenzene",
+          "Chlorobenzene"
+        ],
+        "a": "A",
+        "e": "Phenol."
+      },
+      {
+        "q": "The reaction of benzenediazonium chloride with CuCl/HCl gives",
+        "o": [
+          "Chlorobenzene",
+          "Phenol",
+          "Aniline",
+          "Nitrobenzene"
+        ],
+        "a": "A",
+        "e": "Chlorobenzene."
+      },
+      {
+        "q": "The reaction of benzenediazonium chloride with HBF₄ gives",
+        "o": [
+          "Fluorobenzene",
+          "Chlorobenzene",
+          "Phenol",
+          "Aniline"
+        ],
+        "a": "A",
+        "e": "Fluorobenzene."
+      },
+      {
+        "q": "The reaction of benzenediazonium chloride with KI gives",
+        "o": [
+          "Iodobenzene",
+          "Chlorobenzene",
+          "Phenol",
+          "Aniline"
+        ],
+        "a": "A",
+        "e": "Iodobenzene."
+      },
+      {
+        "q": "The reaction of benzenediazonium chloride with H₃PO₂ gives",
+        "o": [
+          "Benzene",
+          "Phenol",
+          "Aniline",
+          "Chlorobenzene"
+        ],
+        "a": "A",
+        "e": "Benzene."
+      },
+      {
+        "q": "The reaction of benzenediazonium chloride with CuCN/KCN gives",
+        "o": [
+          "Benzonitrile",
+          "Phenol",
+          "Aniline",
+          "Chlorobenzene"
+        ],
+        "a": "A",
+        "e": "Benzonitrile."
+      },
+      {
+        "q": "The reaction of benzenediazonium chloride with phenol gives",
+        "o": [
+          "p-Hydroxyazobenzene",
+          "Phenol",
+          "Aniline",
+          "Chlorobenzene"
+        ],
+        "a": "A",
+        "e": "Azo dye."
+      },
+      {
+        "q": "The Sandmeyer reaction involves",
+        "o": [
+          "Diazonium + CuCl/HCl -> chlorobenzene",
+          "Diazonium + H₂O -> phenol",
+          "Diazonium + H₃PO₂ -> benzene",
+          "Diazonium + phenol -> azo dye"
+        ],
+        "a": "A",
+        "e": "Sandmeyer."
+      },
+      {
+        "q": "The Gattermann reaction involves",
+        "o": [
+          "Diazonium + Cu powder/HCl -> chlorobenzene",
+          "Diazonium + H₂O -> phenol",
+          "Diazonium + H₃PO₂ -> benzene",
+          "Diazonium + phenol -> azo dye"
+        ],
+        "a": "A",
+        "e": "Gattermann."
+      },
+      {
+        "q": "The Balz-Schiemann reaction involves",
+        "o": [
+          "Diazonium + HBF₄ -> fluorobenzene",
+          "Diazonium + CuCl/HCl -> chlorobenzene",
+          "Diazonium + H₂O -> phenol",
+          "Diazonium + H₃PO₂ -> benzene"
+        ],
+        "a": "A",
+        "e": "Balz-Schiemann."
+      },
+      {
+        "q": "The strongest base among the following is",
+        "o": [
+          "(CH₃)₂NH",
+          "NH₃",
+          "CH₃NH₂",
+          "(CH₃)₃N"
+        ],
+        "a": "A",
+        "e": "(CH₃)₂NH."
+      },
+      {
+        "q": "The weakest base among the following is",
+        "o": [
+          "C₆H₅NH₂",
+          "CH₃NH₂",
+          "(CH₃)₂NH",
+          "NH₃"
+        ],
+        "a": "A",
+        "e": "C₆H₅NH₂."
+      },
+      {
+        "q": "Which of the following is a test for primary amine?",
+        "o": [
+          "Carbylamine test",
+          "Iodoform test",
+          "Tollen's test",
+          "Fehling's test"
+        ],
+        "a": "A",
+        "e": "Carbylamine."
+      },
+      {
+        "q": "Which of the following is a test for aniline?",
+        "o": [
+          "Azo dye test",
+          "Iodoform test",
+          "Tollen's test",
+          "Fehling's test"
+        ],
+        "a": "A",
+        "e": "Azo dye test."
+      },
+      {
+        "q": "Which of the following is a test for phenol?",
+        "o": [
+          "FeCl₃ test",
+          "Carbylamine test",
+          "Iodoform test",
+          "Tollen's test"
+        ],
+        "a": "A",
+        "e": "FeCl₃ test."
+      },
+      {
+        "q": "Which of the following is a test for secondary amine?",
+        "o": [
+          "Hinsberg test",
+          "Carbylamine test",
+          "Iodoform test",
+          "Tollen's test"
+        ],
+        "a": "A",
+        "e": "Hinsberg test."
+      },
+      {
+        "q": "Which of the following is a test for tertiary amine?",
+        "o": [
+          "Hinsberg test",
+          "Carbylamine test",
+          "Iodoform test",
+          "Tollen's test"
+        ],
+        "a": "A",
+        "e": "Hinsberg test."
+      },
+      {
+        "q": "Which of the following is an example of an aliphatic amine?",
+        "o": [
+          "Ethylamine",
+          "Aniline",
+          "Pyridine",
+          "Phenol"
+        ],
+        "a": "A",
+        "e": "Ethylamine."
+      },
+      {
+        "q": "Which of the following is an example of an aromatic amine?",
+        "o": [
+          "Aniline",
+          "Ethylamine",
+          "Methylamine",
+          "Pyridine"
+        ],
+        "a": "A",
+        "e": "Aniline."
+      },
+      {
+        "q": "Which of the following is an example of a heterocyclic amine?",
+        "o": [
+          "Pyridine",
+          "Aniline",
+          "Ethylamine",
+          "Methylamine"
+        ],
+        "a": "A",
+        "e": "Pyridine."
+      },
+      {
+        "q": "Which of the following amines is a gas at room temperature?",
+        "o": [
+          "CH₃NH₂",
+          "C₂H₅NH₂",
+          "C₃H₇NH₂",
+          "C₆H₅NH₂"
+        ],
+        "a": "A",
+        "e": "CH₃NH₂."
+      },
+      {
+        "q": "Which of the following amines is a liquid at room temperature?",
+        "o": [
+          "C₂H₅NH₂",
+          "CH₃NH₂",
+          "NH₃",
+          "C₆H₅NH₂"
+        ],
+        "a": "A",
+        "e": "C₂H₅NH₂."
+      },
+      {
+        "q": "Which of the following amines is a solid at room temperature?",
+        "o": [
+          "C₆H₅NH₂",
+          "CH₃NH₂",
+          "C₂H₅NH₂",
+          "NH₃"
+        ],
+        "a": "A",
+        "e": "Aniline."
+      },
+      {
+        "q": "Which of the following amines has the highest boiling point?",
+        "o": [
+          "C₆H₅NH₂",
+          "CH₃NH₂",
+          "C₂H₅NH₂",
+          "NH₃"
+        ],
+        "a": "A",
+        "e": "Aniline."
+      },
+      {
+        "q": "Which of the following amines has the lowest boiling point?",
+        "o": [
+          "NH₃",
+          "CH₃NH₂",
+          "C₂H₅NH₂",
+          "C₆H₅NH₂"
+        ],
+        "a": "A",
+        "e": "NH₃."
+      },
+      {
+        "q": "Which of the following is used in the manufacture of dyes?",
+        "o": [
+          "Aniline",
+          "Methane",
+          "Ethane",
+          "Benzene"
+        ],
+        "a": "A",
+        "e": "Aniline."
+      },
+      {
+        "q": "Which of the following is used as a local anaesthetic?",
+        "o": [
+          "Procaine",
+          "Aspirin",
+          "Penicillin",
+          "Quinine"
+        ],
+        "a": "A",
+        "e": "Procaine."
+      },
+      {
+        "q": "Which of the following is used in the synthesis of sulpha drugs?",
+        "o": [
+          "Aniline",
+          "Methane",
+          "Ethane",
+          "Benzene"
+        ],
+        "a": "A",
+        "e": "Aniline."
       }
     ]
   },
@@ -15172,6 +15876,116 @@ const aiData = {
           "PVC",
           "PS",
           "PE"
+        ],
+        "a": "A",
+        "e": "Polylactic acid."
+      },
+      {
+        "q": "Which of the following is a synthetic polymer?",
+        "o": [
+          "Nylon-6",
+          "Protein",
+          "Starch",
+          "Cellulose"
+        ],
+        "a": "A",
+        "e": "Nylon-6."
+      },
+      {
+        "q": "Polyethene is a polymer of",
+        "o": [
+          "Ethene",
+          "Ethane",
+          "Ethyne",
+          "Propene"
+        ],
+        "a": "A",
+        "e": "Ethene."
+      },
+      {
+        "q": "Teflon is a polymer of",
+        "o": [
+          "Tetrafluoroethylene",
+          "Vinyl chloride",
+          "Styrene",
+          "Ethylene"
+        ],
+        "a": "A",
+        "e": "Tetrafluoroethylene."
+      },
+      {
+        "q": "PVC is a polymer of",
+        "o": [
+          "Vinyl chloride",
+          "Tetrafluoroethylene",
+          "Styrene",
+          "Ethylene"
+        ],
+        "a": "A",
+        "e": "Vinyl chloride."
+      },
+      {
+        "q": "Polystyrene is a polymer of",
+        "o": [
+          "Styrene",
+          "Vinyl chloride",
+          "Ethene",
+          "Propene"
+        ],
+        "a": "A",
+        "e": "Styrene."
+      },
+      {
+        "q": "Buna-N is a copolymer of",
+        "o": [
+          "Butadiene and acrylonitrile",
+          "Butadiene and styrene",
+          "Chloroprene and styrene",
+          "Isoprene and styrene"
+        ],
+        "a": "A",
+        "e": "Butadiene + acrylonitrile."
+      },
+      {
+        "q": "Neoprene is a polymer of",
+        "o": [
+          "Chloroprene",
+          "Isoprene",
+          "Vinyl chloride",
+          "Styrene"
+        ],
+        "a": "A",
+        "e": "Chloroprene."
+      },
+      {
+        "q": "Polycarbonate is used for",
+        "o": [
+          "unbreakable bottles",
+          "paints",
+          "glues",
+          "fertilizers"
+        ],
+        "a": "A",
+        "e": "unbreakable bottles."
+      },
+      {
+        "q": "PHBV is a polymer of",
+        "o": [
+          "3-hydroxybutanoic acid and 3-hydroxypentanoic acid",
+          "ethene and propene",
+          "vinyl chloride",
+          "styrene"
+        ],
+        "a": "A",
+        "e": "PHBV."
+      },
+      {
+        "q": "Polylactic acid is a polymer of",
+        "o": [
+          "lactic acid",
+          "glycolic acid",
+          "3-hydroxybutanoic acid",
+          "ethene"
         ],
         "a": "A",
         "e": "Polylactic acid."
