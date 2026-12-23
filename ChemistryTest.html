@@ -45,7 +45,7 @@
 
   function init(){
     bindHeroToggle();
-    setTimeout(function(){ bindHeroToggle(); /*buildDebugButtons();*/ }, 1200);
+    setTimeout(function(){ bindHeroToggle(); /*/*buildDebugButtons();*/*/ }, 1200);
     setTimeout(buildDebugButtons, 2500);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
@@ -2907,8 +2907,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798032449"></script>
-<script src="ai_questions.js?v=1798032449"></script>
+<script src="questions.js?v=1798035654"></script>
+<script src="ai_questions.js?v=1798035654"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -9382,5 +9382,80 @@ window.addEventListener('load', function(){
   }
 })();
 </script>
+
+<!-- === COMPACT DEBUG TOGGLE (added) === -->
+<style>
+#sc-dbg-fab {
+  position: fixed; bottom: 90px; right: 14px; z-index: 9998;
+  width: 42px; height: 42px; border-radius: 50%;
+  background: #0f172a; color: #22d3ee; border: 2px solid #22d3ee;
+  font-size: 18px; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 4px 14px rgba(0,0,0,.35); cursor: pointer;
+}
+#sc-dbg-panel {
+  position: fixed; bottom: 142px; right: 14px; z-index: 9999;
+  width: min(330px, 88vw); max-height: 55vh; overflow-y: auto;
+  background: #0b1220; color: #34d399; border: 2px solid #34d399;
+  border-radius: 14px; padding: 10px 12px; font-size: 11px;
+  font-family: monospace; line-height: 1.5; display: none;
+  box-shadow: 0 10px 30px rgba(0,0,0,.45);
+  white-space: pre-wrap;
+}
+#sc-dbg-panel .dbg-head {
+  display:flex; justify-content:space-between; align-items:center;
+  font-weight:700; margin-bottom:6px; color:#67e8f9; font-size:11px;
+}
+#sc-dbg-panel .dbg-close {
+  background:none; border:none; color:#f87171; font-size:14px;
+  cursor:pointer; font-weight:900;
+}
+</style>
+
+<button id="sc-dbg-fab" title="Debug info">🐞</button>
+<div id="sc-dbg-panel">
+  <div class="dbg-head"><span>🔍 DEBUG INFO</span><button class="dbg-close" onclick="document.getElementById('sc-dbg-panel').style.display='none'">✕</button></div>
+  <div id="sc-dbg-content">Loading...</div>
+</div>
+
+<script>
+(function(){
+  var fab = document.getElementById('sc-dbg-fab');
+  var panel = document.getElementById('sc-dbg-panel');
+  var content = document.getElementById('sc-dbg-content');
+  if (!fab || !panel) return;
+
+  function buildInfo(){
+    try {
+      var aiCount = (typeof aiData !== 'undefined' && currentChapter && aiData[currentChapter] && aiData[currentChapter].questions)
+        ? aiData[currentChapter].questions.length : 0;
+      var lines = [
+        'AI function: ' + typeof window.aiFunc,
+        'Daily function: ' + typeof window.dailyFunc,
+        'autoInit function: ' + typeof window.autoInit,
+        'customQuiz function: ' + typeof window.customQuiz,
+        'dailyData: ' + (typeof dailyData !== 'undefined' && dailyData ? dailyData.length : 0) + ' Qs',
+        'pyqData: ' + (typeof pyqData !== 'undefined' ? Object.keys(pyqData).length : 0) + ' chapters',
+        'aiData: ' + (typeof aiData !== 'undefined' ? 'loaded' : 'missing'),
+        'currentChapter: ' + currentChapter,
+        'currentTab: ' + currentTab,
+        'getSectionQuestions(ai): ' + aiCount + ' Qs',
+        'sectionSubmitted: ' + JSON.stringify(sectionSubmitted)
+      ];
+      content.textContent = lines.join('\n');
+    } catch(e) {
+      content.textContent = 'Error: ' + e.message;
+    }
+  }
+
+  fab.addEventListener('click', function(){
+    var open = panel.style.display === 'block';
+    if (open) { panel.style.display = 'none'; return; }
+    buildInfo();
+    panel.style.display = 'block';
+  });
+})();
+</script>
+<!-- === END COMPACT DEBUG TOGGLE === -->
+
 </body>
 </html>
