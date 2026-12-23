@@ -2965,8 +2965,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798029737"></script>
-<script src="ai_questions.js?v=1798029737"></script>
+<script src="questions.js?v=1798029792"></script>
+<script src="ai_questions.js?v=1798029792"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -5409,7 +5409,8 @@ function startCustomQuiz(type, questions, title) {
     // Safe override
     getSectionQuestions = function(tab) {
       if (window._customQuiz && tab === 'sectionA') return window._customQuiz.questions;
-      if (tab === 'sectionB' || tab === 'sectionC' || tab === 'ai') return [];
+      if (tab === 'sectionB' || tab === 'sectionC') return [];
+      if (tab === 'ai') return window._customQuizOrigGet ? window._customQuizOrigGet('ai') : [];
       return window._customQuizOrigGet(tab);
     };
     console.log('✅ getSectionQuestions overridden');
@@ -6020,7 +6021,8 @@ window.startCustomQuiz = function(type, questions, title) {
     }
     window.getSectionQuestions = function(tab) {
       if (window._customQuiz && tab === 'sectionA') return window._customQuiz.questions;
-      if (tab === 'sectionB' || tab === 'sectionC' || tab === 'ai') return [];
+      if (tab === 'sectionB' || tab === 'sectionC') return [];
+      if (tab === 'ai') return window._customQuizOrigGet ? window._customQuizOrigGet('ai') : [];
       return window._customQuizOrigGet(tab);
     };
     document.getElementById('start-screen').classList.add('hidden');
@@ -6249,7 +6251,8 @@ window.startCustomQuiz = function(type, questions, title) {
     if (!window._customQuizOrigGet) window._customQuizOrigGet = getSectionQuestions;
     window.getSectionQuestions = function(tab) {
       if (window._customQuiz && tab === 'sectionA') return window._customQuiz.questions;
-      if (tab === 'sectionB' || tab === 'sectionC' || tab === 'ai') return [];
+      if (tab === 'sectionB' || tab === 'sectionC') return [];
+      if (tab === 'ai') return window._customQuizOrigGet ? window._customQuizOrigGet('ai') : [];
       return window._customQuizOrigGet(tab);
     };
     document.getElementById('start-screen').classList.add('hidden');
@@ -6632,7 +6635,8 @@ window.addEventListener('load', function() {
 
       window.getSectionQuestions = function(tab) {
         if (window._customQuiz && tab === 'sectionA') return window._customQuiz.questions;
-        if (tab === 'sectionB' || tab === 'sectionC' || tab === 'ai') return [];
+        if (tab === 'sectionB' || tab === 'sectionC') return [];
+      if (tab === 'ai') return window._customQuizOrigGet ? window._customQuizOrigGet('ai') : [];
         return window._customQuizOrigGet(tab);
       };
       getSectionQuestions = window.getSectionQuestions;
@@ -9445,6 +9449,48 @@ window.addEventListener('load', function(){
       t = t.parentElement;
     }
   }, true);
+})();
+</script>
+
+
+<script>
+// ══════════════════════════════════════════════════════════
+// AI OVERRIDE SAFETY — restore getSectionQuestions on chapter start
+// ══════════════════════════════════════════════════════════
+(function() {
+  var _origStart = window.startChapter;
+  if (typeof _origStart === 'function') {
+    window.startChapter = function(ch) {
+      // Restore getSectionQuestions if custom quiz override is still active
+      try {
+        if (window._customQuizOrigGet && !window._customQuiz) {
+          window.getSectionQuestions = window._customQuizOrigGet;
+          if (typeof getSectionQuestions !== 'undefined') getSectionQuestions = window._customQuizOrigGet;
+          window._customQuizOrigGet = null;
+          console.log('🔧 Restored getSectionQuestions (custom quiz override cleared)');
+        }
+      } catch(e) { console.error('restore getSectionQuestions:', e); }
+      return _origStart.apply(this, arguments);
+    };
+    try { startChapter = window.startChapter; } catch(e) {}
+  }
+
+  // Also on exitQuiz
+  var _origExit = window.exitQuiz;
+  if (typeof _origExit === 'function') {
+    window.exitQuiz = function() {
+      try {
+        if (window._customQuizOrigGet) {
+          window.getSectionQuestions = window._customQuizOrigGet;
+          if (typeof getSectionQuestions !== 'undefined') getSectionQuestions = window._customQuizOrigGet;
+          window._customQuizOrigGet = null;
+          window._customQuiz = null;
+        }
+      } catch(e) {}
+      return _origExit.apply(this, arguments);
+    };
+    try { exitQuiz = window.exitQuiz; } catch(e) {}
+  }
 })();
 </script>
 
