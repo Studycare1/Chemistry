@@ -10127,39 +10127,95 @@ const aiData = {
     ]
   },
   "ch11": {
+    "title": "Ch 11 – Alcohols, Phenols and Ethers",
     "questions": [
-      {
-        "q": "[Placeholder] Alcohols, Phenols and Ethers — AI Q1: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "B",
-        "e": "Placeholder explanation for Alcohols, Phenols and Ethers — AI Q1."
-      },
-      {
-        "q": "[Placeholder] Alcohols, Phenols and Ethers — AI Q2: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "C",
-        "e": "Placeholder explanation for Alcohols, Phenols and Ethers — AI Q2."
-      },
       {
         "q": "Which of the following is a primary alcohol?",
         "o": [
-          "CH3CH2OH",
-          "CH3CH(OH)CH3",
-          "(CH3)3COH",
-          "C6H5OH"
+          "CH₃CH₂OH",
+          "CH₃CH(OH)CH₃",
+          "(CH₃)₃COH",
+          "C₆H₅OH"
         ],
         "a": "A",
-        "e": "CH3CH2OH is primary."
+        "e": "CH₃CH₂OH is primary."
+      },
+      {
+        "q": "Which of the following is a secondary alcohol?",
+        "o": [
+          "CH₃CH(OH)CH₃",
+          "CH₃CH₂OH",
+          "(CH₃)₃COH",
+          "CH₃OH"
+        ],
+        "a": "A",
+        "e": "Propan-2-ol is secondary."
+      },
+      {
+        "q": "Which of the following is a tertiary alcohol?",
+        "o": [
+          "(CH₃)₃COH",
+          "CH₃CH₂OH",
+          "CH₃CH(OH)CH₃",
+          "CH₃OH"
+        ],
+        "a": "A",
+        "e": "tert-Butanol is tertiary."
+      },
+      {
+        "q": "Which of the following is a monohydric alcohol?",
+        "o": [
+          "Ethanol",
+          "Ethylene glycol",
+          "Glycerol",
+          "Phenol"
+        ],
+        "a": "A",
+        "e": "Ethanol is monohydric."
+      },
+      {
+        "q": "Which of the following is a dihydric alcohol?",
+        "o": [
+          "Ethylene glycol",
+          "Glycerol",
+          "Ethanol",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Ethylene glycol has two -OH groups."
+      },
+      {
+        "q": "Which of the following is a trihydric alcohol?",
+        "o": [
+          "Glycerol",
+          "Ethylene glycol",
+          "Ethanol",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Glycerol has three -OH groups."
+      },
+      {
+        "q": "Which of the following is a phenol?",
+        "o": [
+          "C₆H₅OH",
+          "C₆H₅CH₂OH",
+          "C₆H₅CH₃",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "C₆H₅OH has -OH directly on benzene."
+      },
+      {
+        "q": "Which of the following is a benzyl alcohol?",
+        "o": [
+          "C₆H₅CH₂OH",
+          "C₆H₅OH",
+          "C₆H₅CH₃",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "C₆H₅CH₂OH has -OH on side chain carbon."
       },
       {
         "q": "Phenol is",
@@ -10173,18 +10229,7 @@ const aiData = {
         "e": "Phenol is weakly acidic (pKa ~10)."
       },
       {
-        "q": "Which of the following gives iodoform test?",
-        "o": [
-          "CH3CH2OH",
-          "CH3OH",
-          "C2H5OH? both ethanol and methanol?",
-          "CH3CH2CH2OH"
-        ],
-        "a": "A",
-        "e": "CH3CH2OH has CH3-CH(OH)- -> iodoform test."
-      },
-      {
-        "q": "The reaction of phenol with NaOH gives",
+        "q": "Phenol + NaOH gives",
         "o": [
           "Sodium phenoxide",
           "Sodium benzoate",
@@ -10192,54 +10237,21 @@ const aiData = {
           "Phenol red"
         ],
         "a": "A",
-        "e": "Phenol + NaOH -> sodium phenoxide + H2O."
+        "e": "Phenol + NaOH -> sodium phenoxide + H₂O."
       },
       {
-        "q": "Which of the following is the strongest acid?",
+        "q": "Phenol + FeCl₃ gives",
         "o": [
-          "Phenol",
-          "Ethanol",
-          "Water",
-          "Acetic acid"
-        ],
-        "a": "D",
-        "e": "Acetic acid is stronger than phenol, ethanol, water."
-      },
-      {
-        "q": "The Lucas test is used to distinguish",
-        "o": [
-          "1°, 2°, 3° alcohols",
-          "Aldehydes and ketones",
-          "Phenols and alcohols",
-          "Acids and esters"
+          "Violet colouration",
+          "Green colouration",
+          "Blue colouration",
+          "Red colouration"
         ],
         "a": "A",
-        "e": "Lucas test distinguishes 1°, 2°, 3° alcohols by turbidity time."
+        "e": "Violet colouration."
       },
       {
-        "q": "The reaction of alcohol with conc. H2SO4 at 443 K gives",
-        "o": [
-          "Alkene",
-          "Ether",
-          "Ester",
-          "Ketone"
-        ],
-        "a": "A",
-        "e": "Dehydration at 443 K gives alkene."
-      },
-      {
-        "q": "Which of the following is a secondary alcohol?",
-        "o": [
-          "CH3CH(OH)CH3",
-          "CH3CH2OH",
-          "(CH3)3COH",
-          "CH3OH"
-        ],
-        "a": "A",
-        "e": "Propan-2-ol is secondary."
-      },
-      {
-        "q": "The reaction of phenol with CHCl3 and NaOH gives",
+        "q": "Phenol + CHCl₃ + NaOH gives",
         "o": [
           "Salicylaldehyde",
           "Salicylic acid",
@@ -10250,18 +10262,73 @@ const aiData = {
         "e": "Reimer-Tiemann -> salicylaldehyde."
       },
       {
-        "q": "Which of the following is used as an antifreeze?",
+        "q": "Phenol + CO₂ + NaOH at 400K/4-7 atm gives",
         "o": [
-          "Ethylene glycol",
-          "Glycerol",
-          "Phenol",
-          "Ethanol"
+          "Salicylic acid",
+          "Salicylaldehyde",
+          "Benzoic acid",
+          "Benzaldehyde"
         ],
         "a": "A",
-        "e": "Ethylene glycol is antifreeze."
+        "e": "Kolbe-Schmidt -> salicylic acid."
       },
       {
-        "q": "The reaction of an alcohol with carboxylic acid in presence of conc. H2SO4 gives",
+        "q": "Which gives iodoform test?",
+        "o": [
+          "CH₃CH₂OH",
+          "CH₃OH",
+          "CH₃CH₂CH₂OH",
+          "C₆H₅OH"
+        ],
+        "a": "A",
+        "e": "CH₃CH₂OH has CH₃-CH(OH)- unit -> iodoform test."
+      },
+      {
+        "q": "Which does not give iodoform test?",
+        "o": [
+          "CH₃OH",
+          "CH₃CH₂OH",
+          "CH₃CH(OH)CH₃",
+          "CH₃COCH₃"
+        ],
+        "a": "A",
+        "e": "CH₃OH has no CH₃-CO- or CH₃-CH(OH)- group."
+      },
+      {
+        "q": "Which gives Lucas test?",
+        "o": [
+          "Alcohols",
+          "Aldehydes",
+          "Ketones",
+          "Carboxylic acids"
+        ],
+        "a": "A",
+        "e": "Lucas test differentiates 1°, 2°, 3° alcohols."
+      },
+      {
+        "q": "Alcohol + conc. H₂SO₄ at 443K gives",
+        "o": [
+          "Alkene",
+          "Ether",
+          "Ester",
+          "Ketone"
+        ],
+        "a": "A",
+        "e": "Dehydration -> alkene."
+      },
+      {
+        "q": "Alcohol + conc. H₂SO₄ at 413K gives",
+        "o": [
+          "Ether",
+          "Alkene",
+          "Ester",
+          "Ketone"
+        ],
+        "a": "A",
+        "e": "Dehydration -> ether."
+      },
+      {
+        "q": "Alcohol + carboxylic acid + conc. H₂SO₄ gives",
         "o": [
           "Ester",
           "Ether",
@@ -10272,40 +10339,73 @@ const aiData = {
         "e": "Esterification."
       },
       {
-        "q": "Which of the following is a dihydric alcohol?",
+        "q": "Which is the strongest acid among the following?",
+        "o": [
+          "Acetic acid",
+          "Phenol",
+          "Ethanol",
+          "Water"
+        ],
+        "a": "A",
+        "e": "Acetic acid is stronger than phenol, ethanol, water."
+      },
+      {
+        "q": "Which is the weakest acid among the following?",
+        "o": [
+          "Ethanol",
+          "Phenol",
+          "Water",
+          "Acetic acid"
+        ],
+        "a": "A",
+        "e": "Ethanol is the weakest acid."
+      },
+      {
+        "q": "Which is used as an antifreeze?",
         "o": [
           "Ethylene glycol",
           "Glycerol",
+          "Phenol",
+          "Ethanol"
+        ],
+        "a": "A",
+        "e": "Ethylene glycol is used as antifreeze."
+      },
+      {
+        "q": "Which is used in the manufacture of glycerol?",
+        "o": [
+          "Glycerol",
           "Ethanol",
+          "Phenol",
           "Methanol"
         ],
         "a": "A",
-        "e": "Ethylene glycol has 2 -OH groups."
+        "e": "Glycerol is used in cosmetics, pharma, etc."
       },
       {
-        "q": "The reaction of phenol with FeCl3 gives",
+        "q": "Which is used as a fuel?",
         "o": [
-          "Violet colouration",
-          "Green colouration",
-          "Blue colouration",
-          "Red colouration"
+          "Methanol",
+          "Phenol",
+          "Glycerol",
+          "Ethylene glycol"
         ],
         "a": "A",
-        "e": "Phenol + FeCl3 -> violet colouration."
+        "e": "Methanol is used as a fuel."
       },
       {
-        "q": "Which of the following is a Williamson ether synthesis product?",
+        "q": "Which is used in the manufacture of formaldehyde?",
         "o": [
-          "Ether",
-          "Alcohol",
-          "Ester",
-          "Aldehyde"
+          "Methanol",
+          "Ethanol",
+          "Phenol",
+          "Glycerol"
         ],
         "a": "A",
-        "e": "R-ONa + R'X -> R-O-R' + NaX."
+        "e": "Methanol -> formaldehyde on oxidation."
       },
       {
-        "q": "Which of the following is the most volatile?",
+        "q": "Which is the most volatile alcohol?",
         "o": [
           "Methanol",
           "Ethanol",
@@ -10313,7 +10413,788 @@ const aiData = {
           "Butanol"
         ],
         "a": "A",
-        "e": "Methanol has lowest b.p. among these."
+        "e": "Methanol has the lowest boiling point."
+      },
+      {
+        "q": "Which has the highest boiling point among alcohols?",
+        "o": [
+          "Butanol",
+          "Propanol",
+          "Ethanol",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Butanol has the highest boiling point."
+      },
+      {
+        "q": "Which is the main product of dehydration of propan-2-ol?",
+        "o": [
+          "Propene",
+          "Propyne",
+          "Propanal",
+          "Propanone"
+        ],
+        "a": "A",
+        "e": "Dehydration of propan-2-ol -> propene."
+      },
+      {
+        "q": "Which is the major product of dehydration of butan-2-ol?",
+        "o": [
+          "2-Butene",
+          "1-Butene",
+          "Isobutene",
+          "Butane"
+        ],
+        "a": "A",
+        "e": "Saytzeff -> 2-butene."
+      },
+      {
+        "q": "Williamson ether synthesis is",
+        "o": [
+          "R-ONa + R'X -> R-O-R' + NaX",
+          "R-OH + R'-OH -> R-O-R' + H₂O",
+          "R-COOH + R'-OH -> ester",
+          "R-X + Mg -> Grignard"
+        ],
+        "a": "A",
+        "e": "Williamson ether synthesis."
+      },
+      {
+        "q": "Which is an example of an ether?",
+        "o": [
+          "CH₃OCH₃",
+          "CH₃OH",
+          "CH₃CHO",
+          "CH₃COOH"
+        ],
+        "a": "A",
+        "e": "CH₃OCH₃ is dimethyl ether."
+      },
+      {
+        "q": "Which is an example of an aromatic ether?",
+        "o": [
+          "C₆H₅OCH₃",
+          "C₆H₅OH",
+          "C₆H₅CH₃",
+          "C₆H₆"
+        ],
+        "a": "A",
+        "e": "Anisole (C₆H₅OCH₃)."
+      },
+      {
+        "q": "The cleavage of ether with HI gives",
+        "o": [
+          "Alkyl iodide + alcohol",
+          "Alkyl iodide + alkyl iodide",
+          "Alkene + alcohol",
+          "Alkane + alcohol"
+        ],
+        "a": "A",
+        "e": "R-O-R' + HI -> R-I + R'-OH (or 2RX depending on conditions)."
+      },
+      {
+        "q": "Ether + HI (excess) gives",
+        "o": [
+          "2 Alkyl iodide",
+          "Alkyl iodide + alcohol",
+          "Alkene + alcohol",
+          "Alkane + alcohol"
+        ],
+        "a": "A",
+        "e": "R-O-R' + 2HI -> R-I + R'-I + H₂O."
+      },
+      {
+        "q": "Which is used as a solvent in Grignard reaction?",
+        "o": [
+          "Dry ether",
+          "Water",
+          "Alcohol",
+          "Benzene"
+        ],
+        "a": "A",
+        "e": "Dry ether is used because it stabilises the Grignard reagent."
+      },
+      {
+        "q": "Which is used as a general anaesthetic?",
+        "o": [
+          "Diethyl ether",
+          "Methanol",
+          "Ethanol",
+          "Phenol"
+        ],
+        "a": "A",
+        "e": "Diethyl ether is a general anaesthetic."
+      },
+      {
+        "q": "Which is used as an antiseptic?",
+        "o": [
+          "Phenol",
+          "Ethanol",
+          "Methanol",
+          "Glycerol"
+        ],
+        "a": "A",
+        "e": "Phenol (carbolic acid) is used as an antiseptic."
+      },
+      {
+        "q": "Which is used in the manufacture of picric acid?",
+        "o": [
+          "Phenol",
+          "Ethanol",
+          "Glycerol",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Phenol -> picric acid (2,4,6-trinitrophenol)."
+      },
+      {
+        "q": "Which is used in the manufacture of aspirin?",
+        "o": [
+          "Salicylic acid",
+          "Benzoic acid",
+          "Phenol",
+          "Acetic acid"
+        ],
+        "a": "A",
+        "e": "Aspirin = acetylsalicylic acid."
+      },
+      {
+        "q": "Which is used as a preservative?",
+        "o": [
+          "Phenol",
+          "Ethanol",
+          "Glycerol",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Phenol is used as a preservative in vaccines."
+      },
+      {
+        "q": "Which is used in the manufacture of bakelite?",
+        "o": [
+          "Phenol",
+          "Ethanol",
+          "Glycerol",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Phenol + formaldehyde -> Bakelite."
+      },
+      {
+        "q": "Which is used in the manufacture of soap?",
+        "o": [
+          "Glycerol",
+          "Phenol",
+          "Ethanol",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Glycerol is a byproduct of soap manufacture."
+      },
+      {
+        "q": "Which is used in the manufacture of dynamite?",
+        "o": [
+          "Glycerol",
+          "Phenol",
+          "Ethanol",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Nitroglycerine (from glycerol) is used in dynamite."
+      },
+      {
+        "q": "Which is used in the manufacture of cosmetics?",
+        "o": [
+          "Glycerol",
+          "Phenol",
+          "Ethanol",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Glycerol is used in cosmetics."
+      },
+      {
+        "q": "Which is used in the manufacture of perfumes?",
+        "o": [
+          "Ethanol",
+          "Phenol",
+          "Methanol",
+          "Glycerol"
+        ],
+        "a": "A",
+        "e": "Ethanol is a solvent in perfumes."
+      },
+      {
+        "q": "Which is used in the manufacture of terylene?",
+        "o": [
+          "Ethylene glycol",
+          "Glycerol",
+          "Phenol",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Ethylene glycol + terephthalic acid -> terylene."
+      },
+      {
+        "q": "Which is used in the manufacture of polyurethane?",
+        "o": [
+          "Ethylene glycol",
+          "Glycerol",
+          "Phenol",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Ethylene glycol is used in polyurethane."
+      },
+      {
+        "q": "Which is used as an antifreeze in car radiators?",
+        "o": [
+          "Ethylene glycol",
+          "Glycerol",
+          "Phenol",
+          "Ethanol"
+        ],
+        "a": "A",
+        "e": "Ethylene glycol is used as antifreeze."
+      },
+      {
+        "q": "Which is used as a sweetener?",
+        "o": [
+          "Glycerol",
+          "Phenol",
+          "Ethanol",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Glycerol is used as a sweetener."
+      },
+      {
+        "q": "Which is used in the manufacture of nitroglycerine?",
+        "o": [
+          "Glycerol",
+          "Phenol",
+          "Ethanol",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Glycerol + HNO₃ -> nitroglycerine."
+      },
+      {
+        "q": "Which is used in the manufacture of acrylic acid?",
+        "o": [
+          "Glycerol",
+          "Phenol",
+          "Ethanol",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Glycerol on oxidation -> acrylic acid."
+      },
+      {
+        "q": "Which is used in the manufacture of ethylene glycol?",
+        "o": [
+          "Ethylene oxide",
+          "Phenol",
+          "Ethanol",
+          "Methanol"
+        ],
+        "a": "A",
+        "e": "Ethylene oxide + H₂O -> ethylene glycol."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃OH?",
+        "o": [
+          "Methanol",
+          "Ethanol",
+          "Propanol",
+          "Butanol"
+        ],
+        "a": "A",
+        "e": "CH₃OH = methanol."
+      },
+      {
+        "q": "Which is the IUPAC name of C₂H₅OH?",
+        "o": [
+          "Ethanol",
+          "Methanol",
+          "Propanol",
+          "Butanol"
+        ],
+        "a": "A",
+        "e": "C₂H₅OH = ethanol."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃CH₂CH₂OH?",
+        "o": [
+          "Propan-1-ol",
+          "Propan-2-ol",
+          "Butan-1-ol",
+          "Butan-2-ol"
+        ],
+        "a": "A",
+        "e": "CH₃CH₂CH₂OH = propan-1-ol."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃CH(OH)CH₃?",
+        "o": [
+          "Propan-2-ol",
+          "Propan-1-ol",
+          "Butan-1-ol",
+          "Butan-2-ol"
+        ],
+        "a": "A",
+        "e": "Propan-2-ol."
+      },
+      {
+        "q": "Which is the IUPAC name of (CH₃)₃COH?",
+        "o": [
+          "2-Methylpropan-2-ol",
+          "2-Methylpropan-1-ol",
+          "Butan-1-ol",
+          "Butan-2-ol"
+        ],
+        "a": "A",
+        "e": "2-Methylpropan-2-ol."
+      },
+      {
+        "q": "Which is the IUPAC name of C₆H₅OH?",
+        "o": [
+          "Phenol",
+          "Benzyl alcohol",
+          "Benzoic acid",
+          "Benzaldehyde"
+        ],
+        "a": "A",
+        "e": "Phenol."
+      },
+      {
+        "q": "Which is the IUPAC name of C₆H₅CH₂OH?",
+        "o": [
+          "Phenylmethanol",
+          "Phenol",
+          "Benzoic acid",
+          "Benzaldehyde"
+        ],
+        "a": "A",
+        "e": "Phenylmethanol (benzyl alcohol)."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃OCH₃?",
+        "o": [
+          "Methoxymethane",
+          "Ethoxyethane",
+          "Methoxyethane",
+          "Ethoxymethane"
+        ],
+        "a": "A",
+        "e": "CH₃OCH₃ = methoxymethane."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃OC₂H₅?",
+        "o": [
+          "Methoxyethane",
+          "Ethoxyethane",
+          "Methoxymethane",
+          "Ethoxymethane"
+        ],
+        "a": "A",
+        "e": "CH₃OC₂H₅ = methoxyethane."
+      },
+      {
+        "q": "Which is the IUPAC name of C₂H₅OC₂H₅?",
+        "o": [
+          "Ethoxyethane",
+          "Methoxyethane",
+          "Methoxymethane",
+          "Ethoxymethane"
+        ],
+        "a": "A",
+        "e": "C₂H₅OC₂H₅ = ethoxyethane."
+      },
+      {
+        "q": "Which is the IUPAC name of C₆H₅OCH₃?",
+        "o": [
+          "Methoxybenzene",
+          "Ethoxybenzene",
+          "Phenol",
+          "Benzyl alcohol"
+        ],
+        "a": "A",
+        "e": "Methoxybenzene (anisole)."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃CH₂CH₂CH₂OH?",
+        "o": [
+          "Butan-1-ol",
+          "Butan-2-ol",
+          "Propan-1-ol",
+          "Propan-2-ol"
+        ],
+        "a": "A",
+        "e": "Butan-1-ol."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃CH₂CH(OH)CH₃?",
+        "o": [
+          "Butan-2-ol",
+          "Butan-1-ol",
+          "Propan-1-ol",
+          "Propan-2-ol"
+        ],
+        "a": "A",
+        "e": "Butan-2-ol."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃CH₂CH₂CHO?",
+        "o": [
+          "Butanal",
+          "Butan-1-ol",
+          "Butan-2-ol",
+          "Propanal"
+        ],
+        "a": "A",
+        "e": "Butanal."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃CH₂CH₂COOH?",
+        "o": [
+          "Butanoic acid",
+          "Butan-1-ol",
+          "Butanal",
+          "Propanoic acid"
+        ],
+        "a": "A",
+        "e": "Butanoic acid."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃CH₂CH₂CH₂CHO?",
+        "o": [
+          "Pentanal",
+          "Butanal",
+          "Pentanoic acid",
+          "Butanoic acid"
+        ],
+        "a": "A",
+        "e": "Pentanal."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃CH₂CH₂CH₂COOH?",
+        "o": [
+          "Pentanoic acid",
+          "Butanoic acid",
+          "Hexanoic acid",
+          "Heptanoic acid"
+        ],
+        "a": "A",
+        "e": "Pentanoic acid."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃COCH₃?",
+        "o": [
+          "Propanone",
+          "Butanone",
+          "Ethanal",
+          "Propanal"
+        ],
+        "a": "A",
+        "e": "Propanone (acetone)."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃COCH₂CH₃?",
+        "o": [
+          "Butanone",
+          "Propanone",
+          "Ethanal",
+          "Propanal"
+        ],
+        "a": "A",
+        "e": "Butanone."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃CH₂COCH₂CH₃?",
+        "o": [
+          "Pentan-3-one",
+          "Pentan-2-one",
+          "Butanone",
+          "Propanone"
+        ],
+        "a": "A",
+        "e": "Pentan-3-one."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃CH₂CH₂CH₂CH₂OH?",
+        "o": [
+          "Pentan-1-ol",
+          "Butan-1-ol",
+          "Hexan-1-ol",
+          "Propan-1-ol"
+        ],
+        "a": "A",
+        "e": "Pentan-1-ol."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃CH(OH)CH₂CH₂CH₃?",
+        "o": [
+          "Pentan-2-ol",
+          "Pentan-3-ol",
+          "Butan-2-ol",
+          "Hexan-2-ol"
+        ],
+        "a": "A",
+        "e": "Pentan-2-ol."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃CH₂CH(OH)CH₂CH₃?",
+        "o": [
+          "Pentan-3-ol",
+          "Pentan-2-ol",
+          "Butan-2-ol",
+          "Hexan-3-ol"
+        ],
+        "a": "A",
+        "e": "Pentan-3-ol."
+      },
+      {
+        "q": "Which is the IUPAC name of CH₃CH₂OCH₂CH₃?",
+        "o": [
+          "Ethoxyethane",
+          "Methoxyethane",
+          "Methoxymethane",
+          "Ethoxymethane"
+        ],
+        "a": "A",
+        "e": "Ethoxyethane (diethyl ether)."
+      },
+      {
+        "q": "Which is the IUPAC name of C₆H₅OC₂H₅?",
+        "o": [
+          "Ethoxybenzene",
+          "Methoxybenzene",
+          "Phenol",
+          "Benzyl alcohol"
+        ],
+        "a": "A",
+        "e": "Ethoxybenzene (phenetole)."
+      },
+      {
+        "q": "Which is used as a starting material for Grignard reagent?",
+        "o": [
+          "Alkyl halide",
+          "Alcohol",
+          "Ether",
+          "Phenol"
+        ],
+        "a": "A",
+        "e": "Alkyl halide + Mg -> Grignard reagent."
+      },
+      {
+        "q": "Which is used as a starting material for Williamson ether synthesis?",
+        "o": [
+          "Alkyl halide + sodium alkoxide",
+          "Alcohol + carboxylic acid",
+          "Ether + HI",
+          "Phenol + NaOH"
+        ],
+        "a": "A",
+        "e": "R-X + R'ONa -> R-O-R'."
+      },
+      {
+        "q": "Which is used as a starting material for Reimer-Tiemann reaction?",
+        "o": [
+          "Phenol + CHCl₃ + NaOH",
+          "Phenol + CO₂ + NaOH",
+          "Phenol + HNO₃",
+          "Phenol + Br₂"
+        ],
+        "a": "A",
+        "e": "Reimer-Tiemann -> salicylaldehyde."
+      },
+      {
+        "q": "Which is used as a starting material for Kolbe-Schmidt reaction?",
+        "o": [
+          "Phenol + CO₂ + NaOH",
+          "Phenol + CHCl₃ + NaOH",
+          "Phenol + HNO₃",
+          "Phenol + Br₂"
+        ],
+        "a": "A",
+        "e": "Kolbe-Schmidt -> salicylic acid."
+      },
+      {
+        "q": "Which is used as a starting material for Kolbe electrolysis?",
+        "o": [
+          "Carboxylic acid",
+          "Alcohol",
+          "Ether",
+          "Phenol"
+        ],
+        "a": "A",
+        "e": "Kolbe electrolysis -> alkane."
+      },
+      {
+        "q": "Which is used as a starting material for Hoffmann bromamide reaction?",
+        "o": [
+          "Amide",
+          "Amine",
+          "Alcohol",
+          "Ether"
+        ],
+        "a": "A",
+        "e": "Amide -> amine."
+      },
+      {
+        "q": "Which is used as a starting material for Cannizzaro reaction?",
+        "o": [
+          "Aldehyde without α-H",
+          "Aldehyde with α-H",
+          "Ketone",
+          "Carboxylic acid"
+        ],
+        "a": "A",
+        "e": "Cannizzaro: aldehyde without α-H."
+      },
+      {
+        "q": "Which is used as a starting material for Aldol condensation?",
+        "o": [
+          "Aldehyde/ketone with α-H",
+          "Aldehyde without α-H",
+          "Carboxylic acid",
+          "Ether"
+        ],
+        "a": "A",
+        "e": "Aldol: aldehyde/ketone with α-H."
+      },
+      {
+        "q": "Which is used as a starting material for Clemmensen reduction?",
+        "o": [
+          "Aldehyde/ketone",
+          "Carboxylic acid",
+          "Ether",
+          "Phenol"
+        ],
+        "a": "A",
+        "e": "Clemmensen: aldehyde/ketone -> alkane."
+      },
+      {
+        "q": "Which is used as a starting material for Wolff-Kishner reduction?",
+        "o": [
+          "Aldehyde/ketone",
+          "Carboxylic acid",
+          "Ether",
+          "Phenol"
+        ],
+        "a": "A",
+        "e": "Wolff-Kishner: aldehyde/ketone -> alkane."
+      },
+      {
+        "q": "Which is used as a starting material for Rosenmund reduction?",
+        "o": [
+          "Acid chloride",
+          "Carboxylic acid",
+          "Ether",
+          "Phenol"
+        ],
+        "a": "A",
+        "e": "Acid chloride -> aldehyde."
+      },
+      {
+        "q": "Which is used as a starting material for Stephen reduction?",
+        "o": [
+          "Nitrile",
+          "Amide",
+          "Alcohol",
+          "Ether"
+        ],
+        "a": "A",
+        "e": "Nitrile -> aldehyde."
+      },
+      {
+        "q": "Which is used as a starting material for Gattermann-Koch reaction?",
+        "o": [
+          "Benzene + CO + HCl",
+          "Benzene + CH₃Cl",
+          "Benzene + HNO₃",
+          "Benzene + Br₂"
+        ],
+        "a": "A",
+        "e": "Benzene -> benzaldehyde."
+      },
+      {
+        "q": "Which is used as a starting material for Friedel-Crafts acylation?",
+        "o": [
+          "Benzene + acyl chloride",
+          "Benzene + alkyl halide",
+          "Benzene + HNO₃",
+          "Benzene + Br₂"
+        ],
+        "a": "A",
+        "e": "Benzene -> aromatic ketone."
+      },
+      {
+        "q": "Which is used as a starting material for Friedel-Crafts alkylation?",
+        "o": [
+          "Benzene + alkyl halide",
+          "Benzene + acyl chloride",
+          "Benzene + HNO₃",
+          "Benzene + Br₂"
+        ],
+        "a": "A",
+        "e": "Benzene -> alkylbenzene."
+      },
+      {
+        "q": "Which is used as a starting material for Nitration of benzene?",
+        "o": [
+          "Benzene + HNO₃/H₂SO₄",
+          "Benzene + HCl",
+          "Benzene + Br₂",
+          "Benzene + Cl₂"
+        ],
+        "a": "A",
+        "e": "Benzene -> nitrobenzene."
+      },
+      {
+        "q": "Which is used as a starting material for Sulphonation of benzene?",
+        "o": [
+          "Benzene + H₂SO₄",
+          "Benzene + HCl",
+          "Benzene + Br₂",
+          "Benzene + Cl₂"
+        ],
+        "a": "A",
+        "e": "Benzene -> benzenesulphonic acid."
+      },
+      {
+        "q": "Which is used as a starting material for Halogenation of benzene?",
+        "o": [
+          "Benzene + X₂/FeX₃",
+          "Benzene + HNO₃",
+          "Benzene + H₂SO₄",
+          "Benzene + NaOH"
+        ],
+        "a": "A",
+        "e": "Benzene -> halobenzene."
+      },
+      {
+        "q": "Which is used as a starting material for Oxidation of alcohol?",
+        "o": [
+          "Alcohol",
+          "Ether",
+          "Phenol",
+          "Carboxylic acid"
+        ],
+        "a": "A",
+        "e": "Alcohol -> aldehyde/ketone/acid."
+      },
+      {
+        "q": "Which is used as a starting material for Esterification?",
+        "o": [
+          "Alcohol + carboxylic acid",
+          "Ether + HI",
+          "Phenol + NaOH",
+          "Aldehyde + NH₃"
+        ],
+        "a": "A",
+        "e": "Alcohol + carboxylic acid -> ester."
       }
     ]
   },
