@@ -1095,127 +1095,194 @@ const aiData = {
     ]
   },
   "ch2": {
+    "title": "Ch 2 – Solutions",
     "questions": [
       {
-        "q": "[Placeholder] Solutions — AI Q1: Real question yahan aayega (photo se replace karna)",
+        "q": "Which of the following is true for an ideal solution?",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
+          "ΔHmix = 0 and ΔVmix = 0",
+          "ΔHmix > 0 and ΔVmix > 0",
+          "ΔHmix < 0 and ΔVmix < 0",
+          "ΔHmix = 0 but ΔVmix > 0"
         ],
         "a": "A",
-        "e": "Placeholder explanation for Solutions — AI Q1."
+        "e": "Ideal solution: no enthalpy/volume change on mixing."
       },
       {
-        "q": "[Placeholder] Solutions — AI Q2: Real question yahan aayega (photo se replace karna)",
+        "q": "A solution shows positive deviation from Raoult's law when",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "B",
-        "e": "Placeholder explanation for Solutions — AI Q2."
-      },
-      {
-        "q": "Raoult's law is applicable to",
-        "o": [
-          "Ideal solutions",
-          "Non-ideal solutions",
-          "Colloids",
-          "Suspensions"
+          "A-B interactions are weaker than A-A and B-B",
+          "A-B interactions are stronger",
+          "ΔHmix is negative",
+          "ΔVmix is negative"
         ],
         "a": "A",
-        "e": "Raoult's law holds for ideal solutions."
+        "e": "Positive deviation: weaker A-B interactions -> higher vapour pressure."
       },
       {
-        "q": "Which colligative property is used to determine molar mass of polymers?",
+        "q": "Which of the following forms a minimum boiling azeotrope?",
         "o": [
-          "Osmotic pressure",
-          "Elevation in boiling point",
-          "Depression in freezing point",
-          "Relative lowering of vapour pressure"
+          "Ethanol + water",
+          "Chloroform + acetone",
+          "Phenol + aniline",
+          "Water + nitric acid"
         ],
         "a": "A",
-        "e": "Osmotic pressure is best for polymers due to small values."
+        "e": "Ethanol-water shows positive deviation -> minimum boiling azeotrope."
       },
       {
-        "q": "The van't Hoff factor (i) for NaCl in aqueous solution is approximately",
+        "q": "Which pair forms a maximum boiling azeotrope?",
         "o": [
-          "1",
-          "2",
-          "0.5",
-          "3"
+          "Chloroform + acetone",
+          "Ethanol + water",
+          "Benzene + toluene",
+          "n-hexane + n-heptane"
         ],
-        "a": "B",
-        "e": "NaCl dissociates into 2 ions -> i ≈ 2."
+        "a": "A",
+        "e": "Chloroform-acetone shows negative deviation -> maximum boiling azeotrope."
+      },
+      {
+        "q": "According to Henry's law, the solubility of a gas in liquid is directly proportional to",
+        "o": [
+          "Partial pressure of gas",
+          "Temperature",
+          "Volume of liquid",
+          "Molar mass of gas"
+        ],
+        "a": "A",
+        "e": "p = KH·x; higher pressure -> higher solubility."
+      },
+      {
+        "q": "The solubility of gases in liquids generally decreases with",
+        "o": [
+          "Increase in temperature",
+          "Decrease in temperature",
+          "Increase in pressure",
+          "Decrease in volume"
+        ],
+        "a": "A",
+        "e": "Dissolution of gas is exothermic; higher T decreases solubility."
       },
       {
         "q": "Which of the following is a colligative property?",
         "o": [
-          "Vapour pressure",
-          "Osmotic pressure",
-          "Boiling point",
-          "Density"
-        ],
-        "a": "B",
-        "e": "Osmotic pressure is a colligative property."
-      },
-      {
-        "q": "Henry's law constant (KH) increases with",
-        "o": [
-          "Increase in temperature",
-          "Decrease in temperature",
-          "No change",
-          "Pressure"
+          "Relative lowering of vapour pressure",
+          "Viscosity",
+          "Surface tension",
+          "Refractive index"
         ],
         "a": "A",
-        "e": "KH increases with temperature (solubility decreases)."
+        "e": "Colligative properties depend on number of particles."
       },
       {
-        "q": "The molality of a solution is expressed as",
+        "q": "The relative lowering of vapour pressure of a dilute solution is equal to",
         "o": [
-          "moles solute/kg solvent",
-          "moles solute/L solution",
-          "g solute/L solution",
-          "moles solute/moles solution"
-        ],
-        "a": "A",
-        "e": "Molality = moles of solute per kg of solvent."
-      },
-      {
-        "q": "A solution showing positive deviation from Raoult's law forms",
-        "o": [
-          "Maximum boiling azeotrope",
-          "Minimum boiling azeotrope",
-          "Ideal solution",
-          "No azeotrope"
-        ],
-        "a": "B",
-        "e": "Positive deviation -> minimum boiling azeotrope."
-      },
-      {
-        "q": "The depression in freezing point is directly proportional to",
-        "o": [
+          "Mole fraction of solute",
+          "Mole fraction of solvent",
           "Molality",
-          "Molarity",
-          "Normality",
-          "Volume"
+          "Molarity"
         ],
         "a": "A",
-        "e": "ΔTf = Kf × m."
+        "e": "ΔP/P° = x_solute (Raoult's law)."
       },
       {
-        "q": "Which of the following is an example of a solid solution?",
+        "q": "The elevation in boiling point is given by",
         "o": [
-          "Brass",
-          "Sugar in water",
-          "Alcohol in water",
-          "CO2 in water"
+          "ΔTb = Kb·m",
+          "ΔTb = Kb/m",
+          "ΔTb = m/Kb",
+          "ΔTb = Kb·m²"
         ],
         "a": "A",
-        "e": "Brass (Cu-Zn alloy) is a solid solution."
+        "e": "ΔTb = Kb × molality."
+      },
+      {
+        "q": "The depression in freezing point is given by",
+        "o": [
+          "ΔTf = Kf·m",
+          "ΔTf = Kf/m",
+          "ΔTf = m/Kf",
+          "ΔTf = Kf·m²"
+        ],
+        "a": "A",
+        "e": "ΔTf = Kf × molality."
+      },
+      {
+        "q": "The unit of ebullioscopic constant is",
+        "o": [
+          "K kg mol⁻¹",
+          "K mol kg⁻¹",
+          "K",
+          "mol kg⁻¹"
+        ],
+        "a": "A",
+        "e": "Kb unit: K kg mol⁻¹."
+      },
+      {
+        "q": "The unit of cryoscopic constant is",
+        "o": [
+          "K kg mol⁻¹",
+          "K mol kg⁻¹",
+          "K",
+          "mol kg⁻¹"
+        ],
+        "a": "A",
+        "e": "Kf unit: K kg mol⁻¹."
+      },
+      {
+        "q": "Which of the following has the highest boiling point?",
+        "o": [
+          "0.1 M NaCl",
+          "0.1 M glucose",
+          "0.1 M urea",
+          "0.1 M sucrose"
+        ],
+        "a": "A",
+        "e": "NaCl gives 2 ions (i≈2) -> maximum effective particle concentration."
+      },
+      {
+        "q": "Which of the following has the lowest freezing point?",
+        "o": [
+          "0.1 M NaCl",
+          "0.1 M glucose",
+          "0.1 M urea",
+          "0.1 M sucrose"
+        ],
+        "a": "A",
+        "e": "NaCl has maximum i -> maximum ΔTf depression."
+      },
+      {
+        "q": "The van't Hoff factor (i) for a non-electrolyte is",
+        "o": [
+          "1",
+          "2",
+          "0",
+          "3"
+        ],
+        "a": "A",
+        "e": "Non-electrolyte does not dissociate; i = 1."
+      },
+      {
+        "q": "The van't Hoff factor for K₂SO₄ in aqueous solution is approximately",
+        "o": [
+          "3",
+          "2",
+          "1",
+          "4"
+        ],
+        "a": "A",
+        "e": "K₂SO₄ -> 2K⁺ + SO₄²⁻ -> 3 ions."
+      },
+      {
+        "q": "The van't Hoff factor for glucose in water is",
+        "o": [
+          "1",
+          "2",
+          "3",
+          "0"
+        ],
+        "a": "A",
+        "e": "Glucose is non-electrolyte -> i=1."
       },
       {
         "q": "The osmotic pressure of a solution is given by",
@@ -1229,15 +1296,125 @@ const aiData = {
         "e": "π = CRT (van't Hoff equation)."
       },
       {
-        "q": "Which factor does NOT affect solubility of a gas in liquid?",
+        "q": "The unit of osmotic pressure is",
         "o": [
-          "Nature of gas",
-          "Temperature",
-          "Pressure",
-          "Volume of container"
+          "atm or Pa",
+          "mol L⁻¹",
+          "K",
+          "J mol⁻¹"
         ],
-        "a": "D",
-        "e": "Volume of container does not affect solubility at equilibrium."
+        "a": "A",
+        "e": "Osmotic pressure is pressure -> atm/Pa."
+      },
+      {
+        "q": "The most accurate method to determine molar mass of a polymer is",
+        "o": [
+          "Osmotic pressure",
+          "Boiling point elevation",
+          "Freezing point depression",
+          "Vapour pressure lowering"
+        ],
+        "a": "A",
+        "e": "Osmotic pressure is most sensitive for large molar masses."
+      },
+      {
+        "q": "The molality of pure water is approximately",
+        "o": [
+          "55.5 mol kg⁻¹",
+          "18 mol kg⁻¹",
+          "1 mol kg⁻¹",
+          "100 mol kg⁻¹"
+        ],
+        "a": "A",
+        "e": "1000 g / 18 g mol⁻¹ ≈ 55.5 mol kg⁻¹."
+      },
+      {
+        "q": "The relation between molarity (M) and molality (m) is",
+        "o": [
+          "m = 1000M / (1000d − MM₂)",
+          "m = M/1000",
+          "m = 1000M",
+          "m = M"
+        ],
+        "a": "A",
+        "e": "m = 1000M / (1000d − M·M_solute)."
+      },
+      {
+        "q": "A solution contains 1 mole of solute in 1 kg of solvent. Its molality is",
+        "o": [
+          "1 m",
+          "1 M",
+          "0.5 m",
+          "2 m"
+        ],
+        "a": "A",
+        "e": "1 mol / 1 kg = 1 mol kg⁻¹."
+      },
+      {
+        "q": "The depression in freezing point of a solution depends on",
+        "o": [
+          "Number of solute particles",
+          "Nature of solute",
+          "Nature of solvent only",
+          "Volume of solution"
+        ],
+        "a": "A",
+        "e": "Colligative property."
+      },
+      {
+        "q": "Which of the following is an example of an ideal solution?",
+        "o": [
+          "Benzene + toluene",
+          "Chloroform + acetone",
+          "Ethanol + water",
+          "HCl + water"
+        ],
+        "a": "A",
+        "e": "Benzene-toluene shows ideal behaviour."
+      },
+      {
+        "q": "Which of the following is a non-ideal solution?",
+        "o": [
+          "Ethanol + acetone",
+          "Benzene + toluene",
+          "n-hexane + n-heptane",
+          "Chloroethane + bromoethane"
+        ],
+        "a": "A",
+        "e": "Ethanol-acetone has H-bonding -> non-ideal."
+      },
+      {
+        "q": "Which of the following is a solid solution?",
+        "o": [
+          "Brass",
+          "Milk",
+          "Fog",
+          "Smoke"
+        ],
+        "a": "A",
+        "e": "Brass is Cu-Zn solid solution."
+      },
+      {
+        "q": "The solubility of a solid in water generally",
+        "o": [
+          "Increases with temperature",
+          "Decreases with temperature",
+          "Remains constant",
+          "Decreases then increases"
+        ],
+        "a": "A",
+        "e": "Most solids dissolve more at higher T."
+      },
+      {
+        "q": "Which of the following statements is true for an azeotropic mixture?",
+        "o": [
+          "It boils at constant temperature",
+          "It has variable boiling point",
+          "It is an ideal solution",
+          "It cannot be separated by distillation"
+        ],
+        "a": "A",
+        "e": "Azeotropes boil at constant temperature."
       },
       {
         "q": "The relative lowering of vapour pressure is equal to",
@@ -1248,40 +1425,403 @@ const aiData = {
           "Molarity"
         ],
         "a": "A",
-        "e": "ΔP/P° = x_solute."
+        "e": "ΔP/P° = x₂."
       },
       {
-        "q": "Which is a non-ideal solution?",
+        "q": "The mole fraction of solute in a binary solution is",
         "o": [
-          "Benzene + toluene",
-          "Ethanol + water",
-          "n-hexane + n-heptane",
-          "Chloroethane + bromoethane"
-        ],
-        "a": "B",
-        "e": "Ethanol + water shows non-ideal behaviour (H-bonding)."
-      },
-      {
-        "q": "The unit of ebullioscopic constant is",
-        "o": [
-          "K kg mol−1",
-          "K mol kg−1",
-          "K",
-          "mol kg−1"
+          "n₂/(n₁+n₂)",
+          "n₁/(n₁+n₂)",
+          "n₂/n₁",
+          "n₁/n₂"
         ],
         "a": "A",
-        "e": "Kb unit is K kg mol−1."
+        "e": "x₂ = n₂/(n₁+n₂)."
       },
       {
-        "q": "Which colligative property is used to determine molar mass of a solute that decomposes at boiling point?",
+        "q": "The unit of molality is",
         "o": [
-          "Osmotic pressure",
-          "Elevation in boiling point",
-          "Depression in freezing point",
-          "Relative lowering of vapour pressure"
+          "mol kg⁻¹",
+          "mol L⁻¹",
+          "g L⁻¹",
+          "mol"
         ],
-        "a": "C",
-        "e": "Freezing point depression can be used for thermally unstable solutes."
+        "a": "A",
+        "e": "mol kg⁻¹."
+      },
+      {
+        "q": "The unit of molarity is",
+        "o": [
+          "mol L⁻¹",
+          "mol kg⁻¹",
+          "g L⁻¹",
+          "mol"
+        ],
+        "a": "A",
+        "e": "mol L⁻¹."
+      },
+      {
+        "q": "Which of the following solutions has the highest osmotic pressure?",
+        "o": [
+          "0.1 M NaCl",
+          "0.1 M glucose",
+          "0.1 M urea",
+          "0.1 M sucrose"
+        ],
+        "a": "A",
+        "e": "NaCl gives maximum i."
+      },
+      {
+        "q": "Which of the following has the lowest vapour pressure?",
+        "o": [
+          "0.1 M NaCl",
+          "0.1 M glucose",
+          "0.1 M urea",
+          "0.1 M sucrose"
+        ],
+        "a": "A",
+        "e": "NaCl gives maximum number of particles -> lowest vapour pressure."
+      },
+      {
+        "q": "The degree of dissociation (α) can be calculated from van't Hoff factor using",
+        "o": [
+          "α = (i−1)/(n−1)",
+          "α = i/n",
+          "α = i−1",
+          "α = (i+1)/n"
+        ],
+        "a": "A",
+        "e": "i = 1 + (n−1)α => α = (i−1)/(n−1)."
+      },
+      {
+        "q": "The degree of association (α) can be calculated from van't Hoff factor using",
+        "o": [
+          "α = (1−i)/(1−1/n)",
+          "α = i−1",
+          "α = i+1",
+          "α = i/n"
+        ],
+        "a": "A",
+        "e": "For association: i = 1 − α + α/n => α = (1−i)/(1−1/n)."
+      },
+      {
+        "q": "Which of the following statements is true for a positive deviation?",
+        "o": [
+          "ΔHmix > 0, ΔVmix > 0",
+          "ΔHmix < 0, ΔVmix < 0",
+          "ΔHmix = 0, ΔVmix = 0",
+          "ΔHmix > 0, ΔVmix < 0"
+        ],
+        "a": "A",
+        "e": "Positive deviation: ΔHmix>0, ΔVmix>0."
+      },
+      {
+        "q": "Which of the following statements is true for a negative deviation?",
+        "o": [
+          "ΔHmix < 0, ΔVmix < 0",
+          "ΔHmix > 0, ΔVmix > 0",
+          "ΔHmix = 0, ΔVmix = 0",
+          "ΔHmix > 0, ΔVmix < 0"
+        ],
+        "a": "A",
+        "e": "Negative deviation: ΔHmix<0, ΔVmix<0."
+      },
+      {
+        "q": "The vapour pressure of a pure liquid depends on",
+        "o": [
+          "Temperature",
+          "Volume of container",
+          "Surface area",
+          "Molar mass"
+        ],
+        "a": "A",
+        "e": "Vapour pressure increases with temperature."
+      },
+      {
+        "q": "Raoult's law for a solution of a non-volatile solute is",
+        "o": [
+          "P = P°x_solvent",
+          "P = P°x_solute",
+          "P = P°",
+          "P = P°(1+x)"
+        ],
+        "a": "A",
+        "e": "P = P° × x_solvent."
+      },
+      {
+        "q": "The osmotic pressure of a 0.1 M solution at 300 K is approximately",
+        "o": [
+          "2.46 atm",
+          "1.23 atm",
+          "4.92 atm",
+          "0.82 atm"
+        ],
+        "a": "A",
+        "e": "π = CRT = 0.1×0.0821×300 ≈ 2.46 atm."
+      },
+      {
+        "q": "The boiling point elevation constant is also called",
+        "o": [
+          "Ebullioscopic constant",
+          "Cryoscopic constant",
+          "Osmotic constant",
+          "Henry constant"
+        ],
+        "a": "A",
+        "e": "Ebullioscopic constant."
+      },
+      {
+        "q": "The freezing point depression constant is also called",
+        "o": [
+          "Cryoscopic constant",
+          "Ebullioscopic constant",
+          "Osmotic constant",
+          "Henry constant"
+        ],
+        "a": "A",
+        "e": "Cryoscopic constant."
+      },
+      {
+        "q": "Which of the following is NOT a colligative property?",
+        "o": [
+          "Vapour pressure of pure solvent",
+          "Osmotic pressure",
+          "Boiling point elevation",
+          "Freezing point depression"
+        ],
+        "a": "A",
+        "e": "Vapour pressure of pure solvent is not colligative."
+      },
+      {
+        "q": "The osmotic pressure of a solution is directly proportional to",
+        "o": [
+          "Molar concentration",
+          "Volume",
+          "Density",
+          "Viscosity"
+        ],
+        "a": "A",
+        "e": "π ∝ C."
+      },
+      {
+        "q": "The relative lowering of vapour pressure is a",
+        "o": [
+          "Colligative property",
+          "Non-colligative property",
+          "Chemical property",
+          "Mechanical property"
+        ],
+        "a": "A",
+        "e": "Colligative."
+      },
+      {
+        "q": "The mole fraction of solute in a solution is 0.1. The mole fraction of solvent is",
+        "o": [
+          "0.9",
+          "0.1",
+          "0.5",
+          "1.0"
+        ],
+        "a": "A",
+        "e": "x_solvent = 1 − 0.1 = 0.9."
+      },
+      {
+        "q": "Which of the following solutions has the highest boiling point?",
+        "o": [
+          "0.1 M NaCl",
+          "0.1 M glucose",
+          "0.1 M urea",
+          "0.1 M sucrose"
+        ],
+        "a": "A",
+        "e": "NaCl gives 2 ions -> highest ΔTb."
+      },
+      {
+        "q": "Which of the following has the highest freezing point?",
+        "o": [
+          "0.1 M glucose",
+          "0.1 M NaCl",
+          "0.1 M CaCl₂",
+          "0.1 M AlCl₃"
+        ],
+        "a": "A",
+        "e": "Glucose has i=1 -> lowest ΔTf depression -> highest freezing point."
+      },
+      {
+        "q": "The van't Hoff factor for CaCl₂ in aqueous solution is approximately",
+        "o": [
+          "3",
+          "2",
+          "1",
+          "4"
+        ],
+        "a": "A",
+        "e": "CaCl₂ -> Ca²⁺ + 2Cl⁻ -> 3 ions."
+      },
+      {
+        "q": "The van't Hoff factor for AlCl₃ in aqueous solution is approximately",
+        "o": [
+          "4",
+          "3",
+          "2",
+          "1"
+        ],
+        "a": "A",
+        "e": "AlCl₃ -> Al³⁺ + 3Cl⁻ -> 4 ions."
+      },
+      {
+        "q": "The van't Hoff factor for CH₃COOH in aqueous solution is",
+        "o": [
+          "Between 1 and 2",
+          "Exactly 2",
+          "Exactly 1",
+          "0"
+        ],
+        "a": "A",
+        "e": "Weak acid partially dissociates -> 1 < i < 2."
+      },
+      {
+        "q": "The van't Hoff factor for a solute that associates in solution is",
+        "o": [
+          "Less than 1",
+          "Greater than 1",
+          "Equal to 1",
+          "Zero"
+        ],
+        "a": "A",
+        "e": "Association decreases number of particles -> i<1."
+      },
+      {
+        "q": "The van't Hoff factor for a solute that dissociates in solution is",
+        "o": [
+          "Greater than 1",
+          "Less than 1",
+          "Equal to 1",
+          "Zero"
+        ],
+        "a": "A",
+        "e": "Dissociation increases number of particles -> i>1."
+      },
+      {
+        "q": "A solution contains 0.1 mol of solute in 0.5 kg of solvent. Its molality is",
+        "o": [
+          "0.2 m",
+          "0.1 m",
+          "0.5 m",
+          "0.05 m"
+        ],
+        "a": "A",
+        "e": "m = 0.1/0.5 = 0.2 mol kg⁻¹."
+      },
+      {
+        "q": "Which of the following is an example of a colloid?",
+        "o": [
+          "Milk",
+          "Salt solution",
+          "Sugar solution",
+          "Air"
+        ],
+        "a": "A",
+        "e": "Milk is an emulsion (colloid)."
+      },
+      {
+        "q": "Which of the following statements is correct for an ideal solution?",
+        "o": [
+          "ΔHmix = 0, ΔVmix = 0",
+          "ΔHmix > 0, ΔVmix > 0",
+          "ΔHmix < 0, ΔVmix < 0",
+          "ΔHmix > 0, ΔVmix < 0"
+        ],
+        "a": "A",
+        "e": "Ideal solution: no enthalpy/volume change."
+      },
+      {
+        "q": "Which of the following statements is correct for a positive deviation?",
+        "o": [
+          "ΔHmix > 0, ΔVmix > 0",
+          "ΔHmix < 0, ΔVmix < 0",
+          "ΔHmix = 0, ΔVmix = 0",
+          "ΔHmix > 0, ΔVmix < 0"
+        ],
+        "a": "A",
+        "e": "Positive deviation."
+      },
+      {
+        "q": "Which of the following statements is correct for a negative deviation?",
+        "o": [
+          "ΔHmix < 0, ΔVmix < 0",
+          "ΔHmix > 0, ΔVmix > 0",
+          "ΔHmix = 0, ΔVmix = 0",
+          "ΔHmix > 0, ΔVmix < 0"
+        ],
+        "a": "A",
+        "e": "Negative deviation."
+      },
+      {
+        "q": "The degree of dissociation (α) is related to van't Hoff factor by",
+        "o": [
+          "α = (i−1)/(n−1)",
+          "α = i/n",
+          "α = i−1",
+          "α = (i+1)/n"
+        ],
+        "a": "A",
+        "e": "i = 1 + (n−1)α."
+      },
+      {
+        "q": "The degree of association (α) is related to van't Hoff factor by",
+        "o": [
+          "α = (1−i)/(1−1/n)",
+          "α = i−1",
+          "α = i+1",
+          "α = i/n"
+        ],
+        "a": "A",
+        "e": "i = 1 − α + α/n."
+      },
+      {
+        "q": "Which of the following statements is true for an azeotrope?",
+        "o": [
+          "It boils at constant temperature",
+          "It has variable boiling point",
+          "It is an ideal solution",
+          "It cannot be separated by distillation"
+        ],
+        "a": "A",
+        "e": "Azeotrope boils at constant temperature."
+      },
+      {
+        "q": "The depression in freezing point is directly proportional to",
+        "o": [
+          "Molality",
+          "Molarity",
+          "Normality",
+          "Volume"
+        ],
+        "a": "A",
+        "e": "ΔTf = Kf·m."
+      },
+      {
+        "q": "The elevation in boiling point is directly proportional to",
+        "o": [
+          "Molality",
+          "Molarity",
+          "Normality",
+          "Volume"
+        ],
+        "a": "A",
+        "e": "ΔTb = Kb·m."
+      },
+      {
+        "q": "Which of the following is an example of a solid solution?",
+        "o": [
+          "Brass",
+          "Milk",
+          "Fog",
+          "Smoke"
+        ],
+        "a": "A",
+        "e": "Brass is Cu-Zn solid solution."
       }
     ]
   },
