@@ -1,4 +1,4 @@
-// Chemistry PYQ data — real questions for Ch 1–12 + placeholders for ch13–ch16
+// Chemistry PYQ data — real questions for Ch 1–13 + placeholders for ch14–ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -5405,89 +5405,391 @@ const pyqData = {
     "title": "Ch 13 – Amines",
     "formulas": [
       {
-        "name": "Basicity (methylamines in water)",
-        "formula": "2° > 1° > 3° > NH₃"
+        "name": "Hofmann Bromamide Reaction",
+        "formula": "R-CONH2 + Br2 + 4KOH -> R-NH2 + K2CO3 + 2KBr + 2H2O"
       },
       {
-        "name": "Hinsberg test",
-        "formula": "1° → soluble · 2° → insoluble · 3° → no reaction"
+        "name": "Carbylamine Reaction",
+        "formula": "R-NH2 + CHCl3 + 3KOH(alc.) -> R-NC + 3KCl + 3H2O"
+      },
+      {
+        "name": "Diazotization",
+        "formula": "C6H5NH2 + NaNO2 + HCl (273–278 K) -> C6H5N2+Cl−"
+      },
+      {
+        "name": "Sandmeyer Reaction",
+        "formula": "C6H5N2+Cl− + CuCl/HCl -> C6H5Cl + N2"
+      },
+      {
+        "name": "Gattermann Reaction",
+        "formula": "C6H5N2+Cl− + Cu powder/HCl -> C6H5Cl + N2"
+      },
+      {
+        "name": "Hinsberg Test",
+        "formula": "R-NH2 + C6H5SO2Cl -> R-NHSO2C6H5 (soluble in NaOH)"
       }
     ],
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] Amines — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "The main product of the following reaction is (Ph-NO2 --Sn+HCl-->)",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "A",
-          "e": "Placeholder explanation for Amines — Section A Q1."
-        },
-        {
-          "q": "[Placeholder] Amines — Section A Q2: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "C6H5OH",
+            "C6H5NH2",
+            "C6H5CH3",
+            "C6H6"
           ],
           "a": "B",
-          "e": "Placeholder explanation for Amines — Section A Q2."
+          "e": "Reduction of nitrobenzene with Sn/HCl gives aniline."
+        },
+        {
+          "q": "The product of the reaction C6H5N2+Cl− --H2O/Δ--> is",
+          "o": [
+            "Aniline",
+            "Methyl alcohol",
+            "Phenol",
+            "None of these"
+          ],
+          "a": "C",
+          "e": "Benzenediazonium chloride hydrolyses to phenol + N2 + HCl."
+        },
+        {
+          "q": "Number of π (π) bond in aniline is",
+          "o": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "a": "D",
+          "e": "Benzene ring has 3 π bonds in aniline."
+        },
+        {
+          "q": "An organic compound reacts with benzene sulphonyl chloride and product dissolves in aqueous NaOH. The compound is—",
+          "o": [
+            "R-NH2",
+            "R2NH",
+            "R3N",
+            "All of these"
+          ],
+          "a": "A",
+          "e": "Hinsberg test: primary amine forms sulphonamide soluble in NaOH."
+        },
+        {
+          "q": "A compound on hydrolysis gives 1° amine. The compound is—",
+          "o": [
+            "An amide",
+            "amide",
+            "cyanide",
+            "None"
+          ],
+          "a": "A",
+          "e": "Amide hydrolysis gives 1° amine + carboxylic acid (book key A)."
+        },
+        {
+          "q": "Aniline reacts with Acetaldehyde to form",
+          "o": [
+            "Carbylamines",
+            "Nitrobenzene",
+            "Imine",
+            "Schiff's base"
+          ],
+          "a": "D",
+          "e": "C6H5NH2 + CH3CHO -> Schiff's base (C6H5-N=CH-CH3)."
+        },
+        {
+          "q": "(O2N-C6H4-NO2 --X--> O2N-C6H4-NH2). The X is",
+          "o": [
+            "LiAlH4",
+            "Sn/HCl",
+            "Na2S/(NH4)2S",
+            "All of these"
+          ],
+          "a": "B",
+          "e": "Selective reduction of one nitro group to amine uses Sn/HCl."
+        },
+        {
+          "q": "Which of the following is obtained on heating aqueous solution of benzene diazonium chloride ?",
+          "o": [
+            "Benzene",
+            "Benzyl alcohol",
+            "Phenol",
+            "Chlorobenzene"
+          ],
+          "a": "C",
+          "e": "Benzenediazonium chloride + H2O -> phenol."
+        },
+        {
+          "q": "The general formula of an amine is ?",
+          "o": [
+            "CnH2n+1N",
+            "CnH2n+2N",
+            "CnH2n+3N",
+            "CnH2nN"
+          ],
+          "a": "C",
+          "e": "Aliphatic amine formula CnH2n+3N."
+        },
+        {
+          "q": "Which of the following is Isopropyl amine?",
+          "o": [
+            "CH3-CH2-CH2-NH2",
+            "CH3-CH(NH2)-CH3",
+            "CH3-CH2-NH-C2H5",
+            "CH3-CH(CH3)-CH2-NH2"
+          ],
+          "a": "B",
+          "e": "Isopropyl amine = CH3-CH(NH2)-CH3."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] Amines — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Methylamine can be prepared by",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Wurtz reaction",
+            "Hoffmann bromamide reaction",
+            "Friedel-Crafts reaction",
+            "None of these"
           ],
           "a": "B",
-          "e": "Placeholder explanation for Amines — Section B Q1."
+          "e": "Hofmann bromamide degradation of acetamide gives methylamine."
         },
         {
-          "q": "[Placeholder] Amines — Section B Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "CH3CN on reduction gives",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "CH4",
+            "CH3COOH",
+            "C2H5NH2",
+            "C2H5COOH"
           ],
           "a": "C",
-          "e": "Placeholder explanation for Amines — Section B Q2."
+          "e": "CH3CN + 4[H] -> CH3CH2NH2 (ethylamine)."
+        },
+        {
+          "q": "The product of the reaction CH3CN --H2O/H+--> is",
+          "o": [
+            "CH3COOH",
+            "CH3CH2NHOH",
+            "CH3CONH2",
+            "CH3CHO"
+          ],
+          "a": "A",
+          "e": "Nitrile hydrolysis gives carboxylic acid (CH3COOH)."
+        },
+        {
+          "q": "Which of the following is the most basic ?",
+          "o": [
+            "C6H5NH2",
+            "(C2H5)2NH",
+            "CH3NH2",
+            "(CH3)3N"
+          ],
+          "a": "B",
+          "e": "Secondary ethylamine is most basic among given options."
+        },
+        {
+          "q": "Which of the following is the strongest base?",
+          "o": [
+            "NH3",
+            "CH3-NH2",
+            "(CH3)2NH",
+            "(CH3)3N"
+          ],
+          "a": "C",
+          "e": "(CH3)2NH is strongest base in aqueous solution (key C)."
+        },
+        {
+          "q": "CH3CH2NH2 is known as—",
+          "o": [
+            "Ethyl amine",
+            "Propyl amine",
+            "Methyl amine",
+            "Ammonia"
+          ],
+          "a": "A",
+          "e": "C2H5NH2 = ethylamine."
+        },
+        {
+          "q": "What is the decreasing order of basicity ?",
+          "o": [
+            "NH3 > C2H5NH2 > (C2H5)2NH > (C2H5)3N",
+            "(C2H5)3N > (C2H5)2NH > C2H5NH2 > NH3",
+            "(C2H5)2NH > C2H5NH2 > (C2H5)3N > NH3",
+            "(C2H5)2NH > C2H5NH2 > NH3 > (C2H5)3N"
+          ],
+          "a": "C",
+          "e": "In aqueous solution: (C2H5)2NH > C2H5NH2 > (C2H5)3N > NH3."
+        },
+        {
+          "q": "(CH3)3C-NH2 is a",
+          "o": [
+            "Primary amine",
+            "Secondary amine",
+            "Tertiary amine",
+            "Quaternary salt"
+          ],
+          "a": "A",
+          "e": "tert-Butylamine is a primary amine."
+        },
+        {
+          "q": "Which of the following is the strongest base in aqueous solution ?",
+          "o": [
+            "C2H5NH2",
+            "CH3NH2",
+            "(CH3)3N",
+            "(CH3)2NH"
+          ],
+          "a": "C",
+          "e": "(CH3)3N is strongest base in aqueous (key C)."
+        },
+        {
+          "q": "Which of the following can be represented by molecular formula C3H9N ?",
+          "o": [
+            "Primary amine",
+            "Secondary amine",
+            "Tertiary amine",
+            "All of these"
+          ],
+          "a": "D",
+          "e": "C3H9N can be primary, secondary or tertiary amine."
+        },
+        {
+          "q": "Which of the following is reduced to get a secondary amine ?",
+          "o": [
+            "Nitrile",
+            "Nitro compound",
+            "Carbylamine",
+            "Amide"
+          ],
+          "a": "C",
+          "e": "Reduction of carbylamine/isocyanide gives secondary amine (key C)."
+        },
+        {
+          "q": "The functional group of secondary amine is",
+          "o": [
+            "−NH−",
+            "−NH2",
+            "−NH3",
+            "−NH3+"
+          ],
+          "a": "A",
+          "e": "Secondary amine has −NH−."
+        },
+        {
+          "q": "The IUPAC name of CH3-CH(NH2)-CH3 is",
+          "o": [
+            "Propyl amine",
+            "Isopropyl amine",
+            "Propan-1-amine",
+            "Propan-2-amine"
+          ],
+          "a": "D",
+          "e": "CH3-CH(NH2)-CH3 = propan-2-amine."
+        },
+        {
+          "q": "Primary amine on reaction with Grignard reagent gives which of the following?",
+          "o": [
+            "An alkane",
+            "A higher amine",
+            "A secondary amine",
+            "None of these"
+          ],
+          "a": "A",
+          "e": "RNH2 + RMgX -> R-H (alkane) + Mg(NHX)."
+        },
+        {
+          "q": "Which of the following is the most basic?",
+          "o": [
+            "C6H5NH2",
+            "(CH3)2NH",
+            "(CH3)3N",
+            "NH3"
+          ],
+          "a": "B",
+          "e": "(CH3)2NH is most basic among these."
+        },
+        {
+          "q": "Which of the following is Hinsberg reagent?",
+          "o": [
+            "Benzene sulphonic acid",
+            "Benzene sulphonamide",
+            "p-Toluene sulphonyl chloride",
+            "None of these"
+          ],
+          "a": "C",
+          "e": "Hinsberg reagent = benzenesulphonyl chloride (p-toluenesulphonyl chloride)."
+        },
+        {
+          "q": "Which of the following is formed when acetamide reacts with Br2/KOH?",
+          "o": [
+            "Acetone",
+            "Methyl amine",
+            "Acetaldehyde",
+            "Ammonia"
+          ],
+          "a": "B",
+          "e": "Hofmann bromamide: CH3CONH2 -> CH3NH2."
+        },
+        {
+          "q": "Methylamine on heating with chloroform and alcoholic KOH gives",
+          "o": [
+            "CH3OH",
+            "CH3CN",
+            "CH3CHO",
+            "CH3NC"
+          ],
+          "a": "D",
+          "e": "Carbylamine reaction: CH3NH2 + CHCl3 + alc. KOH -> CH3NC."
+        },
+        {
+          "q": "Which of the following is the most basic ?",
+          "o": [
+            "C6H5NH2",
+            "(C6H5)2NH",
+            "C2H5NH2",
+            "(C2H5)2NH"
+          ],
+          "a": "D",
+          "e": "(C2H5)2NH is most basic."
+        },
+        {
+          "q": "Reaction of primary amine with chloroform in the presence of alcoholic KOH is called ?",
+          "o": [
+            "Hydrolysis",
+            "Reduction",
+            "Wurtz reaction",
+            "Carbylamine reaction"
+          ],
+          "a": "D",
+          "e": "Carbylamine reaction -> isocyanide."
         }
       ]
     },
     "sectionC": {
       "questions": [
         {
-          "q": "[Placeholder] Amines — Section C Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Primary amine is detected by",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "HCl",
+            "CHCl3 + KOH",
+            "NaOH",
+            "CHCl3"
           ],
-          "a": "C",
-          "e": "Placeholder explanation for Amines — Section C Q1."
+          "a": "B",
+          "e": "Carbylamine test: CHCl3 + alc. KOH gives foul smelling isocyanide."
         },
         {
-          "q": "[Placeholder] Amines — Section C Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Which of the following is Hinsberg reagent ?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Benzene sulphonyl chloride",
+            "Benzene sulphonic acid",
+            "Ethyl oxalate",
+            "Acetyl chloride"
           ],
-          "a": "D",
-          "e": "Placeholder explanation for Amines — Section C Q2."
+          "a": "A",
+          "e": "Hinsberg reagent = benzene sulphonyl chloride."
         }
       ]
     }
