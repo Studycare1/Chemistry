@@ -2965,8 +2965,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798031614"></script>
-<script src="ai_questions.js?v=1798031614"></script>
+<script src="questions.js?v=1798032038"></script>
+<script src="ai_questions.js?v=1798032038"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -3550,7 +3550,7 @@ function submitCurrentSection() {
         device: window._getDeviceInfo(), details: details
       });
     }
-  } catch(e) { console.log('Firebase log error:', e); }
+  } catch(e) { // console.log('Firebase log error:', e); }
   renderQuestions();
 }
 
@@ -3774,7 +3774,7 @@ setTimeout(updateBookmarkCount, 100);
           const keys = await caches.keys();
           await Promise.all(keys.map(k => caches.delete(k)));
         }
-      } catch(e) { console.log('cache clear error:', e); }
+      } catch(e) { // console.log('cache clear error:', e); }
       // Cache-busting query param + hard reload
       const url = new URL(window.location.href);
       url.searchParams.set('v', Date.now());
@@ -4112,7 +4112,7 @@ window.submitCurrentSection = function() {
         device: window._getDeviceInfo(), details: details
       });
     }
-  } catch(e) { console.log('Firebase log error:', e); }
+  } catch(e) { // console.log('Firebase log error:', e); }
   renderQuestions();
   // Update history area
   renderHistory();
@@ -4499,7 +4499,7 @@ if ('serviceWorker' in navigator) {
   navigator.serviceWorker.getRegistrations().then(function(regs) {
     regs.forEach(function(r) {
       if (r.active && r.active.scriptURL.includes('sw.js')) {
-        console.log('SW active:', r.active.scriptURL);
+        // console.log('SW active:', r.active.scriptURL);
       }
     });
   });
@@ -5155,7 +5155,7 @@ function aiQuickAction(type) {
     const clean = mk.filter(m => Array.isArray(m.o) && m.o.length === 4 && typeof m.e === 'string' && m.e.length > 0);
     if (clean.length !== mk.length) {
       localStorage.setItem('studycare_chem_mistakes', JSON.stringify(clean));
-      console.log('🧹 Removed ' + (mk.length - clean.length) + ' old incomplete mistakes');
+      // console.log('🧹 Removed ' + (mk.length - clean.length) + ' old incomplete mistakes');
     }
   } catch(e){}
 })();
@@ -5167,7 +5167,7 @@ function aiQuickAction(type) {
     const clean = mk.filter(m => Array.isArray(m.o) && m.o.length === 4 && typeof m.e === 'string' && m.e.trim().length > 0);
     if (clean.length !== mk.length) {
       localStorage.setItem('studycare_chem_mistakes', JSON.stringify(clean));
-      console.log('🧹 Removed ' + (mk.length - clean.length) + ' incomplete old mistakes');
+      // console.log('🧹 Removed ' + (mk.length - clean.length) + ' incomplete old mistakes');
     }
   } catch(e){}
 })();
@@ -5292,7 +5292,7 @@ function markDailyComplete(score, total) {
 // FEATURE 17: Mock Test Full Paper (30 random Qs)
 // ══════════════════════════════════════════════════════════
 function startMockTest() {
-  console.log('🚀 startMockTest called');
+  // console.log('🚀 startMockTest called');
   if (!confirm('📝 Mock Test — 70 questions (70% PYQ + 30% AI)\nTime: 35 minutes\nMax attempt: 35 questions\n\n36th pe click karte hi auto-submit ho jayega.\n\nStart?')) return;
   
   // Gather all PYQ questions from all chapters
@@ -5377,7 +5377,7 @@ function checkMockAttemptLimit() {
 
 
 function startCustomQuiz(type, questions, title) {
-  console.log('🚀 startCustomQuiz called:', type, questions.length, title);
+  // console.log('🚀 startCustomQuiz called:', type, questions.length, title);
   try {
     // Name check — fallback to saved
     if (!userName || userName === 'Anonymous') {
@@ -5389,7 +5389,7 @@ function startCustomQuiz(type, questions, title) {
         return;
       }
     }
-    console.log('✅ Name OK:', userName);
+    // console.log('✅ Name OK:', userName);
     
     // Setup custom quiz
     window._customQuiz = {
@@ -5413,13 +5413,13 @@ function startCustomQuiz(type, questions, title) {
       if (tab === 'ai') return window._customQuizOrigGet ? window._customQuizOrigGet('ai') : [];
       return window._customQuizOrigGet(tab);
     };
-    console.log('✅ getSectionQuestions overridden');
+    // console.log('✅ getSectionQuestions overridden');
     
     // Hide homepage, show quiz
     document.getElementById('start-screen').classList.add('hidden');
     document.getElementById('quiz-screen').classList.remove('hidden');
     document.body.classList.add('quiz-active');
-    console.log('✅ Screens toggled');
+    // console.log('✅ Screens toggled');
     
     // State
     currentChapter = '_custom_' + type; window.currentChapter = currentChapter;
@@ -5429,7 +5429,7 @@ function startCustomQuiz(type, questions, title) {
     tabDone = { sectionA: false, sectionB: true, sectionC: true, ai: true };
     sectionSubmitted = { sectionA: false, sectionB: true, sectionC: true, ai: true };
     sectionScores = { sectionA: null, sectionB: null, sectionC: null, ai: null };
-    console.log('✅ State set');
+    // console.log('✅ State set');
     
     // Tabs visibility
     ['sectionB','sectionC','ai'].forEach(t => {
@@ -5438,28 +5438,28 @@ function startCustomQuiz(type, questions, title) {
     });
     const tabA = document.getElementById('tab-sectionA');
     if (tabA) { tabA.style.display = ''; tabA.classList.add('active'); }
-    console.log('✅ Tabs updated');
+    // console.log('✅ Tabs updated');
     
     // Header
     const titleEl = document.getElementById('current-chapter-title');
     if (titleEl) titleEl.innerText = title;
     const cntEl = document.getElementById('cnt-sectionA');
     if (cntEl) cntEl.innerText = questions.length;
-    console.log('✅ Header set');
+    // console.log('✅ Header set');
     
     // Render
-    console.log('🚀 Calling renderQuestions...');
+    // console.log('🚀 Calling renderQuestions...');
     renderQuestions();
-    console.log('✅ renderQuestions done');
+    // console.log('✅ renderQuestions done');
     
-    console.log('🚀 Calling startTabTimer...');
+    // console.log('🚀 Calling startTabTimer...');
     startTabTimer();
-    console.log('✅ startTabTimer done');
+    // console.log('✅ startTabTimer done');
     
     // Scroll top
     const qsEl = document.getElementById('quiz-screen');
     if (qsEl) qsEl.scrollTop = 0;
-    console.log('✅ startCustomQuiz complete!');
+    // console.log('✅ startCustomQuiz complete!');
   } catch(e) {
     console.error('❌ startCustomQuiz ERROR:', e);
     alert('Error: ' + e.message + '\n\nStack: ' + (e.stack || '').substring(0, 300));
@@ -6166,7 +6166,7 @@ window._runHealthCheck = function() {
   document.body.appendChild(modal);
   
   // Also log to console
-  console.log('🔍 HEALTH CHECK:', { ok: ok.length, issues: issues.length, issuesList: issues });
+  // console.log('🔍 HEALTH CHECK:', { ok: ok.length, issues: issues.length, issuesList: issues });
   return { ok: ok.length, issues: issues.length, issuesList: issues };
 };
 
@@ -6287,7 +6287,7 @@ window.startCustomQuiz = function(type, questions, title) {
 
 
 window.openAICoach = window.openAICoach || function() {
-  console.log('openAICoach called');
+  // console.log('openAICoach called');
   try {
     var m = document.getElementById('ai-coach-modal');
     if (!m) { alert('AI modal missing'); return; }
@@ -6323,7 +6323,7 @@ window.autoInitDailyQuiz = function() {
     // (PYQ-only daily quiz — cache used only if generated today by this function)
     if (cached && cached.date === today && Array.isArray(cached.questions) && cached.questions.length > 0) {
       window._dailyData = cached;
-      console.log('✅ Daily Quiz from cache:', cached.questions.length, 'questions');
+      // console.log('✅ Daily Quiz from cache:', cached.questions.length, 'questions');
       return;
     }
     const allPyq = [];
@@ -6367,12 +6367,12 @@ window.autoInitDailyQuiz = function() {
     const cache = { date: today, questions: dailyQs, ts: Date.now() };
     localStorage.setItem('studycare_chem_daily_cache', JSON.stringify(cache));
     window._dailyData = cache;
-    console.log('✅ Daily Quiz generated from PYQ:', dailyQs.length, 'questions');
+    // console.log('✅ Daily Quiz generated from PYQ:', dailyQs.length, 'questions');
   } catch(e) { console.error('autoInitDailyQuiz error:', e); }
 };
 
 window.startDailyQuiz = function() {
-  console.log('🚀 startDailyQuiz called');
+  // console.log('🚀 startDailyQuiz called');
   try {
     if (!window._dailyData || !window._dailyData.questions || window._dailyData.questions.length === 0) {
       window.autoInitDailyQuiz();
@@ -6406,7 +6406,7 @@ window.startDailyQuiz = function() {
 window.addEventListener('load', function() {
   setTimeout(function() {
     if (typeof window.autoInitDailyQuiz === 'function') {
-      console.log('🚀 autoInitDailyQuiz called on window.load');
+      // console.log('🚀 autoInitDailyQuiz called on window.load');
       window.autoInitDailyQuiz();
     }
   }, 800);
@@ -6544,7 +6544,7 @@ window.startDailyQuiz = function() {
     try {
       window.autoInitDailyQuiz();
       if (window._dailyData && window._dailyData.questions && window._dailyData.questions.length > 0) {
-        console.log('✅ Daily Quiz auto-fixed:', window._dailyData.questions.length, 'questions');
+        // console.log('✅ Daily Quiz auto-fixed:', window._dailyData.questions.length, 'questions');
       } else {
         showError('⚠️ Init ran but no data — pyqData: ' + (typeof pyqData));
       }
@@ -6556,7 +6556,7 @@ window.startDailyQuiz = function() {
     const btn = document.getElementById('daily-btn');
     if (btn) {
       btn.onclick = function() { window.startDailyQuiz(); };
-      console.log('✅ Daily button re-bound');
+      // console.log('✅ Daily button re-bound');
     }
   }
 
@@ -8822,7 +8822,7 @@ window.addEventListener('load', function(){
     });
     if (changed) {
       localStorage.setItem('studycare_chem_pending', JSON.stringify(q));
-      console.log('✅ Migrated pending queue paths to top-level studycare_physics');
+      // console.log('✅ Migrated pending queue paths to top-level studycare_physics');
     }
   } catch(e) {}
   window.addEventListener('load', function(){
@@ -9046,7 +9046,7 @@ window.addEventListener('load', function(){
       var dailyQs = allPyq.slice(0, Math.min(20, allPyq.length));
       window._dailyData = { date: today, questions: dailyQs, ts: Date.now() };
       try { localStorage.setItem('studycare_chem_daily_cache', JSON.stringify(window._dailyData)); } catch(_) {}
-      console.log('✅ Daily from real PYQ:', dailyQs.length);
+      // console.log('✅ Daily from real PYQ:', dailyQs.length);
     } catch(e) { console.error(e); }
   };
 
@@ -9064,7 +9064,7 @@ window.addEventListener('load', function(){
         mockQs = mockQs.concat(aiAll.slice(pickedAI.length, pickedAI.length + (70 - mockQs.length)));
       }
       mockQs = window._shuffleArr(mockQs);
-      console.log('🎯 Mock: ' + mockQs.length + ' Qs (PYQ=' + pickedPyq.length + ', AI=' + pickedAI.length + ')');
+      // console.log('🎯 Mock: ' + mockQs.length + ' Qs (PYQ=' + pickedPyq.length + ', AI=' + pickedAI.length + ')');
       if (typeof startCustomQuiz === 'function') {
         startCustomQuiz('mock', mockQs, '📝 Mock Test (70 Qs)');
         window._mockTest = { totalAllowed: 70, maxAttempts: 35, attempts: 0, autoSubmitted: false };
@@ -9183,7 +9183,7 @@ window.addEventListener('load', function(){
 
   // Override submit button handler if it's inline onclick="promptSubmitSection()"
   // Ensure that even if some other function gets called, our submitCurrentSection is invoked.
-  console.log('✅ Daily/Custom Submit Fix loaded');
+  // console.log('✅ Daily/Custom Submit Fix loaded');
 })();
 </script>
 
@@ -9303,7 +9303,7 @@ window.addEventListener('load', function(){
             if (typeof sectionScores !== 'undefined') sectionScores[tab] = null;
             var tabEl = document.getElementById('tab-' + tab);
             if (tabEl) tabEl.classList.remove('done');
-            console.log('🔧 Reset done state for empty submitted tab:', tab);
+            // console.log('🔧 Reset done state for empty submitted tab:', tab);
           }
         }
       });
@@ -9402,7 +9402,7 @@ window.addEventListener('load', function(){
   try { getSectionQuestions = _cleanGetSection; } catch(e) {}
   window.getSectionQuestions = _cleanGetSection;
   window._customQuizOrigGet = _cleanGetSection;
-  console.log('✅ getSectionQuestions: CLEAN override installed');
+  // console.log('✅ getSectionQuestions: CLEAN override installed');
 })();
 
 </script>
@@ -9427,7 +9427,7 @@ window.addEventListener('load', function(){
                 // Re-render via original renderQuestions
                 if (typeof renderQuestions === 'function') {
                   renderQuestions();
-                  console.log('🔧 Watchdog: forced renderQuestions for AI tab');
+                  // console.log('🔧 Watchdog: forced renderQuestions for AI tab');
                 }
               }
             }
