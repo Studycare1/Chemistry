@@ -1,4 +1,4 @@
-// Chemistry PYQ data — real questions for Ch 1–15 + placeholders for ch16
+// Chemistry PYQ data — real questions for Ch 1–14 + placeholders for ch15–ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -5798,93 +5798,273 @@ const pyqData = {
     "title": "Ch 14 – Biomolecules",
     "formulas": [
       {
-        "name": "Glucose",
-        "formula": "C₆H₁₂O₆"
+        "name": "Sucrose Hydrolysis",
+        "formula": "C12H22O11 + H2O --invertase--> C6H12O6 (glucose) + C6H12O6 (fructose)"
       },
       {
-        "name": "Sucrose",
-        "formula": "C₁₂H₂₂O₁₁ (non-reducing)"
+        "name": "Starch Hydrolysis",
+        "formula": "(C6H10O5)n + nH2O --diastase--> n C6H12O6"
       },
       {
-        "name": "Peptide bond",
-        "formula": "–CO–NH– (between amino acids)"
+        "name": "Peptide Bond",
+        "formula": "NH2CHR-COOH + NH2CHR'-COOH -> NH2CHR-CO-NH-CHR'-COOH + H2O"
+      },
+      {
+        "name": "Zwitterion",
+        "formula": "+NH3-CHR-COO− (neutral dipolar ion)"
       }
     ],
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] Biomolecules — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "In reaction, OHCH2-(CHOH)4-CHO --HI, Δ--> ...... product is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Fructose",
+            "n-hexane",
+            "Gluconic acid",
+            "None of these"
           ],
           "a": "B",
-          "e": "Placeholder explanation for Biomolecules — Section A Q1."
+          "e": "HI/red P reduces glucose to n-hexane."
         },
         {
-          "q": "[Placeholder] Biomolecules — Section A Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Carbohydrate with yields three to ten monosaccharide units on hydrolysis is called—",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Monosaccharide",
+            "Disaccharide",
+            "Oligosaccharide",
+            "Polysaccharide"
           ],
           "a": "C",
-          "e": "Placeholder explanation for Biomolecules — Section A Q2."
+          "e": "3–10 monosaccharide units = oligosaccharide."
+        },
+        {
+          "q": "Formula of sucrose is—",
+          "o": [
+            "C12H22O12",
+            "C12H22O11",
+            "C12H24O11",
+            "C12H22O10"
+          ],
+          "a": "B",
+          "e": "Sucrose = C12H22O11."
+        },
+        {
+          "q": "Sweetest of all sugar is",
+          "o": [
+            "Glucose",
+            "Lactose",
+            "Sucrose",
+            "Fructose"
+          ],
+          "a": "D",
+          "e": "Fructose is the sweetest natural sugar."
+        },
+        {
+          "q": "Which of the following enzymes is used in the hydrolysis of starch?",
+          "o": [
+            "Maltase",
+            "Zymase",
+            "Invertase",
+            "Diastase"
+          ],
+          "a": "D",
+          "e": "Starch + diastase/maltase -> maltose/glucose."
+        },
+        {
+          "q": "Cane sugar on hydrolysis gives which of the following?",
+          "o": [
+            "Only glucose",
+            "Glucose and maltose",
+            "Glucose and fructose",
+            "Glucose and lactose"
+          ],
+          "a": "C",
+          "e": "Sucrose + H2O -> glucose + fructose (invert sugar)."
+        },
+        {
+          "q": "Which of the following carbohydrates is the most abundant in nature?",
+          "o": [
+            "Glucose",
+            "Fructose",
+            "Starch",
+            "Cellulose"
+          ],
+          "a": "D",
+          "e": "Cellulose is the most abundant carbohydrate in nature."
+        },
+        {
+          "q": "Which of the following disaccharides is present in milk?",
+          "o": [
+            "Sucrose",
+            "Lactose",
+            "Maltose",
+            "None of these"
+          ],
+          "a": "B",
+          "e": "Milk sugar = lactose."
+        },
+        {
+          "q": "Which of the following is a ketohexose?",
+          "o": [
+            "Glucose",
+            "Fructose",
+            "Sucrose",
+            "Starch"
+          ],
+          "a": "B",
+          "e": "Fructose is a ketohexose."
+        },
+        {
+          "q": "Which of the following is a disaccharide ?",
+          "o": [
+            "Sucrose",
+            "Glucose",
+            "Fructose",
+            "Starch"
+          ],
+          "a": "A",
+          "e": "Sucrose is a disaccharide (glucose + fructose)."
+        },
+        {
+          "q": "The source of fats and oils is ?",
+          "o": [
+            "milk",
+            "butter",
+            "cheese",
+            "All of these"
+          ],
+          "a": "D",
+          "e": "Milk, butter and cheese all contain fats/oils."
+        },
+        {
+          "q": "Maltose on hydrolysis gives",
+          "o": [
+            "Glucose + Fructose",
+            "Galactose + Glucose + Fructose",
+            "Starch + Sucrose",
+            "Two molecules of Glucose"
+          ],
+          "a": "D",
+          "e": "Maltose + H2O -> 2 glucose."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] Biomolecules — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Which one is capable of forming zwitterion?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "C",
-          "e": "Placeholder explanation for Biomolecules — Section B Q1."
-        },
-        {
-          "q": "[Placeholder] Biomolecules — Section B Q2: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "CH3NO2",
+            "CH3COOH",
+            "CH3CH2NH2",
+            "H2NCH2COOH"
           ],
           "a": "D",
-          "e": "Placeholder explanation for Biomolecules — Section B Q2."
+          "e": "Glycine (H2NCH2COOH) has both -NH2 and -COOH -> zwitterion."
+        },
+        {
+          "q": "−CONH2 group is known as",
+          "o": [
+            "Amido group",
+            "Amino group",
+            "Imino group",
+            "Carbyl amine"
+          ],
+          "a": "A",
+          "e": "-CONH2 is amido group."
+        },
+        {
+          "q": "In addition to −COOH group, amino acid contains",
+          "o": [
+            "−OH",
+            "−NH2",
+            ">CO",
+            "−CHO"
+          ],
+          "a": "B",
+          "e": "Amino acid has -COOH and -NH2."
+        },
+        {
+          "q": "Enzyme are",
+          "o": [
+            "Carbohydrates",
+            "Lipids",
+            "Proteins",
+            "None of these"
+          ],
+          "a": "C",
+          "e": "Enzymes are biological proteins (catalysts)."
+        },
+        {
+          "q": "From which of the following is insulin secreted?",
+          "o": [
+            "Thyroid",
+            "Pancreas",
+            "Adrenal body",
+            "None of these"
+          ],
+          "a": "B",
+          "e": "Insulin is secreted by pancreas."
+        },
+        {
+          "q": "The helical structure of protein is stabilized by which of the following?",
+          "o": [
+            "Ionic bond",
+            "Covalent bond",
+            "Van der waals forces",
+            "Hydrogen bond"
+          ],
+          "a": "D",
+          "e": "α-helix is stabilised by intramolecular H-bonds."
+        },
+        {
+          "q": "Which of the following is a biological catalyst?",
+          "o": [
+            "Carbohydrate",
+            "Enzyme",
+            "Amino acid",
+            "Nitrogenous base"
+          ],
+          "a": "B",
+          "e": "Enzymes are biological catalysts."
         }
       ]
     },
     "sectionC": {
       "questions": [
         {
-          "q": "[Placeholder] Biomolecules — Section C Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "The purine base present in RNA is ?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "D",
-          "e": "Placeholder explanation for Biomolecules — Section C Q1."
-        },
-        {
-          "q": "[Placeholder] Biomolecules — Section C Q2: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Guanine",
+            "Thymine",
+            "Cytosine",
+            "Uracil"
           ],
           "a": "A",
-          "e": "Placeholder explanation for Biomolecules — Section C Q2."
+          "e": "RNA has purines adenine and guanine; uracil replaces thymine."
+        },
+        {
+          "q": "Which of the following is not a macromolecule?",
+          "o": [
+            "DNA",
+            "Starch",
+            "Palmitate",
+            "Insulin"
+          ],
+          "a": "C",
+          "e": "Palmitate (fatty acid) is small molecule, not macromolecule."
+        },
+        {
+          "q": "Which of the following is used as tranquilizer?",
+          "o": [
+            "Luminal",
+            "Tofranil",
+            "Mescaline",
+            "Sulphadiazine"
+          ],
+          "a": "A",
+          "e": "Luminal (barbiturate) is used as tranquilizer (book key A)."
         }
       ]
     }
