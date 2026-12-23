@@ -15368,6 +15368,105 @@ const aiData = {
         ],
         "a": "A",
         "e": "β-pleated sheet is stabilised by H-bonds."
+      },
+      {
+        "q": "The number of essential amino acids for humans is",
+        "o": [
+          "10",
+          "5",
+          "20",
+          "15"
+        ],
+        "a": "A",
+        "e": "10 essential amino acids."
+      },
+      {
+        "q": "The number of non-essential amino acids for humans is",
+        "o": [
+          "10",
+          "5",
+          "20",
+          "15"
+        ],
+        "a": "A",
+        "e": "10 non-essential amino acids."
+      },
+      {
+        "q": "The α-helix structure of proteins is stabilised by",
+        "o": [
+          "Hydrogen bonds",
+          "Ionic bonds",
+          "Covalent bonds",
+          "Van der Waals forces"
+        ],
+        "a": "A",
+        "e": "α-helix stabilised by H-bonds."
+      },
+      {
+        "q": "The primary structure of proteins refers to",
+        "o": [
+          "sequence of amino acids",
+          "α-helix",
+          "β-sheet",
+          "3D folding"
+        ],
+        "a": "A",
+        "e": "Primary structure = amino acid sequence."
+      },
+      {
+        "q": "The secondary structure of proteins refers to",
+        "o": [
+          "α-helix and β-sheet",
+          "sequence of amino acids",
+          "3D folding",
+          "subunit arrangement"
+        ],
+        "a": "A",
+        "e": "Secondary structure = α-helix/β-sheet."
+      },
+      {
+        "q": "The tertiary structure of proteins refers to",
+        "o": [
+          "3D folding of a single chain",
+          "sequence of amino acids",
+          "subunit arrangement",
+          "α-helix"
+        ],
+        "a": "A",
+        "e": "Tertiary = 3D folding."
+      },
+      {
+        "q": "The quaternary structure of proteins refers to",
+        "o": [
+          "arrangement of multiple subunits",
+          "sequence of amino acids",
+          "α-helix",
+          "β-sheet"
+        ],
+        "a": "A",
+        "e": "Quaternary = multi-subunit arrangement."
+      },
+      {
+        "q": "Denaturation of proteins involves",
+        "o": [
+          "loss of biological activity",
+          "formation of peptide bonds",
+          "increase in activity",
+          "no change"
+        ],
+        "a": "A",
+        "e": "Denaturation -> loss of activity."
+      },
+      {
+        "q": "Which of the following is a fibrous protein?",
+        "o": [
+          "Keratin",
+          "Insulin",
+          "Albumin",
+          "Globulin"
+        ],
+        "a": "A",
+        "e": "Keratin is fibrous."
       }
     ]
   },
