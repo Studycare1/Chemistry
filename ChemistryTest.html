@@ -5,18 +5,7 @@
 (function(){
   window.__studycareErrors = [];
   var DEBUG_KEY = 'studycare_chem_debug';
-  function isDebugOn(){ try { return false; } catch(_) { return false; } }
-
-  function paintErrBox(){
-    if (!isDebugOn()) return;
-    var b = document.getElementById('sc-err-box');
-    if (!window.__studycareErrors.length){ if (b) b.remove(); return; }
-    if (!b){
-      b = document.createElement('div');
-      b.id = 'sc-err-box';
-      b.style.cssText = 'position:fixed;top:0;left:0;right:0;background:#b91c1c;color:#fff;padding:10px;font:12px monospace;z-index:2147483647;max-height:40vh;overflow:auto;border-bottom:3px solid #fbbf24;white-space:pre-wrap;';
-      (document.body || document.documentElement).appendChild(b);
-    }
+  function isDebugOn(){ return false; }
     b.textContent = '⚠️ JS ERROR:\n' + window.__studycareErrors.slice(-5).join('\n---\n');
   }
   function logErr(msg){
@@ -35,16 +24,8 @@
 
   function showDebugModal(){ return; }
 
-  function buildDebugButtons(){ return; }
-
-  function removeDebugUI(){
-    var sec = document.getElementById('sc-debug-section'); if (sec) sec.remove();
-    var e = document.getElementById('sc-err-box'); if (e) e.remove();
-    var m = document.getElementById('sc-debug-modal'); if (m) m.remove();
-  }
-
-  window.enableDebug = function(){ try { localStorage.setItem(DEBUG_KEY,'1'); } catch(_){} buildDebugButtons(); };
-  window.disableDebug = function(){ try { localStorage.setItem(DEBUG_KEY,'0'); } catch(_){} removeDebugUI(); };
+  window.enableDebug = function(){};
+  window.disableDebug = function(){};
 
   var _taps = 0, _lastTap = 0;
   function bindHeroToggle(){
@@ -64,7 +45,7 @@
 
   function init(){
     bindHeroToggle();
-    setTimeout(function(){ bindHeroToggle(); buildDebugButtons(); }, 1200);
+    setTimeout(function(){ bindHeroToggle(); /*buildDebugButtons();*/ }, 1200);
     setTimeout(buildDebugButtons, 2500);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
@@ -2926,8 +2907,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798032265"></script>
-<script src="ai_questions.js?v=1798032265"></script>
+<script src="questions.js?v=1798032449"></script>
+<script src="ai_questions.js?v=1798032449"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
