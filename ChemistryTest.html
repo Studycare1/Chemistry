@@ -2965,8 +2965,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798030557"></script>
-<script src="ai_questions.js?v=1798030557"></script>
+<script src="questions.js?v=1798030688"></script>
+<script src="ai_questions.js?v=1798030688"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -9368,7 +9368,74 @@ window.addEventListener('load', function(){
   // Expose for manual call
   window._showDebugInfo = showDebugInfo;
 })();
+
+
+// ══════════════════════════════════════════════════════════
+// CLEAN getSectionQuestions — always works (even after reload)
+// ══════════════════════════════════════════════════════════
+(function() {
+  var _cleanGetSection = function(tab) {
+    try {
+      // Custom quiz mode — only custom questions
+      if (window._customQuiz && window._customQuiz.questions) {
+        if (tab === 'sectionA') return window._customQuiz.questions || [];
+        if (tab === 'sectionB' || tab === 'sectionC' || tab === 'sectionD' || tab === 'ai') return [];
+      }
+      // Normal chapter mode — AI tab
+      if (tab === 'ai') {
+        if (typeof aiData !== 'undefined' && aiData && window.currentChapter && aiData[window.currentChapter] && Array.isArray(aiData[window.currentChapter].questions)) {
+          return aiData[window.currentChapter].questions;
+        }
+        return [];
+      }
+      // Normal chapter mode — PYQ sections
+      if (typeof pyqData !== 'undefined' && pyqData && window.currentChapter && pyqData[window.currentChapter] && pyqData[window.currentChapter][tab] && Array.isArray(pyqData[window.currentChapter][tab].questions)) {
+        return pyqData[window.currentChapter][tab].questions;
+      }
+      return [];
+    } catch(e) { console.error('getSectionQuestions error:', e); return []; }
+  };
+  // Set both bare and window
+  try { getSectionQuestions = _cleanGetSection; } catch(e) {}
+  window.getSectionQuestions = _cleanGetSection;
+  window._customQuizOrigGet = _cleanGetSection;  // default safe reference
+  console.log('✅ getSectionQuestions: CLEAN override installed');
+})();
+
 </script>
 
+<script>
+// ══════════════════════════════════════════════════════════
+// AI TAB WATCHDOG — force render if container is empty
+// ══════════════════════════════════════════════════════════
+(function() {
+  var _origSwitchTab = window.switchTab;
+  if (typeof _origSwitchTab === 'function') {
+    window.switchTab = function(tab) {
+      var ret = _origSwitchTab.apply(this, arguments);
+      try {
+        if (tab === 'ai') {
+          setTimeout(function() {
+            var c = document.getElementById('all-questions-container');
+            if (!c) return;
+            if (c.innerHTML.trim().length < 200) {
+              var qs = (typeof getSectionQuestions === 'function') ? getSectionQuestions('ai') : [];
+              if (qs && qs.length > 0) {
+                // Re-render via original renderQuestions
+                if (typeof renderQuestions === 'function') {
+                  renderQuestions();
+                  console.log('🔧 Watchdog: forced renderQuestions for AI tab');
+                }
+              }
+            }
+          }, 150);
+        }
+      } catch(e) { console.error('watchdog:', e); }
+      return ret;
+    };
+    try { switchTab = window.switchTab; } catch(e) {}
+  }
+})();
+</script>
 </body>
 </html>
