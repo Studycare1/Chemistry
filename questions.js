@@ -1,4 +1,4 @@
-// Chemistry PYQ data — real questions for Ch 1–9 + placeholders for ch10–ch16
+// Chemistry PYQ data — real questions for Ch 1–10 + placeholders for ch11–ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -4028,93 +4028,398 @@ const pyqData = {
     "title": "Ch 10 – Haloalkanes and Haloarenes",
     "formulas": [
       {
-        "name": "SN1 rate",
-        "formula": "Rate ∝ [R–X]"
+        "name": "Wurtz Reaction",
+        "formula": "2R-X + 2Na --dry ether--> R-R + 2NaX"
       },
       {
-        "name": "SN2 rate",
-        "formula": "Rate ∝ [R–X][Nu⁻]"
+        "name": "Fittig Reaction",
+        "formula": "2Ar-X + 2Na --dry ether--> Ar-Ar + 2NaX"
       },
       {
-        "name": "Reactivity (SN1 / SN2)",
-        "formula": "SN1: 3° > 2° > 1° · SN2: 1° > 2° > 3°"
+        "name": "Wurtz-Fittig Reaction",
+        "formula": "Ar-X + R-X + 2Na --dry ether--> Ar-R + 2NaX"
+      },
+      {
+        "name": "Dehydrohalogenation",
+        "formula": "R-CH2-CH2-X + alc. KOH -> R-CH=CH2 + KX + H2O"
+      },
+      {
+        "name": "Chloroform oxidation",
+        "formula": "2CHCl3 + O2 --light--> 2COCl2 (phosgene) + 2HCl"
       }
     ],
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] Haloalkanes and Haloarenes — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "The reaction between alkyl halide and sodium metal is called",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Wurtz reaction",
+            "Kolbe's reaction",
+            "Clemmensen's reaction",
+            "None of these"
           ],
-          "a": "B",
-          "e": "Placeholder explanation for Haloalkanes and Haloarenes — Section A Q1."
+          "a": "A",
+          "e": "2R-X + 2Na (dry ether) -> R-R + 2NaX is Wurtz reaction."
         },
         {
-          "q": "[Placeholder] Haloalkanes and Haloarenes — Section A Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "The product of the reaction C2H5Br --KOH(alc)--> is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "CH2=CH2",
+            "CH3CH2OH",
+            "CH3CH2OCH2CH3",
+            "None of these"
+          ],
+          "a": "A",
+          "e": "Alcoholic KOH causes dehydrohalogenation -> ethene."
+        },
+        {
+          "q": "Which one of the following is the main product of the reaction CHCl3 + O2 --light--> ...... + HCl?",
+          "o": [
+            "CO2",
+            "Cl2",
+            "COCl2",
+            "None of these"
           ],
           "a": "C",
-          "e": "Placeholder explanation for Haloalkanes and Haloarenes — Section A Q2."
+          "e": "Chloroform oxidises in air/light to phosgene (COCl2)."
+        },
+        {
+          "q": "Reaction 2 C6H5-X + 2 Na --ether--> C6H5-C6H5 + 2NaX is known as",
+          "o": [
+            "Fittig reaction",
+            "Wurtz reaction",
+            "Wurtz-Fittig reaction",
+            "Kolbe's reaction"
+          ],
+          "a": "A",
+          "e": "Aryl halide + Na -> biaryl = Fittig reaction."
+        },
+        {
+          "q": "Which alkyl halide follows only SN2 hydrolysis mechanism?",
+          "o": [
+            "CH3-CH2-X",
+            "(CH3)2CH-X",
+            "(CH3)3C-X",
+            "C6H5-CH2X"
+          ],
+          "a": "A",
+          "e": "Primary alkyl halides undergo SN2; bulky tertiary goes SN1."
+        },
+        {
+          "q": "A Grignard reagent is prepared by the action of magnesium in dry ether on",
+          "o": [
+            "C2H5OH",
+            "C2H6",
+            "C2H5Cl",
+            "C2H5CN"
+          ],
+          "a": "C",
+          "e": "R-X + Mg in dry ether -> R-Mg-X."
+        },
+        {
+          "q": "What are the products formed by the chlorination of methane in diffused sunlight?",
+          "o": [
+            "CCl4",
+            "CH2Cl2",
+            "CHCl3",
+            "C2Cl6"
+          ],
+          "a": "A",
+          "e": "Excess Cl2 with diffused sunlight gives complete chlorination to CCl4 (mixture of products; major end product)."
+        },
+        {
+          "q": "Statement I: Chloroform on reaction with air in the presence of light gives phosgene. Statement II: Phosgene is a poisonous gas.",
+          "o": [
+            "Both the statements are true and Statement II is the correct explanation of Statement I.",
+            "Both the statements are true, but Statement II is not the correct explanation of Statement I.",
+            "Statement I is true, but Statement II is false.",
+            "Statement I is false, but Statement II is true."
+          ],
+          "a": "B",
+          "e": "Both statements are true; phosgene's toxicity is not the explanation for its formation."
+        },
+        {
+          "q": "Statement I: 1-butene on reaction with HBr in the presence of a peroxide produces 1-bromobutane. Statement II: It involves the formation of a primary radical.",
+          "o": [
+            "Both the statements are true and Statement II is the correct explanation of Statement I.",
+            "Both the statements are true, but Statement II is not the correct explanation of Statement I.",
+            "Statement I is true, but Statement II is false.",
+            "Statement I is false, but Statement II is true."
+          ],
+          "a": "D",
+          "e": "Peroxide effect gives anti-Markovnikov product (1-bromobutane via secondary radical, not primary). Statement II is false."
+        },
+        {
+          "q": "Statement I: Chloroform is stored in dark brown bottles. Statement II: This is due to avoid aerial oxidation.",
+          "o": [
+            "Both the statements are true and Statement II is the correct explanation of Statement I.",
+            "Both the statements are true, but Statement II is not the correct explanation of Statement I.",
+            "Statement I is true, but Statement II is false.",
+            "Statement I is false, but Statement II is true."
+          ],
+          "a": "A",
+          "e": "CHCl3 + O2/light -> COCl2; dark bottles prevent photo-oxidation."
+        },
+        {
+          "q": "Which of the following compounds is used in fire extinguisher ?",
+          "o": [
+            "CCl4",
+            "CHCl3",
+            "CH3Cl",
+            "COCl2"
+          ],
+          "a": "A",
+          "e": "CCl4 is non-flammable and used in fire extinguishers."
+        },
+        {
+          "q": "Monohalogen derivative on reaction with alcoholic KOH gives",
+          "o": [
+            "Alkane",
+            "Alkene",
+            "Alkyne",
+            "Alicyclic hydrocarbon"
+          ],
+          "a": "B",
+          "e": "Alcoholic KOH brings dehydrohalogenation -> alkene."
+        },
+        {
+          "q": "The reagent which is used to prepare 1-Bromobutane from Butan-1-ol is",
+          "o": [
+            "HBr",
+            "Br2",
+            "CHBr3",
+            "PBr3"
+          ],
+          "a": "D",
+          "e": "R-OH + PBr3 -> R-Br + H3PO3 (clean replacement, less rearrangement)."
+        },
+        {
+          "q": "Which of the following compounds is formed when C6H6 + Cl2 (excess) --sunlight--> ?",
+          "o": [
+            "Chlorobenzene",
+            "p-Dichlorobenzene",
+            "Hexachlorobenzene",
+            "Benzene hexachloride"
+          ],
+          "a": "D",
+          "e": "Excess Cl2 in sunlight adds across all three double bonds -> BHC (benzene hexachloride)."
+        },
+        {
+          "q": "Which of the following is Vinyl halide?",
+          "o": [
+            "CH2=CH-CHBrCH3",
+            "CH2=C(Br)-CH3",
+            "CH3=CH-CH2CH2Cl",
+            "HC≡C-Br"
+          ],
+          "a": "B",
+          "e": "Halogen directly attached to sp2 carbon of double bond = vinyl halide."
+        },
+        {
+          "q": "The IUPAC name of (CH3)3C-Br is",
+          "o": [
+            "Tertiary butyl chloride",
+            "Secondary butyl chloride",
+            "2-bromo-2-methyl propane",
+            "2,2-dimethyl-1-bromoethane"
+          ],
+          "a": "C",
+          "e": "(CH3)3C-Br -> 2-bromo-2-methylpropane."
+        },
+        {
+          "q": "Alkyl halides are used for the preparation of which of the following?",
+          "o": [
+            "Alkane",
+            "Alkene",
+            "Alcohol",
+            "All of these"
+          ],
+          "a": "D",
+          "e": "Alkyl halides can be converted to alkanes, alkenes, alcohols, ethers, amines, etc."
+        },
+        {
+          "q": "Which of the following compounds has zero dipole moment ?",
+          "o": [
+            "CH3Cl",
+            "CHCl3",
+            "CCl4",
+            "CH2Cl2"
+          ],
+          "a": "C",
+          "e": "CCl4 is tetrahedral and symmetrical -> net dipole = 0."
+        },
+        {
+          "q": "The IUPAC name of CH3-CH(CH3)-CH2-CH2-Cl is",
+          "o": [
+            "1-chloro-2-methyl butane",
+            "1-chloroisopentane",
+            "1-chloro-3-methyl butane",
+            "None of these"
+          ],
+          "a": "A",
+          "e": "Longest chain has 4 C; Cl on C1, methyl on C2 -> 1-chloro-2-methylbutane."
+        },
+        {
+          "q": "Chloroform on reduction with Zn and water gives",
+          "o": [
+            "Acetylene",
+            "Ethylene",
+            "Ethane",
+            "Methane"
+          ],
+          "a": "D",
+          "e": "CHCl3 + 2[H] (Zn/H2O) -> CH4 + 3HCl."
+        },
+        {
+          "q": "When ethyl bromide is treated with dry silver oxide, then we get",
+          "o": [
+            "Diethyl ether",
+            "Ethanal",
+            "Ethane",
+            "Ethene"
+          ],
+          "a": "A",
+          "e": "2C2H5Br + Ag2O -> C2H5-O-C2H5 + 2AgBr."
+        },
+        {
+          "q": "Lucas reagent is",
+          "o": [
+            "Anhydrous CaCl2 and conc. HCl",
+            "Anhydrous ZnCl2 and conc. HCl",
+            "Anhydrous AlCl3 and conc. HCl",
+            "Anhydrous PdCl2 and conc. HCl"
+          ],
+          "a": "B",
+          "e": "Lucas reagent = anhydrous ZnCl2 + concentrated HCl."
+        },
+        {
+          "q": "Chloroform is",
+          "o": [
+            "Primary halide",
+            "Tertiary halide",
+            "Trihalogen derivative",
+            "Tetrahalogen derivative"
+          ],
+          "a": "C",
+          "e": "CHCl3 has three halogen atoms on one carbon -> trihalogen derivative."
+        },
+        {
+          "q": "Which of the following is chloral?",
+          "o": [
+            "CCl3CHO",
+            "CCl3COCH3",
+            "CCl3COCCl3",
+            "CCl3CH2OH"
+          ],
+          "a": "A",
+          "e": "Chloral = trichloroacetaldehyde, CCl3CHO."
+        },
+        {
+          "q": "The IUPAC name of CH3-CH(CH3)-CH(Cl)-CH3 is",
+          "o": [
+            "3-chloro-2-methyl butane",
+            "2-chloro-3-methyl butane",
+            "Isobutyl chloride",
+            "Secondary butyl chloride"
+          ],
+          "a": "B",
+          "e": "Chain has 4 C; Cl on C2, methyl on C3 -> 2-chloro-3-methylbutane."
+        },
+        {
+          "q": "When chloroform reacts with acetone then which of the following is formed?",
+          "o": [
+            "Ethylene dichloride",
+            "Mesitylene",
+            "Chloretone",
+            "Chloral"
+          ],
+          "a": "C",
+          "e": "CHCl3 + acetone (in presence of base) -> chloretone (acetone chloroform)."
+        },
+        {
+          "q": "In Wurtz reaction, the reduction of alkyl halide is carried with",
+          "o": [
+            "Zn/HCl",
+            "HI",
+            "Zn/Cu couple",
+            "Na in presence of dry ether"
+          ],
+          "a": "D",
+          "e": "Wurtz uses Na in dry ether -> coupling to alkane."
+        },
+        {
+          "q": "Ethyl bromide on boiling with alcoholic caustic potash gives",
+          "o": [
+            "Ethyl alcohol",
+            "Ethylene",
+            "Acetylene",
+            "Ethane"
+          ],
+          "a": "B",
+          "e": "Alcoholic KOH causes elimination -> ethene."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] Haloalkanes and Haloarenes — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Statement I: Isobutanol does not give iodoform test. Statement II: It does not have α-hydrogen.",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Both the statements are true and Statement II is the correct explanation of Statement I.",
+            "Both the statements are true, but Statement II is not the correct explanation of Statement I.",
+            "Statement I is true, but Statement II is false.",
+            "Statement I is false, but Statement II is true."
           ],
-          "a": "C",
-          "e": "Placeholder explanation for Haloalkanes and Haloarenes — Section B Q1."
-        },
-        {
-          "q": "[Placeholder] Haloalkanes and Haloarenes — Section B Q2: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "D",
-          "e": "Placeholder explanation for Haloalkanes and Haloarenes — Section B Q2."
+          "a": "A",
+          "e": "Iodoform test needs CH3-CH(OH)- or CH3-CO-; isobutanol lacks α-H so no iodoform. Both true and II explains I."
         }
       ]
     },
     "sectionC": {
       "questions": [
         {
-          "q": "[Placeholder] Haloalkanes and Haloarenes — Section C Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "SN2 mechanism proceeds via formation of",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Carbocation",
+            "Transition state",
+            "Free radical",
+            "Carbanion"
           ],
-          "a": "D",
-          "e": "Placeholder explanation for Haloalkanes and Haloarenes — Section C Q1."
+          "a": "B",
+          "e": "SN2 is concerted, one-step, via a transition state (no carbocation)."
         },
         {
-          "q": "[Placeholder] Haloalkanes and Haloarenes — Section C Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "C2H5Br + NaOH -> C2H5OH + NaBr is an example of which of the following types of reaction?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Electrophilic substitution",
+            "Nucleophilic substitution",
+            "Both (A) and (B)",
+            "None of these"
           ],
-          "a": "A",
-          "e": "Placeholder explanation for Haloalkanes and Haloarenes — Section C Q2."
+          "a": "B",
+          "e": "OH− replaces Br− -> nucleophilic substitution."
+        },
+        {
+          "q": "Which of the following alkyl halides is hydrolysed by SN1 mechanism?",
+          "o": [
+            "(CH3)2CHX",
+            "CH3CH2X",
+            "CH3CH2CH2X",
+            "(CH3)3CX"
+          ],
+          "a": "D",
+          "e": "Tertiary halide forms stable carbocation -> SN1."
+        },
+        {
+          "q": "The reaction, C6H5X + 2 Na + RX --Dry ether--> C6H5-R + 2NaX is called",
+          "o": [
+            "Wurtz reaction",
+            "Wurtz-Fittig reaction",
+            "Fittig reaction",
+            "Frankland reaction"
+          ],
+          "a": "B",
+          "e": "Aryl + alkyl halide with Na -> alkylarene = Wurtz-Fittig."
         }
       ]
     }
