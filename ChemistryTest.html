@@ -2924,8 +2924,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798028558"></script>
-<script src="ai_questions.js?v=1798028558"></script>
+<script src="questions.js?v=1798028699"></script>
+<script src="ai_questions.js?v=1798028699"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -8989,6 +8989,117 @@ window.addEventListener('load', function(){
       }
     } catch(e) { console.error(e); alert('Mock error: ' + e.message); }
   };
+})();
+</script>
+
+
+<script>
+// ══════════════════════════════════════════════════════════
+// DAILY / CUSTOM QUIZ SUBMIT FIX
+// ══════════════════════════════════════════════════════════
+(function() {
+  function getCurrentCustomQuiz() {
+    return window._customQuiz || null;
+  }
+
+  function safeRenderDetailedCustomResult(qs, details, score, correct, wrong, skipped, percentage, title) {
+    if (typeof window.renderDetailedCustomResult === 'function') {
+      return window.renderDetailedCustomResult(qs, details, score, correct, wrong, skipped, percentage, title);
+    }
+    // Fallback: at least re-render questions & show score
+    try {
+      if (typeof renderQuestions === 'function') renderQuestions();
+    } catch(e) {}
+    var container = document.getElementById('all-questions-container');
+    if (container) {
+      container.innerHTML = '<div class="card p-5 text-center"><h3>Score: ' + score + '/' + qs.length + ' (' + percentage + '%)</h3><p>Correct: ' + correct + ' | Wrong: ' + wrong + ' | Skipped: ' + skipped + '</p><button class="btn-3d" onclick="exitQuiz()">🏠 Back to Home</button></div>';
+    }
+  }
+
+  function forceCustomSubmit() {
+    var cq = getCurrentCustomQuiz();
+    if (!cq || !cq.questions) {
+      alert('No quiz data found. Please restart Daily Quiz.');
+      return;
+    }
+    var qs = cq.questions;
+    var answers = (window.userAnswers && window.userAnswers.sectionA) ? window.userAnswers.sectionA : (cq.answers || []);
+    var score = 0, correct = 0, wrong = 0, skipped = 0;
+    var details = [];
+    for (var i = 0; i < qs.length; i++) {
+      var q = qs[i];
+      var ua = answers[i];
+      var corrIdx = ['A','B','C','D'].indexOf(q.a);
+      var corrText = (q.o && q.o[corrIdx]) ? q.o[corrIdx] : '';
+      var selText = '';
+      if (ua != null && q.o) {
+        var sIdx = ['A','B','C','D'].indexOf(ua);
+        if (sIdx >= 0) selText = q.o[sIdx] || '';
+      }
+      if (ua == null) {
+        skipped++;
+        details.push({ i: i, q: q.q, sel: null, corr: q.a, corrText: corrText, st: 'skip', explanation: q.e || '', fromAI: q._fromAI });
+      } else if (ua === q.a) {
+        score++; correct++;
+        details.push({ i: i, q: q.q, sel: ua, corr: q.a, corrText: corrText, st: 'ok', explanation: q.e || '', fromAI: q._fromAI });
+      } else {
+        wrong++;
+        details.push({ i: i, q: q.q, sel: ua, selText: selText, corr: q.a, corrText: corrText, st: 'wrong', explanation: q.e || '', fromAI: q._fromAI });
+      }
+    }
+    var percentage = qs.length > 0 ? Math.round((score / qs.length) * 100) : 0;
+    if (!window.sectionScores) window.sectionScores = {};
+    window.sectionScores.sectionA = { score: score, correct: correct, wrong: wrong, skipped: skipped, total: qs.length, percentage: percentage, details: details };
+    if (!window.sectionSubmitted) window.sectionSubmitted = {};
+    window.sectionSubmitted.sectionA = true;
+    try { if (window.timerInterval) clearInterval(window.timerInterval); } catch(e) {}
+    if (cq.type === 'daily' && typeof window.markDailyComplete === 'function') {
+      try { window.markDailyComplete(score, qs.length); } catch(e) {}
+    }
+    if (typeof window.saveHistory === 'function') {
+      try {
+        window.saveHistory({
+          chapter: cq.title || 'Daily Quiz',
+          chapterKey: window.currentChapter || '_custom_daily',
+          section: 'Mock/Custom',
+          tab: 'sectionA',
+          pct: percentage,
+          score: score,
+          total: qs.length,
+          date: new Date().toLocaleString()
+        });
+      } catch(e) {}
+    }
+    safeRenderDetailedCustomResult(qs, details, score, correct, wrong, skipped, percentage, cq.title || '🎲 Daily Quiz');
+  }
+
+  // Ensure submitCurrentSection handles custom quiz reliably
+  var _prevSubmit = window.submitCurrentSection;
+  window.submitCurrentSection = function() {
+    var cq = getCurrentCustomQuiz();
+    var inCustom = (cq && window.currentChapter && String(window.currentChapter).indexOf('_custom_') === 0);
+    if (inCustom) {
+      return forceCustomSubmit();
+    }
+    if (typeof _prevSubmit === 'function') {
+      return _prevSubmit.apply(this, arguments);
+    }
+    // fallback: try original function
+    if (typeof submitCurrentSection === 'function') {
+      return submitCurrentSection.apply(this, arguments);
+    }
+  };
+
+  // Re-define promptSubmitSection so it calls our submitCurrentSection
+  window.promptSubmitSection = function() {
+    if (!window.sectionSubmitted || !window.sectionSubmitted[window.currentTab || 'sectionA']) {
+      window.submitCurrentSection();
+    }
+  };
+
+  // Override submit button handler if it's inline onclick="promptSubmitSection()"
+  // Ensure that even if some other function gets called, our submitCurrentSection is invoked.
+  console.log('✅ Daily/Custom Submit Fix loaded');
 })();
 </script>
 
