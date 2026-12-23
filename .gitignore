@@ -1,2 +1,5 @@
 *.bak.*
 *.bak
+ChemistryTest.html.bak*
+_chk.js
+fix_*.py

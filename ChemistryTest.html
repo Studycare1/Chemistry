@@ -2924,8 +2924,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798020866"></script>
-<script src="ai_questions.js?v=1798020866"></script>
+<script src="questions.js?v=1798020950"></script>
+<script src="ai_questions.js?v=1798020950"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -8448,6 +8448,9 @@ window.aiQuickAction = function(type) {
         box.innerHTML = '<div style="text-align:center;padding:28px 14px;background:rgba(255,255,255,.72);border-radius:18px;color:#475569;font-weight:700;font-size:13px;">💬 No messages yet.<br>Admin ko message bhejo!</div>';
         return;
       }
+
+      window._chatMsgCache = window._chatMsgCache || {};
+      arr.forEach(function(m) { window._chatMsgCache[m.id] = m.text || ''; });
 
       window._chatMsgCache = window._chatMsgCache || {};
       arr.forEach(function(m) { window._chatMsgCache[m.id] = m.text || ''; });
