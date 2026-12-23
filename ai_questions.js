@@ -4366,50 +4366,359 @@ const aiData = {
     ]
   },
   "ch5": {
+    "title": "Ch 5 – Surface Chemistry",
     "questions": [
       {
-        "q": "[Placeholder] Surface Chemistry — AI Q1: Real question yahan aayega (photo se replace karna)",
+        "q": "The adsorption of gases on solids is generally accompanied by",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
-        ],
-        "a": "D",
-        "e": "Placeholder explanation for Surface Chemistry — AI Q1."
-      },
-      {
-        "q": "[Placeholder] Surface Chemistry — AI Q2: Real question yahan aayega (photo se replace karna)",
-        "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
+          "Evolution of heat",
+          "Absorption of heat",
+          "No heat change",
+          "Increase in temperature"
         ],
         "a": "A",
-        "e": "Placeholder explanation for Surface Chemistry — AI Q2."
+        "e": "Adsorption is generally exothermic."
       },
       {
-        "q": "Which of the following is an example of physisorption?",
+        "q": "Physisorption is characterised by",
         "o": [
-          "Adsorption of N2 on mica",
-          "Adsorption of H2 on Ni",
-          "Adsorption of O2 on Ag",
-          "Adsorption of CO on Fe"
+          "van der Waals forces",
+          "Chemical bonds",
+          "High enthalpy of adsorption",
+          "Irreversibility"
         ],
         "a": "A",
-        "e": "N2 on mica is physical adsorption (van der Waals forces)."
+        "e": "Physisorption involves weak van der Waals forces."
       },
       {
-        "q": "The Tyndall effect is observed in",
+        "q": "Chemisorption is characterised by",
         "o": [
-          "True solution",
-          "Colloidal solution",
-          "Suspension",
-          "All of these"
+          "Chemical bond formation",
+          "van der Waals forces",
+          "Low enthalpy of adsorption",
+          "Reversibility"
         ],
-        "a": "B",
-        "e": "Tyndall effect is shown by colloids."
+        "a": "A",
+        "e": "Chemisorption involves chemical bonds."
+      },
+      {
+        "q": "The enthalpy of physisorption is of the order of",
+        "o": [
+          "20–40 kJ mol⁻¹",
+          "100–200 kJ mol⁻¹",
+          "200–400 kJ mol⁻¹",
+          "0 kJ mol⁻¹"
+        ],
+        "a": "A",
+        "e": "Physisorption: 20–40 kJ/mol."
+      },
+      {
+        "q": "The enthalpy of chemisorption is of the order of",
+        "o": [
+          "80–240 kJ mol⁻¹",
+          "20–40 kJ mol⁻¹",
+          "0–10 kJ mol⁻¹",
+          "400–500 kJ mol⁻¹"
+        ],
+        "a": "A",
+        "e": "Chemisorption: 80–240 kJ/mol."
+      },
+      {
+        "q": "Which of the following is a characteristic of physisorption?",
+        "o": [
+          "Reversible",
+          "Irreversible",
+          "Specific",
+          "High activation energy"
+        ],
+        "a": "A",
+        "e": "Physisorption is reversible."
+      },
+      {
+        "q": "Which of the following is a characteristic of chemisorption?",
+        "o": [
+          "Irreversible",
+          "Reversible",
+          "Non-specific",
+          "Low enthalpy"
+        ],
+        "a": "A",
+        "e": "Chemisorption is irreversible."
+      },
+      {
+        "q": "The adsorption of a gas on a solid increases with",
+        "o": [
+          "Decrease in temperature (physisorption)",
+          "Increase in temperature (physisorption)",
+          "Increase in temperature (chemisorption)",
+          "Both increase"
+        ],
+        "a": "A",
+        "e": "Physisorption decreases with T; chemisorption increases with T."
+      },
+      {
+        "q": "Freundlich adsorption isotherm is represented by",
+        "o": [
+          "x/m = k p^(1/n)",
+          "x/m = k p",
+          "x/m = k/p",
+          "x/m = k"
+        ],
+        "a": "A",
+        "e": "Freundlich: x/m = k·p^(1/n)."
+      },
+      {
+        "q": "In Freundlich isotherm, n is",
+        "o": [
+          "Greater than 1",
+          "Less than 1",
+          "Equal to 1",
+          "Zero"
+        ],
+        "a": "A",
+        "e": "n > 1 for favourable adsorption."
+      },
+      {
+        "q": "A straight line is obtained when log(x/m) is plotted against",
+        "o": [
+          "log p",
+          "p",
+          "1/p",
+          "p²"
+        ],
+        "a": "A",
+        "e": "log(x/m) = log k + (1/n) log p."
+      },
+      {
+        "q": "The slope of log(x/m) vs log p plot in Freundlich isotherm is",
+        "o": [
+          "1/n",
+          "n",
+          "k",
+          "1/k"
+        ],
+        "a": "A",
+        "e": "Slope = 1/n."
+      },
+      {
+        "q": "The process of removing an adsorbed substance from a surface is called",
+        "o": [
+          "Desorption",
+          "Adsorption",
+          "Absorption",
+          "Sorption"
+        ],
+        "a": "A",
+        "e": "Desorption is reverse of adsorption."
+      },
+      {
+        "q": "The process in which both adsorption and absorption occur is called",
+        "o": [
+          "Sorption",
+          "Desorption",
+          "Absorption",
+          "Adsorption"
+        ],
+        "a": "A",
+        "e": "Sorption = adsorption + absorption."
+      },
+      {
+        "q": "Which of the following is an example of adsorption?",
+        "o": [
+          "Silica gel adsorbing water vapour",
+          "Water absorbed by sponge",
+          "Sugar dissolved in water",
+          "Salt dissolved in water"
+        ],
+        "a": "A",
+        "e": "Silica gel adsorbs water vapour."
+      },
+      {
+        "q": "Which of the following is an example of absorption?",
+        "o": [
+          "Water absorbed by sponge",
+          "Silica gel adsorbing water vapour",
+          "Gas adsorbed on charcoal",
+          "Dye adsorbed on fibre"
+        ],
+        "a": "A",
+        "e": "Sponge absorbs water (bulk)."
+      },
+      {
+        "q": "A catalyst used in the Haber process is",
+        "o": [
+          "Fe with Mo promoter",
+          "V₂O₅",
+          "Pt",
+          "Ni"
+        ],
+        "a": "A",
+        "e": "Haber process uses Fe with Mo promoter."
+      },
+      {
+        "q": "A catalyst used in the contact process for H₂SO₄ is",
+        "o": [
+          "V₂O₅",
+          "Fe",
+          "Pt",
+          "Ni"
+        ],
+        "a": "A",
+        "e": "Contact process uses V₂O₅."
+      },
+      {
+        "q": "A catalyst used in the Ostwald process for HNO₃ is",
+        "o": [
+          "Pt",
+          "Fe",
+          "Ni",
+          "V₂O₅"
+        ],
+        "a": "A",
+        "e": "Ostwald process uses Pt."
+      },
+      {
+        "q": "A catalyst used in the hydrogenation of oils is",
+        "o": [
+          "Ni",
+          "Fe",
+          "Pt",
+          "V₂O₅"
+        ],
+        "a": "A",
+        "e": "Nickel is used in hydrogenation of oils."
+      },
+      {
+        "q": "An enzyme used in the fermentation of sugar is",
+        "o": [
+          "Zymase",
+          "Invertase",
+          "Diastase",
+          "Lipase"
+        ],
+        "a": "A",
+        "e": "Zymase converts glucose to ethanol + CO₂."
+      },
+      {
+        "q": "An enzyme used in the hydrolysis of starch is",
+        "o": [
+          "Diastase",
+          "Invertase",
+          "Zymase",
+          "Lipase"
+        ],
+        "a": "A",
+        "e": "Diastase hydrolyses starch to maltose."
+      },
+      {
+        "q": "An enzyme used in the hydrolysis of sucrose is",
+        "o": [
+          "Invertase",
+          "Diastase",
+          "Zymase",
+          "Lipase"
+        ],
+        "a": "A",
+        "e": "Invertase hydrolyses sucrose to glucose + fructose."
+      },
+      {
+        "q": "Which of the following is a heterogeneous catalyst?",
+        "o": [
+          "Fe in Haber process",
+          "HCl in ester hydrolysis",
+          "H₂SO₄ in esterification",
+          "NaOH in aldol"
+        ],
+        "a": "A",
+        "e": "Fe (solid) in gas reaction -> heterogeneous."
+      },
+      {
+        "q": "Which of the following is a homogeneous catalyst?",
+        "o": [
+          "H₂SO₄ in esterification",
+          "Fe in Haber",
+          "Pt in Ostwald",
+          "Ni in hydrogenation"
+        ],
+        "a": "A",
+        "e": "H₂SO₄ (liquid) in liquid-phase reaction -> homogeneous."
+      },
+      {
+        "q": "A promoter is a substance that",
+        "o": [
+          "Increases the efficiency of a catalyst",
+          "Decreases the efficiency of a catalyst",
+          "Acts as a catalyst itself",
+          "Acts as a reactant"
+        ],
+        "a": "A",
+        "e": "Promoter increases catalyst efficiency."
+      },
+      {
+        "q": "A catalyst poison is a substance that",
+        "o": [
+          "Decreases the efficiency of a catalyst",
+          "Increases the efficiency of a catalyst",
+          "Acts as a catalyst",
+          "Acts as a reactant"
+        ],
+        "a": "A",
+        "e": "Poison decreases catalyst efficiency."
+      },
+      {
+        "q": "The catalyst used in the manufacture of ammonia from N₂ and H₂ is",
+        "o": [
+          "Fe with Mo promoter",
+          "V₂O₅",
+          "Pt",
+          "Ni"
+        ],
+        "a": "A",
+        "e": "Haber process: Fe with Mo promoter."
+      },
+      {
+        "q": "The catalyst used in the manufacture of H₂SO₄ by contact process is",
+        "o": [
+          "V₂O₅",
+          "Fe",
+          "Pt",
+          "Ni"
+        ],
+        "a": "A",
+        "e": "Contact process: V₂O₅."
+      },
+      {
+        "q": "The catalyst used in the manufacture of HNO₃ by Ostwald process is",
+        "o": [
+          "Pt",
+          "Fe",
+          "Ni",
+          "V₂O₅"
+        ],
+        "a": "A",
+        "e": "Ostwald process: Pt."
+      },
+      {
+        "q": "Which of the following is a colloid?",
+        "o": [
+          "Milk",
+          "Salt solution",
+          "Sugar solution",
+          "Air"
+        ],
+        "a": "A",
+        "e": "Milk is an emulsion (colloid)."
+      },
+      {
+        "q": "The Tyndall effect is shown by",
+        "o": [
+          "Colloids",
+          "True solutions",
+          "Suspensions only",
+          "Pure liquids"
+        ],
+        "a": "A",
+        "e": "Colloids scatter light (Tyndall effect)."
       },
       {
         "q": "Which of the following is a lyophilic colloid?",
@@ -4423,26 +4732,48 @@ const aiData = {
         "e": "Gum is lyophilic (solvent-loving)."
       },
       {
-        "q": "The process of removing adsorbed substance from a surface is called",
+        "q": "Which of the following is a lyophobic colloid?",
         "o": [
-          "Desorption",
-          "Adsorption",
-          "Absorption",
-          "Sorption"
+          "Gold sol",
+          "Gum",
+          "Starch",
+          "Protein"
         ],
         "a": "A",
-        "e": "Desorption is the reverse of adsorption."
+        "e": "Gold sol is lyophobic."
       },
       {
-        "q": "Which of the following is an example of a gel?",
+        "q": "Which of the following is a macromolecular colloid?",
         "o": [
-          "Cheese",
-          "Smoke",
-          "Fog",
-          "Milk"
+          "Starch",
+          "Gold sol",
+          "Sulphur sol",
+          "Fe(OH)₃ sol"
         ],
         "a": "A",
-        "e": "Cheese is a gel (liquid in solid)."
+        "e": "Starch is a macromolecular colloid."
+      },
+      {
+        "q": "Which of the following is an associated colloid (micelle)?",
+        "o": [
+          "Soap solution",
+          "Gold sol",
+          "Starch sol",
+          "Sulphur sol"
+        ],
+        "a": "A",
+        "e": "Soap forms micelles above CMC."
+      },
+      {
+        "q": "The critical micelle concentration (CMC) is the concentration above which",
+        "o": [
+          "Micelles are formed",
+          "Colloid coagulates",
+          "Solution becomes saturated",
+          "Dialysis occurs"
+        ],
+        "a": "A",
+        "e": "Above CMC, surfactant molecules aggregate into micelles."
       },
       {
         "q": "The coagulation of a colloidal sol by adding an electrolyte is called",
@@ -4456,48 +4787,125 @@ const aiData = {
         "e": "Flocculation/coagulation."
       },
       {
-        "q": "Which of the following is used as a catalyst in the contact process for H2SO4?",
+        "q": "According to Hardy-Schulze rule, the coagulation power of an ion increases with",
         "o": [
-          "V2O5",
-          "Fe",
-          "Pt",
-          "Ni"
+          "Its valence",
+          "Its size",
+          "Its mass",
+          "Its colour"
         ],
         "a": "A",
-        "e": "V2O5 is used in contact process."
+        "e": "Coagulation power ∝ valence of the ion."
       },
       {
-        "q": "The cleansing action of soap is due to",
+        "q": "Which of the following is used for the purification of colloids?",
         "o": [
-          "Emulsification",
+          "Dialysis",
           "Coagulation",
           "Peptisation",
+          "Electrophoresis"
+        ],
+        "a": "A",
+        "e": "Dialysis removes impurities from colloids."
+      },
+      {
+        "q": "The process of converting a freshly precipitated substance into a colloidal sol is called",
+        "o": [
+          "Peptisation",
+          "Coagulation",
+          "Dialysis",
+          "Electrophoresis"
+        ],
+        "a": "A",
+        "e": "Peptisation."
+      },
+      {
+        "q": "The process of migration of colloidal particles towards an electrode is called",
+        "o": [
+          "Electrophoresis",
+          "Dialysis",
+          "Peptisation",
+          "Coagulation"
+        ],
+        "a": "A",
+        "e": "Electrophoresis."
+      },
+      {
+        "q": "The zig-zag motion of colloidal particles is called",
+        "o": [
+          "Brownian motion",
+          "Tyndall effect",
+          "Electrophoresis",
           "Dialysis"
         ],
         "a": "A",
-        "e": "Soap emulsifies oil/grease."
+        "e": "Brownian motion."
       },
       {
-        "q": "Which of the following is a macromolecular colloid?",
+        "q": "The colour of gold sol depends on",
         "o": [
+          "Particle size",
+          "Temperature",
+          "Pressure",
+          "Volume"
+        ],
+        "a": "A",
+        "e": "Gold sol colour depends on particle size."
+      },
+      {
+        "q": "The protective power of a lyophilic colloid is measured by",
+        "o": [
+          "Gold number",
+          "Tyndall number",
+          "Hardy number",
+          "Schulze number"
+        ],
+        "a": "A",
+        "e": "Gold number measures protective power."
+      },
+      {
+        "q": "Which of the following has the lowest gold number?",
+        "o": [
+          "Gelatin",
           "Starch",
+          "Gum",
+          "Casein"
+        ],
+        "a": "A",
+        "e": "Gelatin is the best protective colloid (lowest gold number)."
+      },
+      {
+        "q": "The charge on colloidal particles is due to",
+        "o": [
+          "Adsorption of common ions",
+          "Neutralisation",
+          "Coagulation",
+          "Desorption"
+        ],
+        "a": "A",
+        "e": "Colloidal particles acquire charge by adsorption of ions."
+      },
+      {
+        "q": "Which of the following is a negatively charged sol?",
+        "o": [
+          "Gold sol",
+          "Fe(OH)₃ sol",
+          "Al₂O₃ sol",
+          "Starch sol"
+        ],
+        "a": "A",
+        "e": "Gold sol is negatively charged."
+      },
+      {
+        "q": "Which of the following is a positively charged sol?",
+        "o": [
+          "Fe(OH)₃ sol",
           "Gold sol",
           "Sulphur sol",
-          "Fe(OH)3 sol"
+          "Arsenic sulphide sol"
         ],
         "a": "A",
-        "e": "Starch is a macromolecular colloid."
-      },
-      {
-        "q": "The adsorption isotherm that describes adsorption of gases on solids is",
-        "o": [
-          "Freundlich adsorption isotherm",
-          "Langmuir isotherm",
-          "BET isotherm",
-          "Gibbs isotherm"
-        ],
-        "a": "A",
-        "e": "Freundlich isotherm: x/m = k p^(1/n)."
+        "e": "Fe(OH)₃ sol is positively charged."
       },
       {
         "q": "Which of the following is an example of an emulsion?",
@@ -4511,40 +4919,7 @@ const aiData = {
         "e": "Milk is an emulsion of fat in water."
       },
       {
-        "q": "The electrical charge on a colloidal particle is due to",
-        "o": [
-          "Adsorption of ions",
-          "Neutralisation",
-          "Coagulation",
-          "Peptisation"
-        ],
-        "a": "A",
-        "e": "Colloidal particles acquire charge by adsorption of ions."
-      },
-      {
-        "q": "Which of the following is a negatively charged sol?",
-        "o": [
-          "Gold sol",
-          "Fe(OH)3 sol",
-          "Al2O3 sol",
-          "Starch sol"
-        ],
-        "a": "A",
-        "e": "Gold sol is negatively charged."
-      },
-      {
-        "q": "Dialysis is used for",
-        "o": [
-          "Purification of colloids",
-          "Coagulation of colloids",
-          "Preparation of colloids",
-          "Stability of colloids"
-        ],
-        "a": "A",
-        "e": "Dialysis removes impurities from colloids."
-      },
-      {
-        "q": "Which of the following is an example of a solid emulsion?",
+        "q": "Which of the following is a solid emulsion?",
         "o": [
           "Butter",
           "Milk",
@@ -4552,7 +4927,293 @@ const aiData = {
           "Fog"
         ],
         "a": "A",
-        "e": "Butter is a solid emulsion (water in oil)."
+        "e": "Butter is a solid emulsion."
+      },
+      {
+        "q": "Which of the following is an example of a gel?",
+        "o": [
+          "Cheese",
+          "Smoke",
+          "Fog",
+          "Milk"
+        ],
+        "a": "A",
+        "e": "Cheese is a gel."
+      },
+      {
+        "q": "Which of the following is an example of a foam?",
+        "o": [
+          "Whipped cream",
+          "Milk",
+          "Fog",
+          "Smoke"
+        ],
+        "a": "A",
+        "e": "Whipped cream is a foam."
+      },
+      {
+        "q": "Which of the following is an example of an aerosol?",
+        "o": [
+          "Smoke",
+          "Cheese",
+          "Milk",
+          "Butter"
+        ],
+        "a": "A",
+        "e": "Smoke is a solid aerosol."
+      },
+      {
+        "q": "The cleansing action of soap is due to",
+        "o": [
+          "Emulsification",
+          "Coagulation",
+          "Peptisation",
+          "Dialysis"
+        ],
+        "a": "A",
+        "e": "Soap emulsifies oil/grease."
+      },
+      {
+        "q": "The process of making a colloidal sol by mechanical dispersion is called",
+        "o": [
+          "Bredig's arc method",
+          "Peptisation",
+          "Dialysis",
+          "Ultrafiltration"
+        ],
+        "a": "A",
+        "e": "Bredig's arc method."
+      },
+      {
+        "q": "The process of purifying a colloid by ultra-filtration is",
+        "o": [
+          "Ultrafiltration",
+          "Dialysis",
+          "Peptisation",
+          "Coagulation"
+        ],
+        "a": "A",
+        "e": "Ultrafiltration."
+      },
+      {
+        "q": "Which of the following is a thixotropic substance?",
+        "o": [
+          "Gelatin",
+          "Glass",
+          "Diamond",
+          "NaCl"
+        ],
+        "a": "A",
+        "e": "Gelatin is thixotropic."
+      },
+      {
+        "q": "The Tyndall effect is due to",
+        "o": [
+          "Scattering of light",
+          "Absorption of light",
+          "Refraction",
+          "Diffraction"
+        ],
+        "a": "A",
+        "e": "Scattering of light by colloidal particles."
+      },
+      {
+        "q": "The process of converting a gel into a sol is called",
+        "o": [
+          "Peptisation",
+          "Coagulation",
+          "Dialysis",
+          "Thixotropy"
+        ],
+        "a": "A",
+        "e": "Peptisation."
+      },
+      {
+        "q": "Which of the following is a use of colloids?",
+        "o": [
+          "In medicine (colloidal silver)",
+          "In tanning",
+          "In rubber industry",
+          "All of these"
+        ],
+        "a": "A",
+        "e": "Colloids have many uses in medicine, tanning, rubber industry."
+      },
+      {
+        "q": "The process of dialysis is used for",
+        "o": [
+          "Purification of colloids",
+          "Coagulation",
+          "Preparation of colloids",
+          "Stability of colloids"
+        ],
+        "a": "A",
+        "e": "Dialysis removes impurities."
+      },
+      {
+        "q": "Which of the following is a semipermeable membrane?",
+        "o": [
+          "Animal bladder",
+          "Filter paper",
+          "Cotton cloth",
+          "Glass"
+        ],
+        "a": "A",
+        "e": "Animal bladder is semipermeable."
+      },
+      {
+        "q": "The amount of a substance adsorbed per unit mass of adsorbent is called",
+        "o": [
+          "Extent of adsorption",
+          "Adsorption isotherm",
+          "Adsorption isobar",
+          "Desorption"
+        ],
+        "a": "A",
+        "e": "x/m is extent of adsorption."
+      },
+      {
+        "q": "The plot of x/m vs p at constant temperature is called",
+        "o": [
+          "Adsorption isotherm",
+          "Adsorption isobar",
+          "Adsorption isostere",
+          "Desorption curve"
+        ],
+        "a": "A",
+        "e": "Adsorption isotherm."
+      },
+      {
+        "q": "The plot of x/m vs T at constant pressure is called",
+        "o": [
+          "Adsorption isobar",
+          "Adsorption isotherm",
+          "Adsorption isostere",
+          "Desorption curve"
+        ],
+        "a": "A",
+        "e": "Adsorption isobar."
+      },
+      {
+        "q": "The plot of p vs T at constant x/m is called",
+        "o": [
+          "Adsorption isostere",
+          "Adsorption isotherm",
+          "Adsorption isobar",
+          "Desorption curve"
+        ],
+        "a": "A",
+        "e": "Adsorption isostere."
+      },
+      {
+        "q": "Langmuir adsorption isotherm is represented by",
+        "o": [
+          "x/m = aP/(1+bP)",
+          "x/m = kP^(1/n)",
+          "x/m = kP",
+          "x/m = k/P"
+        ],
+        "a": "A",
+        "e": "Langmuir: x/m = aP/(1+bP)."
+      },
+      {
+        "q": "Which of the following is used as an adsorbent in chromatography?",
+        "o": [
+          "Alumina",
+          "NaCl",
+          "CuSO₄",
+          "KMnO₄"
+        ],
+        "a": "A",
+        "e": "Alumina is used as adsorbent."
+      },
+      {
+        "q": "The process of separating a mixture of gases by adsorption on a solid is called",
+        "o": [
+          "Chromatography",
+          "Dialysis",
+          "Electrophoresis",
+          "Peptisation"
+        ],
+        "a": "A",
+        "e": "Chromatography involves adsorption."
+      },
+      {
+        "q": "Which of the following is an example of positive adsorption?",
+        "o": [
+          "Adsorption of gas on charcoal",
+          "Adsorption of water on NaCl",
+          "Adsorption of water on anhydrous CaCl₂",
+          "Adsorption of H₂ on glass"
+        ],
+        "a": "A",
+        "e": "Gas on charcoal: concentration on surface > bulk."
+      },
+      {
+        "q": "Which of the following is an example of negative adsorption?",
+        "o": [
+          "Adsorption of water on NaCl",
+          "Adsorption of gas on charcoal",
+          "Adsorption of dye on fibre",
+          "Adsorption of N₂ on mica"
+        ],
+        "a": "A",
+        "e": "Water on NaCl: solute concentration on surface < bulk."
+      },
+      {
+        "q": "The Freundlich isotherm is valid for",
+        "o": [
+          "Adsorption from solution",
+          "Adsorption of gases only",
+          "Chemisorption only",
+          "Physisorption only"
+        ],
+        "a": "A",
+        "e": "Freundlich isotherm is valid for adsorption from solution and gases."
+      },
+      {
+        "q": "The adsorption of a gas on a solid is generally",
+        "o": [
+          "Exothermic",
+          "Endothermic",
+          "Neutral",
+          "Reversible only"
+        ],
+        "a": "A",
+        "e": "Adsorption is exothermic."
+      },
+      {
+        "q": "The enzyme that hydrolyses starch is",
+        "o": [
+          "Diastase",
+          "Invertase",
+          "Zymase",
+          "Lipase"
+        ],
+        "a": "A",
+        "e": "Diastase hydrolyses starch."
+      },
+      {
+        "q": "The enzyme that hydrolyses sucrose is",
+        "o": [
+          "Invertase",
+          "Diastase",
+          "Zymase",
+          "Lipase"
+        ],
+        "a": "A",
+        "e": "Invertase hydrolyses sucrose."
+      },
+      {
+        "q": "The enzyme that ferments glucose is",
+        "o": [
+          "Zymase",
+          "Invertase",
+          "Diastase",
+          "Lipase"
+        ],
+        "a": "A",
+        "e": "Zymase ferments glucose to ethanol + CO₂."
       }
     ]
   },
