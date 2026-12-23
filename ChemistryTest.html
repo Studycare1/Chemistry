@@ -2965,8 +2965,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798029566"></script>
-<script src="ai_questions.js?v=1798029566"></script>
+<script src="questions.js?v=1798029737"></script>
+<script src="ai_questions.js?v=1798029737"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -9310,65 +9310,141 @@ window.addEventListener('load', function(){
 </script>
 
 
+
 <script>
 // ══════════════════════════════════════════════════════════
-// AI TAB RENDER FIX
+// AI TAB SAFE FALLBACK (v2 — event delegation, no inline onclick)
 // ══════════════════════════════════════════════════════════
 (function() {
-  // Patch startChapter: ensure AI tab is fresh
-  var _origStart = window.startChapter;
-  if (typeof _origStart === 'function') {
-    window.startChapter = function(ch) {
-      var ret = _origStart.apply(this, arguments);
-      try {
-        if (typeof sectionSubmitted !== 'undefined') {
-          sectionSubmitted.ai = false;
-        }
-        var tabAI = document.getElementById('tab-ai');
-        if (tabAI) tabAI.classList.remove('done');
-        if (typeof sectionScores !== 'undefined') sectionScores.ai = null;
-      } catch(e) { console.error('startChapter AI reset:', e); }
-      return ret;
-    };
-    try { startChapter = window.startChapter; } catch(e) {}
+  window._aiFallbackActive = false;
+
+  function getAIQs() {
+    try { return (typeof getSectionQuestions === 'function') ? (getSectionQuestions('ai') || []) : []; }
+    catch(e) { return []; }
   }
 
-  // Patch switchTab to force re-render for AI
-  var _origSwitch = window.switchTab;
-  if (typeof _origSwitch === 'function') {
-    window.switchTab = function(tab) {
-      var ret = _origSwitch.apply(this, arguments);
-      try {
-        if (tab === 'ai') {
-          // ensure AI state is clean
-          if (typeof sectionSubmitted !== 'undefined') sectionSubmitted.ai = false;
+  function renderAIFallback() {
+    try {
+      if (typeof currentTab === 'undefined' || currentTab !== 'ai') return;
+      var container = document.getElementById('all-questions-container');
+      if (!container) return;
+
+      var qs = getAIQs();
+      if (qs.length === 0) {
+        container.innerHTML = '<div class="card p-5 text-center" style="color:#64748b;font-weight:700;">Is chapter ke AI questions load nahi hue. Page reload karo.</div>';
+        return;
+      }
+
+      // Only re-render if container is empty or not fallback-rendered
+      if (!window._aiFallbackActive && container.innerHTML.trim().length > 200) return;
+
+      window._aiFallbackActive = true;
+      var submitted = (typeof sectionSubmitted !== 'undefined' && sectionSubmitted.ai === true);
+      var answers = (typeof userAnswers !== 'undefined' && userAnswers.ai) ? userAnswers.ai : [];
+      var score = (typeof sectionScores !== 'undefined') ? sectionScores.ai : null;
+
+      var html = '';
+      qs.forEach(function(q, idx) {
+        var opts = q.o || [];
+        var userAns = answers[idx];
+        var optHtml = '';
+        opts.forEach(function(o, oi) {
+          var L = ['A','B','C','D'][oi] || '?';
+          var cls = 'ai-fallback-opt';
+          var style = 'padding:10px 14px;margin:6px 0;border-radius:12px;border:1.5px solid #e5edff;background:#fff;cursor:pointer;display:flex;align-items:center;gap:10px;';
+          if (submitted) {
+            if (L === q.a && L === userAns) { style = 'padding:10px 14px;margin:6px 0;border-radius:12px;border:2px solid #10b981;background:#e9fbf3;color:#065f46;font-weight:800;display:flex;gap:10px;'; }
+            else if (L === q.a) { style = 'padding:10px 14px;margin:6px 0;border-radius:12px;border:2px solid #10b981;background:#e9fbf3;color:#065f46;font-weight:800;display:flex;gap:10px;'; }
+            else if (L === userAns) { style = 'padding:10px 14px;margin:6px 0;border-radius:12px;border:2px solid #e0344d;background:#fff1f2;color:#7f1d1d;font-weight:800;display:flex;gap:10px;'; }
+            else { style = 'padding:10px 14px;margin:6px 0;border-radius:12px;border:1.5px solid #e5edff;background:#fff;color:#334155;display:flex;gap:10px;'; }
+          } else if (L === userAns) {
+            style = 'padding:10px 14px;margin:6px 0;border-radius:12px;border:2px solid #f472b6;background:#fff1f5;color:#831843;font-weight:800;display:flex;gap:10px;';
+          }
+          optHtml += '<div class="' + cls + '" data-ai-idx="' + idx + '" data-ai-letter="' + L + '" style="' + style + '"><span style="min-width:26px;height:26px;border-radius:8px;background:#eaf1ff;display:inline-flex;align-items:center;justify-content:center;font-weight:900;color:#1e40af;border:1px solid #b9ccff;">' + L + '</span><span style="flex:1;">' + (o || '') + '</span></div>';
+        });
+        var expHtml = '';
+        if (submitted && q.e) {
+          expHtml = '<div style="margin-top:10px;padding:10px 12px;border-radius:10px;background:#ede9fe;border-left:4px solid #7c3aed;color:#4c1d95;font-weight:700;font-size:13px;">💡 ' + q.e + '</div>';
+        }
+        html += '<div class="card" style="padding:16px;margin-bottom:14px;"><div style="display:flex;gap:10px;margin-bottom:10px;"><span style="min-width:32px;height:32px;border-radius:10px;background:linear-gradient(180deg,#4f9dff,#2563eb);color:#fff;font-weight:900;display:inline-flex;align-items:center;justify-content:center;">' + (idx + 1) + '</span><div style="font-weight:800;font-size:15px;">' + (q.q || '') + '</div></div>' + optHtml + expHtml + '</div>';
+      });
+
+      if (!submitted) {
+        html += '<div style="text-align:center;margin:20px 0;"><button id="ai-fallback-submit-btn" style="padding:14px 30px;border-radius:16px;border:none;background:linear-gradient(180deg,#34d399,#059669);color:#fff;font-weight:900;font-size:16px;cursor:pointer;box-shadow:0 3px 0 #047857;">✅ Submit AI Questions</button></div>';
+      } else if (score) {
+        html += '<div class="card p-5 text-center" style="margin-top:20px;"><h3 style="font-weight:900;">AI Questions — Result</h3><div style="font-size:30px;font-weight:900;color:#0ea5e9;">' + score.score + '/' + score.total + ' (' + score.percentage + '%)</div><div style="margin-top:8px;">✅ ' + score.correct + ' · ❌ ' + score.wrong + ' · ⚪ ' + score.skipped + '</div></div>';
+      }
+
+      container.innerHTML = html;
+    } catch(e) { console.error('renderAIFallback:', e); }
+  }
+
+  // Event delegation for option clicks + submit
+  document.addEventListener('click', function(e) {
+    var t = e.target;
+    while (t && t !== document.body) {
+      if (t.classList && t.classList.contains('ai-fallback-opt')) {
+        var idx = parseInt(t.getAttribute('data-ai-idx'), 10);
+        var letter = t.getAttribute('data-ai-letter');
+        if (!isNaN(idx) && letter) {
+          if (typeof userAnswers === 'undefined') window.userAnswers = { sectionA: [], sectionB: [], sectionC: [], ai: [] };
+          if (!userAnswers.ai) userAnswers.ai = [];
+          if (typeof sectionSubmitted !== 'undefined' && sectionSubmitted.ai) return;
+          userAnswers.ai[idx] = letter;
+          // re-render fallback
+          window._aiFallbackActive = false;
+          renderAIFallback();
+        }
+        return;
+      }
+      if (t.id === 'ai-fallback-submit-btn') {
+        window._aiFallbackActive = false;
+        try {
+          var qs = getAIQs();
+          var ans = (userAnswers && userAnswers.ai) ? userAnswers.ai : [];
+          var score = 0, correct = 0, wrong = 0, skipped = 0;
+          qs.forEach(function(q, i) {
+            var ua = ans[i];
+            if (ua == null) skipped++;
+            else if (String(ua).toUpperCase() === String(q.a).toUpperCase()) { score++; correct++; }
+            else wrong++;
+          });
+          var pct = qs.length > 0 ? Math.round((score / qs.length) * 100) : 0;
+          if (typeof sectionScores !== 'undefined') sectionScores.ai = { score: score, correct: correct, wrong: wrong, skipped: skipped, total: qs.length, percentage: pct };
+          if (typeof sectionSubmitted !== 'undefined') sectionSubmitted.ai = true;
           var tabAI = document.getElementById('tab-ai');
-          if (tabAI) tabAI.classList.remove('done');
-          if (typeof sectionScores !== 'undefined') sectionScores.ai = null;
-          // re-render
-          if (typeof renderQuestions === 'function') renderQuestions();
-        }
-      } catch(e) { console.error('switchTab AI render:', e); }
-      return ret;
-    };
-    try { switchTab = window.switchTab; } catch(e) {}
-  }
+          if (tabAI) tabAI.classList.add('done');
+          renderAIFallback();
+        } catch(err) { console.error('AI submit:', err); alert('Submit error: ' + err.message); }
+        return;
+      }
+      t = t.parentElement;
+    }
+  }, true);
 
-  // Diagnostic on load
-  window.addEventListener('load', function() {
-    setTimeout(function() {
-      try {
-        console.log('🔍 AI DIAGNOSTIC:');
-        console.log('aiData:', typeof aiData, aiData ? Object.keys(aiData).length : 'none');
-        console.log('currentChapter:', typeof currentChapter !== 'undefined' ? currentChapter : 'undef');
-        console.log('currentTab:', typeof currentTab !== 'undefined' ? currentTab : 'undef');
-        console.log('sectionSubmitted:', typeof sectionSubmitted !== 'undefined' ? JSON.stringify(sectionSubmitted) : 'undef');
-        var tabAI = document.getElementById('tab-ai');
-        console.log('tab-ai class:', tabAI ? tabAI.className : 'none');
-        console.log('cnt-ai text:', document.getElementById('cnt-ai') ? document.getElementById('cnt-ai').innerText : 'none');
-      } catch(e) { console.error('diag:', e); }
-    }, 2000);
-  });
+  // When user clicks AI tab, trigger fallback after a delay if main renderer failed
+  document.addEventListener('click', function(e) {
+    var t = e.target;
+    while (t && t !== document.body) {
+      if (t.id === 'tab-ai') {
+        window._aiFallbackActive = false;
+        setTimeout(function() {
+          if (typeof currentTab !== 'undefined' && currentTab === 'ai') {
+            var c = document.getElementById('all-questions-container');
+            if (c && c.innerHTML.trim().length < 200) renderAIFallback();
+          }
+        }, 300);
+        setTimeout(function() {
+          if (typeof currentTab !== 'undefined' && currentTab === 'ai') {
+            var c = document.getElementById('all-questions-container');
+            if (c && c.innerHTML.trim().length < 200) renderAIFallback();
+          }
+        }, 900);
+        return;
+      }
+      t = t.parentElement;
+    }
+  }, true);
 })();
 </script>
 
