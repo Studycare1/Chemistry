@@ -33,9 +33,9 @@
     logErr('Promise: ' + (e.reason && e.reason.message ? e.reason.message : e.reason));
   });
 
-  function showDebugModal(){ return; return; }
+  function showDebugModal(){ return; return; return; }
 
-  function buildDebugButtons(){ return; }
+  function buildDebugButtons(){ return; return; }
 
   function removeDebugUI(){
     var sec = document.getElementById('sc-debug-section'); if (sec) sec.remove();
@@ -43,7 +43,7 @@
     var m = document.getElementById('sc-debug-modal'); if (m) m.remove();
   }
 
-  window.enableDebug = function(){ try { localStorage.setItem(DEBUG_KEY,'1'); } catch(_){} buildDebugButtons(); };
+  window.enableDebug = function(){ try { localStorage.setItem(DEBUG_KEY,'1'); } catch(_){} /*buildDebugButtons();*/ };
   window.disableDebug = function(){ try { localStorage.setItem(DEBUG_KEY,'0'); } catch(_){} removeDebugUI(); };
 
   var _taps = 0, _lastTap = 0;
@@ -64,8 +64,8 @@
 
   function init(){
     bindHeroToggle();
-    setTimeout(function(){ bindHeroToggle(); buildDebugButtons(); }, 1200);
-    setTimeout(buildDebugButtons, 2500);
+    setTimeout(function(){ bindHeroToggle(); /*buildDebugButtons();*/ }, 1200);
+    /*setTimeout(buildDebugButtons, 2500);*/
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
@@ -2926,8 +2926,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798036564"></script>
-<script src="ai_questions.js?v=1798036564"></script>
+<script src="questions.js?v=1798046951"></script>
+<script src="ai_questions.js?v=1798046951"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -3318,7 +3318,14 @@ function renderChaptersList() {
 }
 
 function getSectionQuestions(tab) {
-  if (tab === 'ai') return (typeof aiData !== 'undefined' && aiData[currentChapter] && aiData[currentChapter].questions) ? aiData[currentChapter].questions : [];
+  if (tab === 'ai') {
+    if (typeof aiData === 'undefined') return [];
+    var _aiCh = currentChapter;
+    if (_aiCh && _aiCh.indexOf('_custom_') === 0) {
+      _aiCh = window._customChapterSource || 'ch1';
+    }
+    return (aiData[_aiCh] && aiData[_aiCh].questions) ? aiData[_aiCh].questions : [];
+  }
   const ch = pyqData[currentChapter];
   return (ch && ch[tab] && ch[tab].questions) ? ch[tab].questions : [];
 }
@@ -5513,7 +5520,7 @@ function startCustomQuiz(type, questions, title) {
     // console.log('✅ Screens toggled');
     
     // State
-    currentChapter = '_custom_' + type; window.currentChapter = currentChapter;
+    window._customChapterSource = window._customChapterSource || 'ch1'; currentChapter = '_custom_' + type; window.currentChapter = currentChapter;
     currentTab = 'sectionA';
     userAnswers = { sectionA: new Array(questions.length).fill(null), sectionB: [], sectionC: [], ai: [] };
     timeLeft = { sectionA: questions.length * 30, sectionB: 0, sectionC: 0, ai: 0 };
@@ -6119,7 +6126,7 @@ window.startCustomQuiz = function(type, questions, title) {
     document.getElementById('start-screen').classList.add('hidden');
     document.getElementById('quiz-screen').classList.remove('hidden');
     document.body.classList.add('quiz-active');
-    window.currentChapter = '_custom_' + type; window.currentChapter = currentChapter;
+    window.window._customChapterSource = window._customChapterSource || 'ch1'; currentChapter = '_custom_' + type; window.currentChapter = currentChapter;
     window.currentTab = 'sectionA';
     window.userAnswers = { sectionA: new Array(questions.length).fill(null), sectionB: [], sectionC: [], ai: [] };
     window.timeLeft = { sectionA: questions.length * 30, sectionB: 0, sectionC: 0, ai: 0 };
@@ -6349,7 +6356,7 @@ window.startCustomQuiz = function(type, questions, title) {
     document.getElementById('start-screen').classList.add('hidden');
     document.getElementById('quiz-screen').classList.remove('hidden');
     document.body.classList.add('quiz-active');
-    window.currentChapter = '_custom_' + type; window.currentChapter = currentChapter;
+    window.window._customChapterSource = window._customChapterSource || 'ch1'; currentChapter = '_custom_' + type; window.currentChapter = currentChapter;
     window.currentTab = 'sectionA';
     window.userAnswers = { sectionA: new Array(questions.length).fill(null), sectionB: [], sectionC: [], ai: [] };
     window.timeLeft = { sectionA: questions.length * 30, sectionB: 0, sectionC: 0, ai: 0 };
@@ -6733,7 +6740,7 @@ window.addEventListener('load', function() {
       getSectionQuestions = window.getSectionQuestions;
 
       // lexical variables update (yahi main bug tha)
-      currentChapter = '_custom_' + type; window.currentChapter = currentChapter;
+      window._customChapterSource = window._customChapterSource || 'ch1'; currentChapter = '_custom_' + type; window.currentChapter = currentChapter;
       currentTab = 'sectionA';
       userAnswers = { sectionA: new Array(questions.length).fill(null), sectionB: [], sectionC: [], ai: [] };
       timeLeft = { sectionA: questions.length * 30, sectionB: 0, sectionC: 0, ai: 0 };
