@@ -33,7 +33,7 @@
     logErr('Promise: ' + (e.reason && e.reason.message ? e.reason.message : e.reason));
   });
 
-  function showDebugModal(){ return; }
+  function showDebugModal(){ return; return; }
 
   function buildDebugButtons(){ return; }
 
@@ -9412,7 +9412,7 @@ window.addEventListener('load', function(){
 // DEBUG INFO BOX + AI TAB FIX (Chemistry)
 // ══════════════════════════════════════════════════════════
 (function() {
-  function showDebugInfo() {
+  function showDebugInfo() { return;
     try {
       var info = {
         'AI function': typeof window.openAICoach,
@@ -9453,7 +9453,7 @@ window.addEventListener('load', function(){
 
   // Show debug info on load (after 2 seconds)
   window.addEventListener('load', function() {
-    setTimeout(showDebugInfo, 2000);
+    /*setTimeout(showDebugInfo, 2000);*/
   });
 
   // Expose for manual call
