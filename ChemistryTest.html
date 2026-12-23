@@ -2924,8 +2924,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798028016"></script>
-<script src="ai_questions.js?v=1798028016"></script>
+<script src="questions.js?v=1798028157"></script>
+<script src="ai_questions.js?v=1798028157"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -6261,13 +6261,12 @@ window.autoInitDailyQuiz = function() {
     const today = new Date().toDateString();
     let cached = null;
     try { cached = JSON.parse(localStorage.getItem('studycare_chem_daily_cache') || 'null'); } catch(_) {}
-
+    // (PYQ-only daily quiz — cache used only if generated today by this function)
     if (cached && cached.date === today && Array.isArray(cached.questions) && cached.questions.length > 0) {
       window._dailyData = cached;
       console.log('✅ Daily Quiz from cache:', cached.questions.length, 'questions');
       return;
     }
-
     const allPyq = [];
     if (typeof pyqData !== 'undefined' && pyqData) {
       for (const chKey in pyqData) {
@@ -6276,29 +6275,40 @@ window.autoInitDailyQuiz = function() {
         ['sectionA','sectionB','sectionC','sectionD'].forEach(sec => {
           if (ch[sec] && Array.isArray(ch[sec].questions)) {
             ch[sec].questions.forEach((q, idx) => {
-              if (!q || !q.q || !Array.isArray(q.o) || q.o.length === 0) return;
-              allPyq.push({ q: q.q, o: q.o, a: q.a, e: q.e || '', _chKey: chKey, _chTitle: ch.title || chKey, _sec: sec, _idx: idx });
+              if (!q || !q.q || !Array.isArray(q.o) || q.o.length !== 4) return;
+              allPyq.push({
+                q: q.q, o: q.o.slice(), a: q.a, e: q.e || '',
+                _chKey: chKey, _chTitle: ch.title || chKey, _sec: sec, _idx: idx
+              });
             });
           }
         });
       }
     }
-
     if (allPyq.length === 0) {
       console.warn('⚠️ autoInitDailyQuiz: pyqData empty');
       window._dailyData = { date: today, questions: [], ts: Date.now() };
       return;
     }
-
-    for (let i = allPyq.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [allPyq[i], allPyq[j]] = [allPyq[j], allPyq[i]];
+    // Remove any accidental duplicates by question text
+    const seenTexts = new Set();
+    const uniquePyq = [];
+    for (const item of allPyq) {
+      const k = (item.q || '').trim().toLowerCase();
+      if (seenTexts.has(k)) continue;
+      seenTexts.add(k);
+      uniquePyq.push(item);
     }
-    const dailyQs = allPyq.slice(0, Math.min(20, allPyq.length));
+    // Random shuffle (Fisher-Yates)
+    for (let i = uniquePyq.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [uniquePyq[i], uniquePyq[j]] = [uniquePyq[j], uniquePyq[i]];
+    }
+    const dailyQs = uniquePyq.slice(0, Math.min(20, uniquePyq.length));
     const cache = { date: today, questions: dailyQs, ts: Date.now() };
     localStorage.setItem('studycare_chem_daily_cache', JSON.stringify(cache));
     window._dailyData = cache;
-    console.log('✅ Daily Quiz generated:', dailyQs.length, 'questions');
+    console.log('✅ Daily Quiz generated from PYQ:', dailyQs.length, 'questions');
   } catch(e) { console.error('autoInitDailyQuiz error:', e); }
 };
 
