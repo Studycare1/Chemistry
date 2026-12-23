@@ -2924,8 +2924,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798028157"></script>
-<script src="ai_questions.js?v=1798028157"></script>
+<script src="questions.js?v=1798028335"></script>
+<script src="ai_questions.js?v=1798028335"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
@@ -6261,11 +6261,19 @@ window.autoInitDailyQuiz = function() {
     const today = new Date().toDateString();
     let cached = null;
     try { cached = JSON.parse(localStorage.getItem('studycare_chem_daily_cache') || 'null'); } catch(_) {}
-    // (PYQ-only daily quiz — cache used only if generated today by this function)
     if (cached && cached.date === today && Array.isArray(cached.questions) && cached.questions.length > 0) {
-      window._dailyData = cached;
-      console.log('✅ Daily Quiz from cache:', cached.questions.length, 'questions');
-      return;
+      // Validate cached questions have no placeholders
+      const bad = cached.questions.some(q => {
+        const t = (q.q || '').toLowerCase();
+        return t.includes('[placeholder]') || t.includes('placeholder') || t.includes('yahan aayega') || (q.o || []).some(o => (o||'').toLowerCase().includes('placeholder'));
+      });
+      if (!bad) {
+        window._dailyData = cached;
+        console.log('✅ Daily Quiz from cache:', cached.questions.length, 'questions');
+        return;
+      }
+      // else drop stale cache
+      localStorage.removeItem('studycare_chem_daily_cache');
     }
     const allPyq = [];
     if (typeof pyqData !== 'undefined' && pyqData) {
@@ -6276,6 +6284,13 @@ window.autoInitDailyQuiz = function() {
           if (ch[sec] && Array.isArray(ch[sec].questions)) {
             ch[sec].questions.forEach((q, idx) => {
               if (!q || !q.q || !Array.isArray(q.o) || q.o.length !== 4) return;
+              const qt = (q.q || '').toLowerCase();
+              const ot = (q.o || []).map(x => (x || '').toLowerCase());
+              // Skip placeholders
+              if (qt.includes('[placeholder]') || qt.includes('placeholder') || qt.includes('yahan aayega')) return;
+              if (ot.some(x => x.includes('placeholder'))) return;
+              // Skip empty/vague options
+              if (ot.every(x => !x || x === 'option a (placeholder)')) return;
               allPyq.push({
                 q: q.q, o: q.o.slice(), a: q.a, e: q.e || '',
                 _chKey: chKey, _chTitle: ch.title || chKey, _sec: sec, _idx: idx
@@ -6286,11 +6301,10 @@ window.autoInitDailyQuiz = function() {
       }
     }
     if (allPyq.length === 0) {
-      console.warn('⚠️ autoInitDailyQuiz: pyqData empty');
+      console.warn('⚠️ autoInitDailyQuiz: no real PYQ found');
       window._dailyData = { date: today, questions: [], ts: Date.now() };
       return;
     }
-    // Remove any accidental duplicates by question text
     const seenTexts = new Set();
     const uniquePyq = [];
     for (const item of allPyq) {
@@ -6299,7 +6313,6 @@ window.autoInitDailyQuiz = function() {
       seenTexts.add(k);
       uniquePyq.push(item);
     }
-    // Random shuffle (Fisher-Yates)
     for (let i = uniquePyq.length - 1; i > 0; i--) {
       const j = Math.floor(Math.random() * (i + 1));
       [uniquePyq[i], uniquePyq[j]] = [uniquePyq[j], uniquePyq[i]];
@@ -6308,7 +6321,7 @@ window.autoInitDailyQuiz = function() {
     const cache = { date: today, questions: dailyQs, ts: Date.now() };
     localStorage.setItem('studycare_chem_daily_cache', JSON.stringify(cache));
     window._dailyData = cache;
-    console.log('✅ Daily Quiz generated from PYQ:', dailyQs.length, 'questions');
+    console.log('✅ Daily Quiz generated from real PYQ:', dailyQs.length, 'questions');
   } catch(e) { console.error('autoInitDailyQuiz error:', e); }
 };
 
