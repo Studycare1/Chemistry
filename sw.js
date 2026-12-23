@@ -1,5 +1,5 @@
 // Minimal Service Worker — network-first, no caching issues
-const CACHE = 'studycare-chem-v1798036325';
+const CACHE = 'studycare-chem-v1798036384';
 
 self.addEventListener('install', e => {
   self.skipWaiting();
