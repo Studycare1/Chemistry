@@ -16489,6 +16489,479 @@ const aiData = {
         ],
         "a": "A",
         "e": "PEG stearate."
+      },
+      {
+        "q": "The word antibiotic means",
+        "o": [
+          "against life",
+          "for life",
+          "against pain",
+          "for fever"
+        ],
+        "a": "A",
+        "e": "Anti + bios = against life."
+      },
+      {
+        "q": "The term antiseptic means",
+        "o": [
+          "against sepsis (infection)",
+          "against pain",
+          "against fever",
+          "against allergy"
+        ],
+        "a": "A",
+        "e": "Anti + septic = against infection."
+      },
+      {
+        "q": "The term analgesic means",
+        "o": [
+          "without pain",
+          "against fever",
+          "against infection",
+          "against allergy"
+        ],
+        "a": "A",
+        "e": "An + algos = without pain."
+      },
+      {
+        "q": "The term antipyretic means",
+        "o": [
+          "against fever",
+          "against pain",
+          "against infection",
+          "against allergy"
+        ],
+        "a": "A",
+        "e": "Anti + pyretic = against fever."
+      },
+      {
+        "q": "Which of the following is a bacteriostatic antibiotic?",
+        "o": [
+          "Tetracycline",
+          "Penicillin",
+          "Streptomycin",
+          "Ciprofloxacin"
+        ],
+        "a": "A",
+        "e": "Tetracycline inhibits growth (bacteriostatic)."
+      },
+      {
+        "q": "Which of the following is a bactericidal antibiotic?",
+        "o": [
+          "Penicillin",
+          "Tetracycline",
+          "Chloramphenicol",
+          "Erythromycin"
+        ],
+        "a": "A",
+        "e": "Penicillin kills bacteria (bactericidal)."
+      },
+      {
+        "q": "Penicillin was discovered by",
+        "o": [
+          "Alexander Fleming",
+          "Louis Pasteur",
+          "Robert Koch",
+          "Edward Jenner"
+        ],
+        "a": "A",
+        "e": "Fleming discovered penicillin."
+      },
+      {
+        "q": "The nucleus of penicillin contains",
+        "o": [
+          "β-lactam ring",
+          "benzene ring",
+          "pyridine ring",
+          "furan ring"
+        ],
+        "a": "A",
+        "e": "Penicillin has β-lactam ring."
+      },
+      {
+        "q": "Which of the following antibiotics contains a β-lactam ring?",
+        "o": [
+          "Ampicillin",
+          "Tetracycline",
+          "Chloramphenicol",
+          "Streptomycin"
+        ],
+        "a": "A",
+        "e": "Ampicillin is a β-lactam antibiotic."
+      },
+      {
+        "q": "Which of the following antibiotics is a broad-spectrum antibiotic?",
+        "o": [
+          "Chloramphenicol",
+          "Penicillin G",
+          "Streptomycin",
+          "Erythromycin"
+        ],
+        "a": "A",
+        "e": "Chloramphenicol is broad-spectrum."
+      },
+      {
+        "q": "Which of the following is a narrow-spectrum antibiotic?",
+        "o": [
+          "Penicillin G",
+          "Chloramphenicol",
+          "Tetracycline",
+          "Ampicillin"
+        ],
+        "a": "A",
+        "e": "Penicillin G is narrow-spectrum."
+      },
+      {
+        "q": "The sulpha drugs are",
+        "o": [
+          "antibacterial agents",
+          "antimalarials",
+          "antipyretics",
+          "analgesics"
+        ],
+        "a": "A",
+        "e": "Sulpha drugs are antibacterial."
+      },
+      {
+        "q": "The first sulpha drug discovered was",
+        "o": [
+          "Prontosil",
+          "Penicillin",
+          "Streptomycin",
+          "Chloroquine"
+        ],
+        "a": "A",
+        "e": "Prontosil was the first sulpha drug."
+      },
+      {
+        "q": "Sulphanilamide acts as an antimetabolite of",
+        "o": [
+          "p-aminobenzoic acid",
+          "folic acid",
+          "vitamin B₁₂",
+          "ascorbic acid"
+        ],
+        "a": "A",
+        "e": "Sulphanilamide competes with PABA."
+      },
+      {
+        "q": "Which of the following is an antimalarial drug?",
+        "o": [
+          "Chloroquine",
+          "Penicillin",
+          "Aspirin",
+          "Paracetamol"
+        ],
+        "a": "A",
+        "e": "Chloroquine is antimalarial."
+      },
+      {
+        "q": "Quinine is obtained from",
+        "o": [
+          "Cinchona bark",
+          "Poppy seeds",
+          "Willow bark",
+          "Coca leaves"
+        ],
+        "a": "A",
+        "e": "Quinine is from cinchona bark."
+      },
+      {
+        "q": "Which of the following is a natural analgesic?",
+        "o": [
+          "Morphine",
+          "Aspirin",
+          "Paracetamol",
+          "Ibuprofen"
+        ],
+        "a": "A",
+        "e": "Morphine is a natural analgesic (opium)."
+      },
+      {
+        "q": "Morphine is obtained from",
+        "o": [
+          "Opium poppy",
+          "Cinchona bark",
+          "Willow bark",
+          "Coca leaves"
+        ],
+        "a": "A",
+        "e": "Morphine is from opium poppy."
+      },
+      {
+        "q": "Which of the following is a synthetic analgesic?",
+        "o": [
+          "Aspirin",
+          "Morphine",
+          "Codeine",
+          "Quinine"
+        ],
+        "a": "A",
+        "e": "Aspirin is synthetic."
+      },
+      {
+        "q": "Aspirin is chemically",
+        "o": [
+          "acetylsalicylic acid",
+          "salicylic acid",
+          "benzoic acid",
+          "acetic acid"
+        ],
+        "a": "A",
+        "e": "Aspirin = acetylsalicylic acid."
+      },
+      {
+        "q": "Aspirin is used as",
+        "o": [
+          "analgesic and antipyretic",
+          "antibiotic",
+          "antiseptic",
+          "antimalarial"
+        ],
+        "a": "A",
+        "e": "Aspirin: analgesic + antipyretic."
+      },
+      {
+        "q": "Which of the following is a narcotic analgesic?",
+        "o": [
+          "Morphine",
+          "Aspirin",
+          "Paracetamol",
+          "Ibuprofen"
+        ],
+        "a": "A",
+        "e": "Morphine is narcotic."
+      },
+      {
+        "q": "Which of the following is a non-narcotic analgesic?",
+        "o": [
+          "Aspirin",
+          "Morphine",
+          "Codeine",
+          "Heroin"
+        ],
+        "a": "A",
+        "e": "Aspirin is non-narcotic."
+      },
+      {
+        "q": "Tranquilizers are used to treat",
+        "o": [
+          "anxiety and stress",
+          "bacterial infection",
+          "malaria",
+          "fever"
+        ],
+        "a": "A",
+        "e": "Tranquilizers treat anxiety."
+      },
+      {
+        "q": "Which of the following is a barbiturate tranquilizer?",
+        "o": [
+          "Luminal",
+          "Chloroquine",
+          "Penicillin",
+          "Aspirin"
+        ],
+        "a": "A",
+        "e": "Luminal is a barbiturate."
+      },
+      {
+        "q": "Antihistamines are used to treat",
+        "o": [
+          "allergic reactions",
+          "bacterial infection",
+          "malaria",
+          "fever"
+        ],
+        "a": "A",
+        "e": "Antihistamines treat allergies."
+      },
+      {
+        "q": "Antacids are used to treat",
+        "o": [
+          "hyperacidity",
+          "hypoacidity",
+          "infection",
+          "fever"
+        ],
+        "a": "A",
+        "e": "Antacids neutralise excess acid."
+      },
+      {
+        "q": "Which of the following is an H₂-receptor antagonist?",
+        "o": [
+          "Cimetidine",
+          "Aspirin",
+          "Penicillin",
+          "Chloroquine"
+        ],
+        "a": "A",
+        "e": "Cimetidine is H₂-receptor antagonist."
+      },
+      {
+        "q": "Which of the following is a proton pump inhibitor?",
+        "o": [
+          "Omeprazole",
+          "Aspirin",
+          "Penicillin",
+          "Chloroquine"
+        ],
+        "a": "A",
+        "e": "Omeprazole is PPI."
+      },
+      {
+        "q": "Dettol is a mixture of",
+        "o": [
+          "chloroxylenol and terpineol",
+          "phenol and water",
+          "alcohol and iodine",
+          "boric acid and water"
+        ],
+        "a": "A",
+        "e": "Dettol = chloroxylenol + terpineol."
+      },
+      {
+        "q": "Which of the following is used as a preservative for biological specimens?",
+        "o": [
+          "Formaldehyde",
+          "Penicillin",
+          "Aspirin",
+          "Chloroquine"
+        ],
+        "a": "A",
+        "e": "Formaldehyde (formalin) preserves specimens."
+      },
+      {
+        "q": "Formalin is",
+        "o": [
+          "40% aqueous formaldehyde",
+          "40% aqueous methanol",
+          "40% aqueous ethanol",
+          "40% aqueous acetone"
+        ],
+        "a": "A",
+        "e": "Formalin = 40% HCHO."
+      },
+      {
+        "q": "Saccharin is chemically",
+        "o": [
+          "o-sulphobenzimide",
+          "sucrose",
+          "glucose",
+          "fructose"
+        ],
+        "a": "A",
+        "e": "Saccharin = o-sulphobenzimide."
+      },
+      {
+        "q": "Saccharin is about how many times sweeter than sucrose?",
+        "o": [
+          "550",
+          "100",
+          "50",
+          "1000"
+        ],
+        "a": "A",
+        "e": "Saccharin ≈ 550× sweeter than sucrose."
+      },
+      {
+        "q": "Aspartame is about how many times sweeter than sucrose?",
+        "o": [
+          "100",
+          "550",
+          "50",
+          "1000"
+        ],
+        "a": "A",
+        "e": "Aspartame ≈ 100× sweeter."
+      },
+      {
+        "q": "Aspartame is a combination of",
+        "o": [
+          "aspartic acid and phenylalanine",
+          "glucose and fructose",
+          "sucrose and glucose",
+          "fructose and galactose"
+        ],
+        "a": "A",
+        "e": "Aspartame = Asp + Phe."
+      },
+      {
+        "q": "Which of the following artificial sweeteners is unstable on heating?",
+        "o": [
+          "Aspartame",
+          "Saccharin",
+          "Sucralose",
+          "Alitame"
+        ],
+        "a": "A",
+        "e": "Aspartame decomposes on heating."
+      },
+      {
+        "q": "Which of the following is used as an antioxidant in food?",
+        "o": [
+          "BHA",
+          "Sucrose",
+          "Glucose",
+          "Fructose"
+        ],
+        "a": "A",
+        "e": "BHA (butylated hydroxyanisole) is an antioxidant."
+      },
+      {
+        "q": "Soap is a salt of",
+        "o": [
+          "long-chain fatty acid",
+          "short-chain fatty acid",
+          "inorganic acid",
+          "aromatic acid"
+        ],
+        "a": "A",
+        "e": "Soap = salt of long-chain fatty acid."
+      },
+      {
+        "q": "The cleansing action of soap is due to",
+        "o": [
+          "micelle formation",
+          "precipitation",
+          "coagulation",
+          "peptisation"
+        ],
+        "a": "A",
+        "e": "Soap forms micelles."
+      },
+      {
+        "q": "Detergents are better than soaps in hard water because",
+        "o": [
+          "they do not form insoluble salts with Mg²⁺/Ca²⁺",
+          "they are cheaper",
+          "they are natural",
+          "they are biodegradable"
+        ],
+        "a": "A",
+        "e": "Detergents do not precipitate with hard water ions."
+      },
+      {
+        "q": "Soaps form insoluble scum with",
+        "o": [
+          "Ca²⁺ and Mg²⁺ ions",
+          "Na⁺ ions",
+          "K⁺ ions",
+          "NH₄⁺ ions"
+        ],
+        "a": "A",
+        "e": "Soaps form scum with Ca²⁺/Mg²⁺."
+      },
+      {
+        "q": "Which of the following is a food colour?",
+        "o": [
+          "Tartrazine",
+          "Sucrose",
+          "Glucose",
+          "Fructose"
+        ],
+        "a": "A",
+        "e": "Tartrazine is a food colour."
       }
     ]
   }
