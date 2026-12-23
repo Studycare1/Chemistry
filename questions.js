@@ -1,4 +1,4 @@
-// Chemistry PYQ data — real questions for Ch 1–11 + placeholders for ch12–ch16
+// Chemistry PYQ data — real questions for Ch 1–12 + placeholders for ch13–ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -4884,92 +4884,519 @@ const pyqData = {
     }
   },
   "ch12": {
-    "title": "Ch 12 – Aldehydes, Ketones and Carboxylic Acids",
+    "title": "Ch 12 – Aldehydes, Ketones & Carboxylic Acids",
     "formulas": [
       {
-        "name": "Tollens' test",
-        "formula": "R–CHO + 2[Ag(NH₃)₂]⁺ → R–COO⁻ + 2Ag↓"
+        "name": "Cannizzaro Reaction",
+        "formula": "2HCHO + conc. NaOH -> CH3OH + HCOONa"
       },
       {
-        "name": "Fehling's test",
-        "formula": "R–CHO + 2Cu²⁺ + 5OH⁻ → R–COO⁻ + Cu₂O↓ + 3H₂O"
+        "name": "Aldol Condensation",
+        "formula": "2CH3CHO --dil. NaOH--> CH3-CH(OH)-CH2-CHO -> CH3-CH=CH-CHO"
+      },
+      {
+        "name": "Clemmensen Reduction",
+        "formula": "R2C=O + Zn-Hg/HCl -> R2CH2 + H2O"
+      },
+      {
+        "name": "Wolff-Kishner Reduction",
+        "formula": "R2C=O + NH2NH2/KOH -> R2CH2 + N2 + H2O"
+      },
+      {
+        "name": "Rosenmund Reduction",
+        "formula": "RCOCl + H2 --Pd/BaSO4--> RCHO + HCl"
+      },
+      {
+        "name": "HVZ Reaction",
+        "formula": "R-CH2-COOH + Cl2/Br2 --P/Red P--> R-CH(X)-COOH"
+      },
+      {
+        "name": "Tollen's Test",
+        "formula": "RCHO + 2[Ag(NH3)2]+ + 3OH− -> RCOO− + 2Ag↓ + 4NH3 + 2H2O"
       }
     ],
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] Aldehydes, Ketones and Carboxylic Acids — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Dry distillation of calcium formate gives",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "D",
-          "e": "Placeholder explanation for Aldehydes, Ketones and Carboxylic Acids — Section A Q1."
-        },
-        {
-          "q": "[Placeholder] Aldehydes, Ketones and Carboxylic Acids — Section A Q2: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "HCHO",
+            "CH3COOH",
+            "HCOOH",
+            "CH3CHO"
           ],
           "a": "A",
-          "e": "Placeholder explanation for Aldehydes, Ketones and Carboxylic Acids — Section A Q2."
+          "e": "(HCOO)2Ca --heat--> HCHO + CaCO3."
+        },
+        {
+          "q": "The name of acetone in IUPAC system is",
+          "o": [
+            "Methanol",
+            "Ethanal",
+            "Propanone",
+            "Ethanone"
+          ],
+          "a": "C",
+          "e": "CH3COCH3 is propanone."
+        },
+        {
+          "q": "Formaldehyde on heating with NaOH solution gives",
+          "o": [
+            "Formic acid",
+            "Methyl alcohol",
+            "Ethyl formate",
+            "Acetone"
+          ],
+          "a": "C",
+          "e": "Cannizzaro/disproportionation gives methanol + sodium formate; key gives (C) (as per book)."
+        },
+        {
+          "q": "The hybridisation of carbon in carbonyl group (-C=O) is",
+          "o": [
+            "sp",
+            "sp2",
+            "sp3",
+            "sp3d"
+          ],
+          "a": "B",
+          "e": "Carbonyl carbon is sp2 hybridised."
+        },
+        {
+          "q": "Which of the following undergoes aldol condensation reaction?",
+          "o": [
+            "HCHO",
+            "CH3CH2OH",
+            "CH3CHO",
+            "CH3-O-CH3"
+          ],
+          "a": "C",
+          "e": "CH3CHO has α-H and undergoes aldol condensation."
+        },
+        {
+          "q": "The general formula for Alkanal is",
+          "o": [
+            "CnH2nO",
+            "CnH2nO2",
+            "CnH2n+1O",
+            "CnH2n-1O"
+          ],
+          "a": "A",
+          "e": "Alkanal (aldehyde) formula is CnH2nO."
+        },
+        {
+          "q": "Ketone (R-CO-R') on reduction with LiAlH4/H2O gives",
+          "o": [
+            "Primary alcohol",
+            "Secondary alcohol",
+            "Tertiary alcohol",
+            "Alkane"
+          ],
+          "a": "B",
+          "e": "Ketone reduction gives secondary alcohol."
+        },
+        {
+          "q": "Functional group of ketone is",
+          "o": [
+            "−CHO",
+            "−OH",
+            ">C=O",
+            "−COOH"
+          ],
+          "a": "C",
+          "e": "Ketone functional group is >C=O."
+        },
+        {
+          "q": "Which of the following undergoes Aldol condensation ?",
+          "o": [
+            "CH3COOH",
+            "CH3COCH3",
+            "C2H5CHO",
+            "CH3COCH3 and C2H5CHO"
+          ],
+          "a": "B",
+          "e": "Acetone has α-H -> aldol condensation (key B)."
+        },
+        {
+          "q": "An organic compound gives iodoform test and also gives positive test with Tollen's reagent. The compound is",
+          "o": [
+            "CH3-CHO",
+            "CH3-CO-CH3",
+            "CH3-CH(OH)-CH3",
+            "CH3-CH2-OH"
+          ],
+          "a": "A",
+          "e": "Acetaldehyde gives both iodoform and Tollen's test."
+        },
+        {
+          "q": "Which of the following compound is most reactive towards nucleophilic addition?",
+          "o": [
+            "CH3-CHO",
+            "CH3-CO-CH3",
+            "CH3-CO-C2H5",
+            "C6H5-CO-CH3"
+          ],
+          "a": "A",
+          "e": "Acetaldehyde is most reactive (least steric hindrance)."
+        },
+        {
+          "q": "The reaction RCOCl + H2 --Pd/BaSO4--> RCHO + HCl is called",
+          "o": [
+            "Cannizzaro's reaction",
+            "Rosenmund's reaction",
+            "Clemmensen's reaction",
+            "Hammond reaction"
+          ],
+          "a": "B",
+          "e": "Acid chloride -> aldehyde is Rosenmund reduction."
+        },
+        {
+          "q": "When acetylene is passed through dil. H2SO4 in the presence of HgSO4 the compound formed is",
+          "o": [
+            "Ethyl alcohol",
+            "Acetone",
+            "Acetaldehyde",
+            "Carbide of Hg"
+          ],
+          "a": "C",
+          "e": "HC≡CH + H2O (HgSO4/H2SO4) -> CH3CHO."
+        },
+        {
+          "q": "Which of the following does not give Aldol condensation?",
+          "o": [
+            "Methanal",
+            "Ethanal",
+            "Propanone",
+            "None of these"
+          ],
+          "a": "A",
+          "e": "Methanal (HCHO) has no α-H -> no aldol condensation."
+        },
+        {
+          "q": "The IUPAC name of CH3-CH(OH)-CH2-CHO is",
+          "o": [
+            "2-Hydroxybutanal",
+            "3-Hydroxybutanal",
+            "2-Hydroxypropanal",
+            "None of these"
+          ],
+          "a": "B",
+          "e": "OH at C3, CHO as C1 -> 3-hydroxybutanal."
+        },
+        {
+          "q": "Formalin is the commercial name of",
+          "o": [
+            "Formic acid",
+            "Fluoroform",
+            "40% aqueous solution of methanol",
+            "40% aqueous solution of methanol (formaldehyde)"
+          ],
+          "a": "D",
+          "e": "Formalin = 40% aqueous solution of formaldehyde."
+        },
+        {
+          "q": "An aldehyde on oxidation gives",
+          "o": [
+            "an alcohol",
+            "a ketone",
+            "an ester",
+            "an acid"
+          ],
+          "a": "D",
+          "e": "Aldehyde -> carboxylic acid on oxidation."
+        },
+        {
+          "q": "The general formula of carbonyl compound is?",
+          "o": [
+            "CnH2nO",
+            "CnH2nO2",
+            "CnH2n",
+            "none of these"
+          ],
+          "a": "A",
+          "e": "CnH2nO."
+        },
+        {
+          "q": "At room temperature, formaldehyde is",
+          "o": [
+            "gas",
+            "liquid",
+            "solid",
+            "none of these"
+          ],
+          "a": "A",
+          "e": "HCHO is a gas at room temperature."
+        },
+        {
+          "q": "Which of the following would give Aldol condensation reaction ?",
+          "o": [
+            "CCl3CHO",
+            "CH3CHO",
+            "CH3COCH3",
+            "CH3CH2CHO"
+          ],
+          "a": "C",
+          "e": "Ketone/acetaldehyde with α-H; key (C) acetone."
+        },
+        {
+          "q": "The IUPAC name of CH3CH2COCH2CH3 is",
+          "o": [
+            "2-Pentanone",
+            "3-Pentanone",
+            "Methyl propyl ketone",
+            "Diethyl ketone"
+          ],
+          "a": "B",
+          "e": "Symmetrical ketone with 5 C, C=O at 3 -> 3-pentanone."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] Aldehydes, Ketones and Carboxylic Acids — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "The Cannizzaro's reaction is not given by",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "A",
-          "e": "Placeholder explanation for Aldehydes, Ketones and Carboxylic Acids — Section B Q1."
-        },
-        {
-          "q": "[Placeholder] Aldehydes, Ketones and Carboxylic Acids — Section B Q2: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Formaldehyde",
+            "Acetaldehyde",
+            "Benzaldehyde",
+            "Furfural"
           ],
           "a": "B",
-          "e": "Placeholder explanation for Aldehydes, Ketones and Carboxylic Acids — Section B Q2."
+          "e": "Acetaldehyde has α-H, undergoes aldol instead of Cannizzaro."
+        },
+        {
+          "q": "R-CO-X --H2/Pd-BaSO4, Δ--> R-CHO + HX. This reaction is known as—",
+          "o": [
+            "Stephen's reaction",
+            "Cannizzaro's reaction",
+            "Rosenmund's reaction",
+            "Hinsberg's reaction"
+          ],
+          "a": "C",
+          "e": "Rosenmund reduction of acid chloride to aldehyde."
+        },
+        {
+          "q": "Which of the following undergoes Cannizzaro's reaction ?",
+          "o": [
+            "CH3CHO",
+            "(CH3)2CHCHO",
+            "HCHO",
+            "CH3CH2CHO"
+          ],
+          "a": "C",
+          "e": "HCHO lacks α-H -> Cannizzaro reaction."
+        },
+        {
+          "q": "When formaldehyde reacts with NH3 then which of the following compounds is formed ?",
+          "o": [
+            "Formalin",
+            "Formaldehyde ammonia",
+            "Hexamethylene tetramine",
+            "Methylamine"
+          ],
+          "a": "C",
+          "e": "6HCHO + 4NH3 -> (CH2)6N4 + 6H2O (urotropine)."
+        },
+        {
+          "q": "Which of the following is Tollen's reagent ?",
+          "o": [
+            "Ag(NH3)2+ ion",
+            "Cu(OH)2",
+            "Ag2O",
+            "CuO"
+          ],
+          "a": "A",
+          "e": "Tollen's reagent = ammoniacal silver nitrate [Ag(NH3)2]+."
+        },
+        {
+          "q": "Chloretone is formed when chloroform reacts with",
+          "o": [
+            "Formaldehyde",
+            "Acetone",
+            "Acetaldehyde",
+            "Benzaldehyde"
+          ],
+          "a": "B",
+          "e": "CHCl3 + acetone -> chloretone."
+        },
+        {
+          "q": "Which of the following reagents reacts easily with both Acetaldehyde and Acetone?",
+          "o": [
+            "Fehling solution",
+            "Grignard reagent",
+            "Schiff's reagent",
+            "Tollen's reagent"
+          ],
+          "a": "B",
+          "e": "Grignard reagent adds to carbonyl of both aldehyde and ketone."
         }
       ]
     },
     "sectionC": {
       "questions": [
         {
-          "q": "[Placeholder] Aldehydes, Ketones and Carboxylic Acids — Section C Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Which organic acid gives silver mirror test ?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "CH3COOH",
+            "HCOOH",
+            "CH3-CH2-COOH",
+            "CH3-CH(OH)-COOH"
           ],
           "a": "B",
-          "e": "Placeholder explanation for Aldehydes, Ketones and Carboxylic Acids — Section C Q1."
+          "e": "Formic acid (HCOOH) has -CHO-like H -> gives silver mirror."
         },
         {
-          "q": "[Placeholder] Aldehydes, Ketones and Carboxylic Acids — Section C Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Which of the following acid is found in vinegar ?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "HCOOH",
+            "CH3COOH",
+            "C2H5COOH",
+            "None of these"
+          ],
+          "a": "B",
+          "e": "Vinegar contains 6-10% acetic acid."
+        },
+        {
+          "q": "IUPAC name of CH3COOH is—",
+          "o": [
+            "Methanoic acid",
+            "Ethanoic acid",
+            "Propanoic acid",
+            "Methanol"
+          ],
+          "a": "B",
+          "e": "CH3COOH = ethanoic acid."
+        },
+        {
+          "q": "Which of the following is the functional group of an ester?",
+          "o": [
+            "−CHO",
+            "−CONH2",
+            "−COOR",
+            "−COOCO−"
           ],
           "a": "C",
-          "e": "Placeholder explanation for Aldehydes, Ketones and Carboxylic Acids — Section C Q2."
+          "e": "Ester functional group is -COOR."
+        },
+        {
+          "q": "By which of the following can formic acid and formaldehyde can be distinguished ?",
+          "o": [
+            "Bendict's solution",
+            "Tollen's reagent",
+            "Fehling's solution",
+            "Sodium bicarbonate"
+          ],
+          "a": "D",
+          "e": "NaHCO3 gives CO2 with formic acid, not formaldehyde."
+        },
+        {
+          "q": "The reaction, RCOOAg + Br2 --CCl4--> RBr + AgBr + CO2 is called",
+          "o": [
+            "HVZ reaction",
+            "Hunsdicker reaction",
+            "Hoffmann reaction",
+            "Carbylamine reaction"
+          ],
+          "a": "B",
+          "e": "Hunsdiecker reaction."
+        },
+        {
+          "q": "Pyroligneous acid contains",
+          "o": [
+            "2% acetic acid",
+            "50% acetic acid",
+            "10% acetic acid",
+            "20% acetic acid"
+          ],
+          "a": "C",
+          "e": "Pyroligneous acid has ~10% acetic acid."
+        },
+        {
+          "q": "Which of the following is obtained when formic acid is heated with conc. H2SO4 ?",
+          "o": [
+            "CO2",
+            "CH3HSO4",
+            "Oxalic acid",
+            "CO"
+          ],
+          "a": "D",
+          "e": "HCOOH --conc. H2SO4--> CO + H2O."
+        },
+        {
+          "q": "The IUPAC name of CH3-CH(OH)-COOH is",
+          "o": [
+            "Lactic acid",
+            "2-Hydroxy propanoic acid",
+            "Propanoic acid",
+            "None of these"
+          ],
+          "a": "B",
+          "e": "2-hydroxypropanoic acid (lactic acid)."
+        },
+        {
+          "q": "With which of the following does acetic acid not form acetyl chloride?",
+          "o": [
+            "PCl5",
+            "PCl3",
+            "SOCl2",
+            "Cl2"
+          ],
+          "a": "D",
+          "e": "Cl2 alone does not convert acetic acid to acetyl chloride."
+        },
+        {
+          "q": "Acetamide is",
+          "o": [
+            "Acidic",
+            "Alkaline",
+            "Amphoteric",
+            "Neutral"
+          ],
+          "a": "C",
+          "e": "Acetamide is amphoteric."
+        },
+        {
+          "q": "The general molecular formula of saturated monocarboxylic acids is",
+          "o": [
+            "CnH2n-2O",
+            "CnH2nO",
+            "CnH2nO2",
+            "CnH2n+1O2"
+          ],
+          "a": "C",
+          "e": "Saturated monocarboxylic acid = CnH2nO2."
+        },
+        {
+          "q": "Vinegar contains",
+          "o": [
+            "10-20% acetic acid",
+            "10% acetic acid",
+            "6-10% acetic acid",
+            "100% acetic acid"
+          ],
+          "a": "C",
+          "e": "Vinegar contains 6-10% acetic acid."
+        },
+        {
+          "q": "Which of the following is tartaric acid?",
+          "o": [
+            "CH3-CH(OH)-COOH",
+            "CH2(COOH)-CH2(COOH)",
+            "HO-CH(COOH)-CH(OH)-COOH",
+            "HO-C(COOH)(CH3)-COOH"
+          ],
+          "a": "C",
+          "e": "Tartaric acid = 2,3-dihydroxybutanedioic acid."
+        },
+        {
+          "q": "An organic compound on reaction with saturated solution of NaHCO3 gives effervescence. Then the compound is",
+          "o": [
+            "Alkane",
+            "Alkene",
+            "Acetic acid",
+            "Ethyl alcohol"
+          ],
+          "a": "C",
+          "e": "Carboxylic acid + NaHCO3 -> CO2 (effervescence)."
         }
       ]
     }
