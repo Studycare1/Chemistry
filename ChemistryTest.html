@@ -6,11 +6,6 @@
   window.__studycareErrors = [];
   var DEBUG_KEY = 'studycare_chem_debug';
   function isDebugOn(){ return false; }
-  function logErr(msg){
-    window.__studycareErrors.push(msg);
-    if (window.__studycareErrors.length > 20) window.__studycareErrors.shift();
-    paintErrBox();
-  }
 
   window.onerror = function(msg, url, line, col, err){
     logErr(msg + ' @ ' + String(url||'').split('/').pop() + ':' + line + ':' + col + (err && err.stack ? '\n' + String(err.stack).split('\n').slice(0,3).join('\n') : ''));
@@ -20,13 +15,12 @@
     logErr('Promise: ' + (e.reason && e.reason.message ? e.reason.message : e.reason));
   });
 
-  function showDebugModal(){ return; }
-    });
+  function showDebugModal(){ return; });
   }
 
   function init(){
     bindHeroToggle();
-    setTimeout(function(){ bindHeroToggle(); /*/*/*buildDebugButtons();*/*/*/ }, 1200);
+    setTimeout(function(){ bindHeroToggle(); /*/*/*/*buildDebugButtons();*/*/*/*/ }, 1200);
     setTimeout(buildDebugButtons, 2500);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
@@ -2888,8 +2882,8 @@ tailwind.config = {
 <!-- Confetti canvas -->
 <canvas id="confetti-canvas"></canvas>
 
-<script src="questions.js?v=1798035711"></script>
-<script src="ai_questions.js?v=1798035711"></script>
+<script src="questions.js?v=1798035817"></script>
+<script src="ai_questions.js?v=1798035817"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
 <script src="firebase-config.js"></script>
