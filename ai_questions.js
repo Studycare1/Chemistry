@@ -3405,6 +3405,391 @@ const aiData = {
         ],
         "a": "A",
         "e": "Order = 0 + 1 = 1."
+      },
+      {
+        "q": "The temperature coefficient (μ) of a reaction is generally",
+        "o": [
+          "2 to 3",
+          "1 to 2",
+          "0 to 1",
+          "5 to 10"
+        ],
+        "a": "A",
+        "e": "Rate roughly doubles/triples per 10 °C rise -> μ = 2–3."
+      },
+      {
+        "q": "The temperature coefficient of a reaction is defined as the ratio of rate constants at temperatures differing by",
+        "o": [
+          "10 °C",
+          "1 °C",
+          "100 °C",
+          "25 °C"
+        ],
+        "a": "A",
+        "e": "μ = k(T+10)/k(T)."
+      },
+      {
+        "q": "If the temperature coefficient of a reaction is 2, the rate constant at 308 K compared to 298 K will be",
+        "o": [
+          "Double",
+          "Half",
+          "Same",
+          "Four times"
+        ],
+        "a": "A",
+        "e": "μ = 2 -> k doubles per 10 K."
+      },
+      {
+        "q": "The activation energy of a reaction is zero. The rate constant will",
+        "o": [
+          "Be independent of temperature",
+          "Increase with temperature",
+          "Decrease with temperature",
+          "Become zero"
+        ],
+        "a": "A",
+        "e": "Ea = 0 -> k = A (independent of T)."
+      },
+      {
+        "q": "The activation energy of a reaction is independent of",
+        "o": [
+          "Temperature",
+          "Catalyst",
+          "Nature of reactants",
+          "Concentration"
+        ],
+        "a": "A",
+        "e": "Ea is approximately constant over small T range."
+      },
+      {
+        "q": "A reaction is 50% complete in 2 hours and 75% complete in 4 hours. The order of the reaction is",
+        "o": [
+          "First",
+          "Zero",
+          "Second",
+          "Third"
+        ],
+        "a": "A",
+        "e": "t₁/₂ constant (2 h) -> first-order."
+      },
+      {
+        "q": "A first-order reaction has rate constant 0.693 min⁻¹. Its half-life is",
+        "o": [
+          "1 min",
+          "0.693 min",
+          "2 min",
+          "10 min"
+        ],
+        "a": "A",
+        "e": "t₁/₂ = 0.693/k = 1 min."
+      },
+      {
+        "q": "The rate constant of a first-order reaction is 2.303 × 10⁻³ s⁻¹. The time to reduce concentration to 1/10th is",
+        "o": [
+          "1000 s",
+          "100 s",
+          "10 s",
+          "2303 s"
+        ],
+        "a": "A",
+        "e": "t = (2.303/k) log(10) = 1000 s."
+      },
+      {
+        "q": "The rate constant of a first-order reaction is k. The time for 99% completion is",
+        "o": [
+          "(2.303/k) × 2",
+          "(2.303/k)",
+          "(0.693/k)",
+          "(1/k)"
+        ],
+        "a": "A",
+        "e": "t = (2.303/k) log(100) = (2.303/k) × 2."
+      },
+      {
+        "q": "The rate constant of a first-order reaction is 0.0693 min⁻¹. The time required for 90% completion is approximately",
+        "o": [
+          "33.3 min",
+          "10 min",
+          "23 min",
+          "46 min"
+        ],
+        "a": "A",
+        "e": "t = (2.303/0.0693) log(10) ≈ 33.3 min."
+      },
+      {
+        "q": "The rate constant of a zero-order reaction is 0.02 mol L⁻¹ s⁻¹. If initial concentration is 0.1 M, the time for complete reaction is",
+        "o": [
+          "5 s",
+          "10 s",
+          "2 s",
+          "50 s"
+        ],
+        "a": "A",
+        "e": "t = [A]₀/k = 0.1/0.02 = 5 s."
+      },
+      {
+        "q": "The rate constant of a zero-order reaction is 2 × 10⁻² mol L⁻¹ s⁻¹. The half-life for initial concentration 0.1 M is",
+        "o": [
+          "2.5 s",
+          "5 s",
+          "10 s",
+          "0.25 s"
+        ],
+        "a": "A",
+        "e": "t₁/₂ = [A]₀/(2k) = 0.1/(2×0.02) = 2.5 s."
+      },
+      {
+        "q": "The rate of a zero-order reaction is 0.5 mol L⁻¹ s⁻¹. After 4 s, the concentration of reactant (initial 3 M) will be",
+        "o": [
+          "1 M",
+          "2 M",
+          "3 M",
+          "0 M"
+        ],
+        "a": "A",
+        "e": "[A] = 3 − 0.5×4 = 1 M."
+      },
+      {
+        "q": "Which of the following plots is linear for a first-order reaction?",
+        "o": [
+          "log[A] vs t",
+          "[A] vs t",
+          "[A]² vs t",
+          "1/[A] vs t"
+        ],
+        "a": "A",
+        "e": "log[A] = log[A]₀ − kt/2.303 (linear)."
+      },
+      {
+        "q": "Which of the following plots is linear for a zero-order reaction?",
+        "o": [
+          "[A] vs t",
+          "log[A] vs t",
+          "1/[A] vs t",
+          "[A]² vs t"
+        ],
+        "a": "A",
+        "e": "[A] = [A]₀ − kt (linear)."
+      },
+      {
+        "q": "Which of the following plots is linear for a second-order reaction?",
+        "o": [
+          "1/[A] vs t",
+          "[A] vs t",
+          "log[A] vs t",
+          "[A]² vs t"
+        ],
+        "a": "A",
+        "e": "1/[A] = 1/[A]₀ + kt (linear)."
+      },
+      {
+        "q": "The order of reaction for the decomposition of H₂O₂ in alkaline solution is",
+        "o": [
+          "First",
+          "Zero",
+          "Second",
+          "Third"
+        ],
+        "a": "A",
+        "e": "Decomposition of H₂O₂ is first-order."
+      },
+      {
+        "q": "The reaction 2N₂O₅ -> 4NO₂ + O₂ is an example of",
+        "o": [
+          "First-order reaction",
+          "Zero-order reaction",
+          "Second-order reaction",
+          "Pseudo first-order reaction"
+        ],
+        "a": "A",
+        "e": "N₂O₅ decomposition is first-order."
+      },
+      {
+        "q": "The reaction H₂ + I₂ -> 2HI is an example of",
+        "o": [
+          "Second-order reaction",
+          "First-order reaction",
+          "Zero-order reaction",
+          "Third-order reaction"
+        ],
+        "a": "A",
+        "e": "Rate = k[H₂][I₂] -> second-order."
+      },
+      {
+        "q": "The reaction 2NO + O₂ -> 2NO₂ is an example of",
+        "o": [
+          "Third-order reaction",
+          "Second-order reaction",
+          "First-order reaction",
+          "Zero-order reaction"
+        ],
+        "a": "A",
+        "e": "Rate = k[NO]²[O₂] -> third-order."
+      },
+      {
+        "q": "The reaction CH₃CHO -> CH₄ + CO is an example of",
+        "o": [
+          "Order 1.5",
+          "Order 1",
+          "Order 2",
+          "Order 0"
+        ],
+        "a": "A",
+        "e": "Rate = k[CH₃CHO]^(3/2) -> order 1.5."
+      },
+      {
+        "q": "A reaction is 100% complete in 5 minutes and 50% complete in 2.5 minutes. The order is",
+        "o": [
+          "Zero",
+          "First",
+          "Second",
+          "Third"
+        ],
+        "a": "A",
+        "e": "Zero-order: t₁/₂ = [A]₀/(2k), constant rate."
+      },
+      {
+        "q": "The rate of a reaction becomes 4 times when the concentration of reactant is doubled. The order of reaction is",
+        "o": [
+          "2",
+          "1",
+          "0",
+          "3"
+        ],
+        "a": "A",
+        "e": "Rate ∝ [A]^n; 2^n = 4 => n = 2."
+      },
+      {
+        "q": "The rate of a reaction becomes 8 times when the concentration of reactant is doubled. The order is",
+        "o": [
+          "3",
+          "2",
+          "1",
+          "0"
+        ],
+        "a": "A",
+        "e": "2^n = 8 => n = 3."
+      },
+      {
+        "q": "The rate of a reaction is independent of concentration when the order is",
+        "o": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        "a": "A",
+        "e": "Zero-order: rate = k."
+      },
+      {
+        "q": "For a reaction, the rate constant is 1.0 × 10⁻³ s⁻¹ at 300 K. If Ea = 50 kJ/mol, the rate constant at 310 K will be approximately",
+        "o": [
+          "~1.8 × 10⁻³ s⁻¹",
+          "~0.5 × 10⁻³ s⁻¹",
+          "~1.0 × 10⁻³ s⁻¹",
+          "~4.0 × 10⁻³ s⁻¹"
+        ],
+        "a": "A",
+        "e": "Arrhenius: k₂/k₁ ≈ e^(Ea/R × (1/T₁ − 1/T₂)) ≈ 1.8."
+      },
+      {
+        "q": "The rate constant of a first-order reaction is 0.1 min⁻¹. The time for 50% completion is",
+        "o": [
+          "6.93 min",
+          "0.693 min",
+          "10 min",
+          "3.465 min"
+        ],
+        "a": "A",
+        "e": "t₁/₂ = 0.693/0.1 = 6.93 min."
+      },
+      {
+        "q": "The rate constant of a first-order reaction is 0.3465 min⁻¹. The half-life is",
+        "o": [
+          "2 min",
+          "1 min",
+          "4 min",
+          "10 min"
+        ],
+        "a": "A",
+        "e": "t₁/₂ = 0.693/0.3465 = 2 min."
+      },
+      {
+        "q": "The rate constant of a first-order reaction is 0.0693 s⁻¹. The time to reduce concentration to 25% of initial is",
+        "o": [
+          "20 s",
+          "10 s",
+          "5 s",
+          "30 s"
+        ],
+        "a": "A",
+        "e": "25% remaining = 2 half-lives; t₁/₂ = 10 s -> 20 s."
+      },
+      {
+        "q": "For a first-order reaction, the fraction remaining after 3 half-lives is",
+        "o": [
+          "1/8",
+          "1/4",
+          "1/2",
+          "1/16"
+        ],
+        "a": "A",
+        "e": "1/2³ = 1/8."
+      },
+      {
+        "q": "For a first-order reaction, the fraction decomposed after 4 half-lives is",
+        "o": [
+          "15/16",
+          "1/16",
+          "1/2",
+          "3/4"
+        ],
+        "a": "A",
+        "e": "Remaining = 1/16, decomposed = 15/16."
+      },
+      {
+        "q": "The rate of a reaction is 2.0 × 10⁻³ mol L⁻¹ s⁻¹ when concentration is 0.1 M. The rate constant for a first-order reaction is",
+        "o": [
+          "2.0 × 10⁻² s⁻¹",
+          "2.0 × 10⁻³ s⁻¹",
+          "2.0 × 10⁻⁴ s⁻¹",
+          "0.02 s⁻¹"
+        ],
+        "a": "A",
+        "e": "k = rate/[A] = 2.0×10⁻³/0.1 = 2.0×10⁻² s⁻¹."
+      },
+      {
+        "q": "A reaction is 25% complete in 10 minutes. The half-life of the reaction (first-order) is approximately",
+        "o": [
+          "24.1 min",
+          "10 min",
+          "20 min",
+          "5 min"
+        ],
+        "a": "A",
+        "e": "k = (2.303/10) log(4/3) ≈ 0.0288 min⁻¹; t₁/₂ = 0.693/0.0288 ≈ 24.1 min."
+      },
+      {
+        "q": "The rate of a reaction doubles when temperature increases by 10 °C. If the rate at 300 K is 2.0 × 10⁻³ mol L⁻¹ s⁻¹, the rate at 320 K will be",
+        "o": [
+          "8.0 × 10⁻³ mol L⁻¹ s⁻¹",
+          "4.0 × 10⁻³ mol L⁻¹ s⁻¹",
+          "16.0 × 10⁻³ mol L⁻¹ s⁻¹",
+          "2.0 × 10⁻³ mol L⁻¹ s⁻¹"
+        ],
+        "a": "A",
+        "e": "2 temperature steps × 2 = 4× -> 8.0 × 10⁻³."
+      },
+      {
+        "q": "Which of the following is an example of a pseudo first-order reaction?",
+        "o": [
+          "Hydrolysis of ester in acidic medium",
+          "Decomposition of N₂O₅",
+          "Photochemical H₂ + Cl₂",
+          "Formation of HI"
+        ],
+        "a": "A",
+        "e": "Excess water -> pseudo first-order."
       }
     ]
   },
