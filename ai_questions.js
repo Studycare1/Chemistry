@@ -1091,6 +1091,17 @@ const aiData = {
         ],
         "a": "B",
         "e": "Per close-packed atom: 2 tetrahedral + 1 octahedral void."
+      },
+      {
+        "q": "The number of atoms per unit cell in a face-centred cubic lattice is 4. If the edge length is 400 pm, the atomic radius is approximately",
+        "o": "C",
+        "a": "For FCC: r = a/(2√2) = 400/(2×1.414) ≈ 141.4 pm.",
+        "e": [
+          "200 pm",
+          "100 pm",
+          "141.4 pm",
+          "282 pm"
+        ]
       }
     ]
   },
@@ -2163,6 +2174,39 @@ const aiData = {
         ],
         "a": "A",
         "e": "R = 0.0821 L atm K⁻¹ mol⁻¹ for π in atm."
+      },
+      {
+        "q": "A solution containing 0.5 mol of solute in 1 kg of water has boiling point elevation (Kb = 0.512 K kg mol⁻¹)",
+        "o": "A",
+        "a": "ΔTb = Kb × m = 0.512 × 0.5 = 0.256 °C.",
+        "e": [
+          "0.256 °C",
+          "0.512 °C",
+          "0.128 °C",
+          "1.024 °C"
+        ]
+      },
+      {
+        "q": "The freezing point of a 0.1 m aqueous solution of glucose (Kf = 1.86) is",
+        "o": "B",
+        "a": "ΔTf = 1.86 × 0.1 = 0.186 °C -> f.p. = −0.186 °C.",
+        "e": [
+          "−0.372 °C",
+          "−0.186 °C",
+          "+0.186 °C",
+          "0 °C"
+        ]
+      },
+      {
+        "q": "The osmotic pressure of a 0.1 M glucose solution at 298 K (R = 0.0821 L atm K⁻¹ mol⁻¹) is approximately",
+        "o": "A",
+        "a": "π = CRT = 0.1 × 0.0821 × 298 ≈ 2.45 atm.",
+        "e": [
+          "2.45 atm",
+          "1.23 atm",
+          "4.90 atm",
+          "0.82 atm"
+        ]
       }
     ]
   },
@@ -3257,6 +3301,17 @@ const aiData = {
         ],
         "a": "A",
         "e": "Conductivity cell."
+      },
+      {
+        "q": "The molar conductivity of a 0.01 M solution of a weak electrolyte is 10 S cm² mol⁻¹. If Λₘ° = 100 S cm² mol⁻¹, the degree of dissociation is",
+        "o": "A",
+        "a": "α = Λm/Λm° = 10/100 = 0.1.",
+        "e": [
+          "0.1",
+          "0.01",
+          "0.2",
+          "0.5"
+        ]
       }
     ]
   },
@@ -5214,6 +5269,17 @@ const aiData = {
         ],
         "a": "A",
         "e": "Zymase ferments glucose to ethanol + CO₂."
+      },
+      {
+        "q": "The adsorption of a gas on a solid is generally accompanied by",
+        "o": "A",
+        "a": "Adsorption is generally exothermic.",
+        "e": [
+          "Evolution of heat",
+          "Absorption of heat",
+          "No heat change",
+          "Increase in temperature"
+        ]
       }
     ]
   },
