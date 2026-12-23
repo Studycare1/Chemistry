@@ -1,4 +1,4 @@
-// Chemistry PYQ data — real questions for Ch 1–3 + placeholders for ch4–ch16
+// Chemistry PYQ data — real questions for Ch 1–4 + placeholders for ch5–ch16
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -1248,78 +1248,320 @@ const pyqData = {
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] Chemical Kinetics — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "The minimum amount of energy required to convert reactant molecule into product is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Kinetic energy",
+            "Potential energy",
+            "Activation energy",
+            "Kinetic energy + Potential energy"
           ],
-          "a": "D",
-          "e": "Placeholder explanation for Chemical Kinetics — Section A Q1."
+          "a": "C",
+          "e": "Activation energy (Ea) is the minimum extra energy required by reactant molecules to undergo reaction."
         },
         {
-          "q": "[Placeholder] Chemical Kinetics — Section A Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Half-life of benzene diazonium chloride decomposition is independent of concentration of reactant. After 10 minutes volume of N2 gas is 10 litre and after complete reaction 100 litre. The rate constant of the reaction in min^-1 unit is—",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "2.303 / 10",
+            "(2.303 / 10) log 5.0",
+            "(2.303 / 10) log 2.0",
+            "(2.303 / 10) log 4.0"
+          ],
+          "a": "B",
+          "e": "First order reaction: k = (2.303/10) log(100/90) = (2.303/10) log(10/9). (Book notes options mismatch; conceptually k = 2.303/10 log 10/9)."
+        },
+        {
+          "q": "The rate at which a substance reacts, depends upon its —",
+          "o": [
+            "Atomic mass",
+            "Equivalent mass",
+            "Molecular mass",
+            "Active mass"
+          ],
+          "a": "D",
+          "e": "Rate of reaction depends on active mass (effective concentration) of reactants."
+        },
+        {
+          "q": "The rate of a chemical reaction",
+          "o": [
+            "increases with time",
+            "decreases with time",
+            "may increase or decrease with time",
+            "remains constant with time"
+          ],
+          "a": "B",
+          "e": "As reactants are consumed, concentration decreases, so rate decreases with time."
+        },
+        {
+          "q": "The chemical reaction 2O3 -> 3O2, proceeds as follows: O3 -> O2 + O (fast); O + O3 -> 2O2 (slow). The rate law expression of this reaction is",
+          "o": [
+            "Rate = K[O3]^2",
+            "Rate = K[O3]^2[O2]^-1",
+            "Rate = K[O3][O2]",
+            "Rate = K[O3][O2]^2"
+          ],
+          "a": "B",
+          "e": "Slow step gives Rate = k[O][O3]; from fast equilibrium [O] ∝ [O3]/[O2], giving Rate = K[O3]^2[O2]^-1."
+        },
+        {
+          "q": "The temperature coefficient of most of the reactions lies between which of the following?",
+          "o": [
+            "2 and 3",
+            "1 and 2",
+            "2 and 4",
+            "3 and 4"
           ],
           "a": "A",
-          "e": "Placeholder explanation for Chemical Kinetics — Section A Q2."
+          "e": "Temperature coefficient (ratio of rate constants at 25°C and 35°C) is usually between 2 and 3."
+        },
+        {
+          "q": "The rate of chemical reaction, 2A + B -> C can be represented by which of the following?",
+          "o": [
+            "-(1/2) d[A]/dt",
+            "-d[B]/dt",
+            "+d[C]/dt",
+            "All of these"
+          ],
+          "a": "D",
+          "e": "All three expressions are equivalent forms of the rate of reaction."
+        },
+        {
+          "q": "The rate constant of a chemical reaction depends upon which of the following?",
+          "o": [
+            "Temperature",
+            "Mass",
+            "Weight",
+            "Time"
+          ],
+          "a": "A",
+          "e": "Rate constant k depends on temperature (Arrhenius equation) and activation energy."
+        },
+        {
+          "q": "The rate of reaction of a substance depends upon",
+          "o": [
+            "Atomic mass",
+            "Equivalent mass",
+            "Molecular mass",
+            "Active mass"
+          ],
+          "a": "D",
+          "e": "Rate depends on active mass (concentration/activity) of reactants."
+        },
+        {
+          "q": "The unit of rate constant of a second order reaction is",
+          "o": [
+            "mol L^-1 sec^-1",
+            "mol^-1 L^-1 sec^-1",
+            "mol^-1 L sec^-1",
+            "mol L sec^-1"
+          ],
+          "a": "C",
+          "e": "For 2nd order, k has units mol^-1 L sec^-1 (or L mol^-1 s^-1)."
+        },
+        {
+          "q": "The specific rate constant of a first order reaction depends upon",
+          "o": [
+            "concentration of reactants",
+            "concentration of products",
+            "time",
+            "temperature"
+          ],
+          "a": "D",
+          "e": "Specific rate constant k depends only on temperature (and catalyst), not concentration."
+        },
+        {
+          "q": "Which of the following represents the effect of temperature on reaction rate?",
+          "o": [
+            "Nernst's equation",
+            "Gibbs-Helmholtz equation",
+            "Arrhenius equation",
+            "Van't Hoff equation"
+          ],
+          "a": "C",
+          "e": "Arrhenius equation k = Ae^(-Ea/RT) gives temperature dependence of rate."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] Chemical Kinetics — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "If dx/dt = k[H+]^n and rate becomes 100 times when pH changes from 2 to 1, the order of reaction is",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "A",
-          "e": "Placeholder explanation for Chemical Kinetics — Section B Q1."
-        },
-        {
-          "q": "[Placeholder] Chemical Kinetics — Section B Q2: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "1",
+            "2",
+            "3",
+            "0"
           ],
           "a": "B",
-          "e": "Placeholder explanation for Chemical Kinetics — Section B Q2."
+          "e": "pH 2 → 1 means [H+] increases 10 times; rate increases 100 = 10^2 times => n = 2."
+        },
+        {
+          "q": "If the rate of reaction is expressed by, Rate = k[A]^2[B], then the order of reaction will be—",
+          "o": [
+            "2",
+            "3",
+            "1",
+            "0"
+          ],
+          "a": "B",
+          "e": "Order = sum of exponents = 2 + 1 = 3."
+        },
+        {
+          "q": "The order of reaction H2(g) + Cl2(g) --sunlight--> 2HCl in water is",
+          "o": [
+            "3",
+            "2",
+            "1",
+            "0"
+          ],
+          "a": "D",
+          "e": "Photochemical reaction — overall order is zero (rate depends on light intensity)."
+        },
+        {
+          "q": "The half life of a first order reaction",
+          "o": [
+            "does not depend upon rate constant",
+            "does not depend upon initial concentration",
+            "depends upon initial concentration",
+            "All of these"
+          ],
+          "a": "B",
+          "e": "t1/2 = 0.693/k — independent of initial concentration."
+        },
+        {
+          "q": "The rate law equation of a chemical reaction is represented as Rate = K[A][B]^2. If the concentration of B is trebled keeping that of A constant, then rate becomes",
+          "o": [
+            "double",
+            "trebled",
+            "quadrupled",
+            "nine times"
+          ],
+          "a": "D",
+          "e": "Rate ∝ [B]^2; (3)^2 = 9 times."
+        },
+        {
+          "q": "If the rate equation for a reaction is dx/dt = k[H]^(1/2)[B]^(1/2), the order of reaction is",
+          "o": [
+            "2",
+            "1/2",
+            "3/2",
+            "1"
+          ],
+          "a": "D",
+          "e": "Order = 1/2 + 1/2 = 1."
+        },
+        {
+          "q": "The hydrolysis of ethyl acetate in the presence of dil. NaOH is a reaction of which order?",
+          "o": [
+            "1",
+            "2",
+            "3",
+            "0"
+          ],
+          "a": "B",
+          "e": "With dilute NaOH, it is second order (first order w.r.t ester and first w.r.t OH-)."
+        },
+        {
+          "q": "The expression of rate for a chemical reaction is, rate = k[A][B]^n; the order of reaction is",
+          "o": [
+            "1",
+            "n",
+            "n + 1",
+            "None of these"
+          ],
+          "a": "C",
+          "e": "Order = 1 + n = n + 1."
+        },
+        {
+          "q": "For a reaction, aA + bB -> products, -d[A]/dt is equal to",
+          "o": [
+            "-d[B]/dt",
+            "-(b/a) d[B]/dt",
+            "-(a/b) d[B]/dt",
+            "-(b/a) d[A]/dt"
+          ],
+          "a": "C",
+          "e": "Rate = -(1/a)d[A]/dt = -(1/b)d[B]/dt => -d[A]/dt = -(a/b)d[B]/dt."
+        },
+        {
+          "q": "Radioactive decay is a",
+          "o": [
+            "Zero order reaction",
+            "First order reaction",
+            "Second order reaction",
+            "Third order reaction"
+          ],
+          "a": "B",
+          "e": "Radioactive decay follows first-order kinetics."
         }
       ]
     },
     "sectionC": {
       "questions": [
         {
-          "q": "[Placeholder] Chemical Kinetics — Section C Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "The rate of zero order reaction A + B -> C is :",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Rate = K[A]^0[B]^0",
+            "Rate = K[A]^1[B]^0",
+            "Rate = K[A]^0[B]^1",
+            "none of these"
           ],
-          "a": "B",
-          "e": "Placeholder explanation for Chemical Kinetics — Section C Q1."
+          "a": "A",
+          "e": "Zero order: Rate = k[A]^0[B]^0 = k (independent of concentration)."
         },
         {
-          "q": "[Placeholder] Chemical Kinetics — Section C Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "The unit of rate and rate constant is same for the reaction of which order?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "zero",
+            "first",
+            "second",
+            "third"
+          ],
+          "a": "A",
+          "e": "For zero order, both rate and k have units mol L^-1 s^-1."
+        },
+        {
+          "q": "Which represents a zero order reaction?",
+          "o": [
+            "[A] vs t horizontal line",
+            "[A] vs t increasing straight line",
+            "[A] vs t decreasing straight line",
+            "[A] vs t step then increasing"
           ],
           "a": "C",
-          "e": "Placeholder explanation for Chemical Kinetics — Section C Q2."
+          "e": "Zero order: [A] decreases linearly with time ([A] = [A]0 - kt), straight line with negative slope."
+        },
+        {
+          "q": "For a zero order reaction—",
+          "o": [
+            "t1/2 ∝ a",
+            "t1/2 ∝ 1/a",
+            "t1/2 ∝ a^2",
+            "t1/2 ∝ 1/a^2"
+          ],
+          "a": "A",
+          "e": "For zero order, t1/2 = a / (2k) => t1/2 is directly proportional to initial concentration a."
+        },
+        {
+          "q": "t1/2 for the first order reaction is",
+          "o": [
+            "0.632/k",
+            "0.693/k",
+            "0.863/k",
+            "0.10/k"
+          ],
+          "a": "B",
+          "e": "First order half-life t1/2 = 0.693/k."
+        },
+        {
+          "q": "Which of the following is not a first order reaction ?",
+          "o": [
+            "CH3COOCH3 + H2O --H+--> CH3COOH + CH3OH",
+            "CH3COOC2H5 + NaOH -> CH3COONa + C2H5OH",
+            "2H2O2 -> 2H2O + O2",
+            "2N2O5 -> 4NO2 + O2"
+          ],
+          "a": "B",
+          "e": "Ester hydrolysis with NaOH is second order overall (first w.r.t ester, first w.r.t OH-)."
         }
       ]
     }
