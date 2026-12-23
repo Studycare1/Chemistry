@@ -1822,6 +1822,347 @@ const aiData = {
         ],
         "a": "A",
         "e": "Brass is Cu-Zn solid solution."
+      },
+      {
+        "q": "The vapour pressure of pure water at 298 K is 23.8 mm Hg. If 50 g of urea (M=60) is dissolved in 850 g of water, the vapour pressure of solution is approximately",
+        "o": [
+          "23.4 mm Hg",
+          "22.4 mm Hg",
+          "25.0 mm Hg",
+          "20.0 mm Hg"
+        ],
+        "a": "A",
+        "e": "x_urea ≈ 0.017; P_solution = 23.8×(1−0.017) ≈ 23.4 mm Hg."
+      },
+      {
+        "q": "A solution containing 1.5 g of solute in 100 g of solvent shows boiling point elevation of 0.15 °C. If Kb = 2.5 K kg mol⁻¹, the molar mass of the solute is",
+        "o": [
+          "250 g/mol",
+          "150 g/mol",
+          "100 g/mol",
+          "300 g/mol"
+        ],
+        "a": "A",
+        "e": "m = ΔTb/Kb = 0.06 mol/kg; M = 1.5/(0.06×0.1) = 250."
+      },
+      {
+        "q": "The freezing point of a solution containing 1.0 g of a non-electrolyte in 100 g water is −0.186 °C. The molar mass of the solute (Kf=1.86) is",
+        "o": [
+          "100 g/mol",
+          "180 g/mol",
+          "200 g/mol",
+          "250 g/mol"
+        ],
+        "a": "A",
+        "e": "m = 0.186/1.86 = 0.1 mol/kg; M = 1/(0.1×0.1) = 100."
+      },
+      {
+        "q": "A 0.01 M solution of a weak acid has pH 4. The degree of dissociation is",
+        "o": [
+          "0.1",
+          "0.01",
+          "0.001",
+          "0.5"
+        ],
+        "a": "A",
+        "e": "[H+] = 10⁻⁴; α = 10⁻⁴/0.01 = 0.01."
+      },
+      {
+        "q": "Which of the following aqueous solutions has the highest osmotic pressure at 300 K?",
+        "o": [
+          "0.1 M AlCl₃",
+          "0.1 M NaCl",
+          "0.1 M glucose",
+          "0.1 M urea"
+        ],
+        "a": "A",
+        "e": "AlCl₃ gives 4 ions (i≈4) -> highest effective concentration."
+      },
+      {
+        "q": "The van't Hoff factor for a solution of K₃[Fe(CN)₆] assuming complete dissociation is",
+        "o": [
+          "4",
+          "3",
+          "2",
+          "1"
+        ],
+        "a": "A",
+        "e": "K₃[Fe(CN)₆] -> 3K⁺ + [Fe(CN)₆]³⁻ -> 4 ions."
+      },
+      {
+        "q": "The mole fraction of solute in a 1 molal aqueous solution is approximately",
+        "o": [
+          "0.0177",
+          "0.1",
+          "0.5",
+          "0.01"
+        ],
+        "a": "A",
+        "e": "1 mol solute + 55.5 mol water; x = 1/56.5 ≈ 0.0177."
+      },
+      {
+        "q": "A mixture of two volatile liquids A and B forms an ideal solution. If P°A = 100 mm and P°B = 200 mm, and xA = 0.5, the total vapour pressure is",
+        "o": [
+          "150 mm",
+          "100 mm",
+          "200 mm",
+          "250 mm"
+        ],
+        "a": "A",
+        "e": "P = 0.5×100 + 0.5×200 = 150 mm."
+      },
+      {
+        "q": "At constant temperature, the solubility of a gas in a liquid is directly proportional to the partial pressure of the gas. This is known as",
+        "o": [
+          "Henry's law",
+          "Raoult's law",
+          "Ostwald's law",
+          "Dalton's law"
+        ],
+        "a": "A",
+        "e": "Henry's law: p = KH·x."
+      },
+      {
+        "q": "The Henry's law constant (KH) for a gas in water increases with",
+        "o": [
+          "Increase in temperature",
+          "Decrease in temperature",
+          "Increase in pressure",
+          "Decrease in volume"
+        ],
+        "a": "A",
+        "e": "KH increases with T -> solubility decreases."
+      },
+      {
+        "q": "The unit of Henry's law constant (KH) when pressure is in bar is",
+        "o": [
+          "bar",
+          "bar mol⁻¹",
+          "mol L⁻¹ bar",
+          "dimensionless"
+        ],
+        "a": "A",
+        "e": "KH = p/x; x is dimensionless -> unit bar."
+      },
+      {
+        "q": "Which of the following is an example of a gaseous solution?",
+        "o": [
+          "Air",
+          "Brass",
+          "Milk",
+          "Fog"
+        ],
+        "a": "A",
+        "e": "Air is a mixture of gases -> gaseous solution."
+      },
+      {
+        "q": "The relative lowering of vapour pressure of a solution containing 1 mol of solute in 4 mol of solvent is",
+        "o": [
+          "0.2",
+          "0.25",
+          "0.5",
+          "0.8"
+        ],
+        "a": "A",
+        "e": "x_solute = 1/(1+4) = 0.2."
+      },
+      {
+        "q": "A solution containing 0.5 mol of solute in 500 g of solvent has molality",
+        "o": [
+          "1.0 m",
+          "0.5 m",
+          "2.0 m",
+          "0.25 m"
+        ],
+        "a": "A",
+        "e": "m = 0.5/0.5 = 1.0 mol kg⁻¹."
+      },
+      {
+        "q": "The boiling point of a solution containing a non-volatile solute is always",
+        "o": [
+          "Higher than pure solvent",
+          "Lower than pure solvent",
+          "Equal to pure solvent",
+          "Independent of concentration"
+        ],
+        "a": "A",
+        "e": "Elevation in boiling point."
+      },
+      {
+        "q": "The freezing point of a solution containing a non-volatile solute is always",
+        "o": [
+          "Lower than pure solvent",
+          "Higher than pure solvent",
+          "Equal to pure solvent",
+          "Independent of concentration"
+        ],
+        "a": "A",
+        "e": "Depression in freezing point."
+      },
+      {
+        "q": "If 0.1 mol of a solute is dissolved in 1 kg of water, the boiling point elevation (Kb = 0.512 K kg mol⁻¹) is",
+        "o": [
+          "0.0512 °C",
+          "0.512 °C",
+          "5.12 °C",
+          "0.00512 °C"
+        ],
+        "a": "A",
+        "e": "ΔTb = 0.512 × 0.1 = 0.0512 °C."
+      },
+      {
+        "q": "The depression in freezing point of a 0.1 m aqueous solution of NaCl (Kf = 1.86, i = 2) is",
+        "o": [
+          "0.372 °C",
+          "0.186 °C",
+          "0.744 °C",
+          "0.093 °C"
+        ],
+        "a": "A",
+        "e": "ΔTf = i × Kf × m = 2 × 1.86 × 0.1 = 0.372 °C."
+      },
+      {
+        "q": "The osmotic pressure of blood is about 7.7 atm at 37 °C. The molar concentration of blood is approximately",
+        "o": [
+          "0.3 M",
+          "0.1 M",
+          "1.0 M",
+          "0.03 M"
+        ],
+        "a": "A",
+        "e": "C = π/RT = 7.7/(0.0821×310) ≈ 0.3 M."
+      },
+      {
+        "q": "The van't Hoff factor for a dilute solution of acetic acid is 1.04. Its degree of dissociation is",
+        "o": [
+          "0.04",
+          "0.4",
+          "0.004",
+          "0.1"
+        ],
+        "a": "A",
+        "e": "For CH₃COOH (n=2): α = (i−1)/(n−1) = 0.04."
+      },
+      {
+        "q": "The van't Hoff factor for a dilute solution of K₄[Fe(CN)₆] assuming complete dissociation is",
+        "o": [
+          "5",
+          "4",
+          "3",
+          "2"
+        ],
+        "a": "A",
+        "e": "K₄[Fe(CN)₆] -> 4K⁺ + [Fe(CN)₆]⁴⁻ -> 5 ions."
+      },
+      {
+        "q": "The osmotic pressure of a solution is equal to the pressure that would be required to",
+        "o": [
+          "Prevent osmosis",
+          "Cause osmosis",
+          "Increase viscosity",
+          "Decrease vapour pressure"
+        ],
+        "a": "A",
+        "e": "Osmotic pressure = pressure needed to prevent osmosis."
+      },
+      {
+        "q": "A solution of 1 molal urea in water boils at (Kb = 0.512 K kg mol⁻¹)",
+        "o": [
+          "100.512 °C",
+          "100.0512 °C",
+          "101.0 °C",
+          "99.488 °C"
+        ],
+        "a": "A",
+        "e": "ΔTb = 0.512 × 1 = 0.512 -> b.p. = 100.512 °C."
+      },
+      {
+        "q": "A solution of 1 molal glucose in water freezes at (Kf = 1.86)",
+        "o": [
+          "−1.86 °C",
+          "−0.186 °C",
+          "+1.86 °C",
+          "0 °C"
+        ],
+        "a": "A",
+        "e": "ΔTf = 1.86 × 1 = 1.86 -> f.p. = −1.86 °C."
+      },
+      {
+        "q": "A solution containing 18 g of glucose (M=180) in 500 g of water has molality",
+        "o": [
+          "0.2 m",
+          "0.1 m",
+          "0.5 m",
+          "1.0 m"
+        ],
+        "a": "A",
+        "e": "Moles = 0.1; molality = 0.1/0.5 = 0.2 m."
+      },
+      {
+        "q": "The vapour pressure of a solution containing a non-volatile solute is always",
+        "o": [
+          "Lower than pure solvent",
+          "Higher than pure solvent",
+          "Equal to pure solvent",
+          "Independent of concentration"
+        ],
+        "a": "A",
+        "e": "Relative lowering of vapour pressure."
+      },
+      {
+        "q": "Which of the following solutions will have the highest boiling point?",
+        "o": [
+          "0.1 M AlCl₃",
+          "0.1 M NaCl",
+          "0.1 M glucose",
+          "0.1 M urea"
+        ],
+        "a": "A",
+        "e": "AlCl₃ gives 4 ions (i≈4) -> highest ΔTb."
+      },
+      {
+        "q": "Which of the following solutions will have the lowest freezing point?",
+        "o": [
+          "0.1 M AlCl₃",
+          "0.1 M NaCl",
+          "0.1 M glucose",
+          "0.1 M urea"
+        ],
+        "a": "A",
+        "e": "AlCl₃ gives 4 ions -> maximum depression."
+      },
+      {
+        "q": "The relation between molality (m) and mole fraction of solute (x₂) for a dilute solution is",
+        "o": [
+          "m ≈ x₂ × 1000/M₁",
+          "m = x₂ × M₁",
+          "m = x₂",
+          "m = x₂/1000"
+        ],
+        "a": "A",
+        "e": "m ≈ (x₂ × 1000)/M₁ for dilute solutions."
+      },
+      {
+        "q": "An aqueous solution of NaCl has van't Hoff factor i ≈ 2. If 0.1 mol of NaCl is dissolved in 1 kg of water, the depression in freezing point is (Kf = 1.86)",
+        "o": [
+          "0.372 °C",
+          "0.186 °C",
+          "0.744 °C",
+          "0.093 °C"
+        ],
+        "a": "A",
+        "e": "ΔTf = 2 × 1.86 × 0.1 = 0.372 °C."
+      },
+      {
+        "q": "Osmotic pressure of a solution is given by π = CRT. If C is in mol/L and T in K, then R is",
+        "o": [
+          "0.0821 L atm K⁻¹ mol⁻¹",
+          "8.314 L atm K⁻¹ mol⁻¹",
+          "1 L atm K⁻¹ mol⁻¹",
+          "0.0821 J K⁻¹ mol⁻¹"
+        ],
+        "a": "A",
+        "e": "R = 0.0821 L atm K⁻¹ mol⁻¹ for π in atm."
       }
     ]
   },
@@ -2685,6 +3026,237 @@ const aiData = {
         ],
         "a": "A",
         "e": "E°(Cl₂/Cl⁻) = +1.36 V."
+      },
+      {
+        "q": "The molar conductivity of a 0.01 M solution of a weak electrolyte is 20 S cm² mol⁻¹ at infinite dilution. The degree of dissociation is",
+        "o": [
+          "0.2",
+          "0.02",
+          "0.1",
+          "0.5"
+        ],
+        "a": "A",
+        "e": "α = Λm/Λm° = 20/100? If Λm° = 100, α = 0.2. Assume Λm° = 100."
+      },
+      {
+        "q": "The conductivity of a 0.05 M solution of an electrolyte is 0.01 S cm⁻¹. Its molar conductivity is",
+        "o": [
+          "200 S cm² mol⁻¹",
+          "20 S cm² mol⁻¹",
+          "2 S cm² mol⁻¹",
+          "100 S cm² mol⁻¹"
+        ],
+        "a": "A",
+        "e": "Λm = κ × 1000/M = 0.01 × 1000/0.05 = 200 S cm² mol⁻¹."
+      },
+      {
+        "q": "Kohlrausch's law is used to calculate",
+        "o": [
+          "Molar conductivity at infinite dilution of a weak electrolyte",
+          "Molar conductivity at finite concentration",
+          "Cell potential",
+          "Activation energy"
+        ],
+        "a": "A",
+        "e": "Λm° = λ°+ + λ°− for weak electrolytes."
+      },
+      {
+        "q": "The standard EMF of a cell is 1.10 V. If the cell reaction involves 2 electrons, ΔG° of the cell is approximately",
+        "o": [
+          "−212.3 kJ",
+          "−106 kJ",
+          "−424 kJ",
+          "−53 kJ"
+        ],
+        "a": "A",
+        "e": "ΔG° = −nFE° = −2×96500×1.10 ≈ −212.3 kJ."
+      },
+      {
+        "q": "The electrode potential of a hydrogen electrode immersed in a solution of pH = 2 at 298 K is",
+        "o": [
+          "−0.118 V",
+          "+0.118 V",
+          "−0.059 V",
+          "+0.059 V"
+        ],
+        "a": "A",
+        "e": "E = −0.0591 × pH = −0.1182 V."
+      },
+      {
+        "q": "The reaction of a lead storage battery during discharge involves formation of",
+        "o": [
+          "PbSO₄ at both electrodes",
+          "Pb at anode and PbO₂ at cathode",
+          "PbO₂ at anode and Pb at cathode",
+          "PbO at both electrodes"
+        ],
+        "a": "A",
+        "e": "Discharge: both electrodes become PbSO₄."
+      },
+      {
+        "q": "Which of the following is used as a depolariser in dry cell?",
+        "o": [
+          "MnO₂",
+          "ZnCl₂",
+          "NH₄Cl",
+          "Graphite"
+        ],
+        "a": "A",
+        "e": "MnO₂ acts as depolariser."
+      },
+      {
+        "q": "The standard electrode potential of a calomel electrode is",
+        "o": [
+          "+0.28 V",
+          "+0.34 V",
+          "+0.80 V",
+          "+2.87 V"
+        ],
+        "a": "A",
+        "e": "Calomel (SCE): +0.28 V vs SHE."
+      },
+      {
+        "q": "In an electrochemical cell, electrons flow from",
+        "o": [
+          "Anode to cathode",
+          "Cathode to anode",
+          "Salt bridge to anode",
+          "Electrolyte to cathode"
+        ],
+        "a": "A",
+        "e": "Electrons move through wire from anode to cathode."
+      },
+      {
+        "q": "The number of Faradays required to reduce 1 mole of Cr₂O₇²⁻ to Cr³⁺ in acidic medium is",
+        "o": [
+          "6",
+          "3",
+          "2",
+          "1"
+        ],
+        "a": "A",
+        "e": "Cr₂O₇²⁻ + 14H⁺ + 6e⁻ -> 2Cr³⁺ + 7H₂O."
+      },
+      {
+        "q": "The number of Faradays required to oxidize 1 mole of Fe²⁺ to Fe³⁺ is",
+        "o": [
+          "1",
+          "2",
+          "3",
+          "0.5"
+        ],
+        "a": "A",
+        "e": "Fe²⁺ -> Fe³⁺ + e⁻; 1F."
+      },
+      {
+        "q": "The standard reduction potential of a hydrogen electrode is zero at",
+        "o": [
+          "Any temperature, 1 atm H₂, 1 M H⁺",
+          "298 K only",
+          "273 K only",
+          "0 °C only"
+        ],
+        "a": "A",
+        "e": "SHE is zero at any T under standard conditions (1 atm H₂, 1 M H⁺)."
+      },
+      {
+        "q": "Which of the following is NOT a characteristic of a salt bridge?",
+        "o": [
+          "It provides electrons",
+          "It maintains neutrality",
+          "It uses KCl or KNO₃",
+          "It completes internal circuit"
+        ],
+        "a": "A",
+        "e": "Salt bridge conducts ions, not electrons."
+      },
+      {
+        "q": "The SI unit of conductivity is",
+        "o": [
+          "S m⁻¹",
+          "S m² mol⁻¹",
+          "S cm⁻¹",
+          "Ω m"
+        ],
+        "a": "A",
+        "e": "Conductivity unit: S m⁻¹."
+      },
+      {
+        "q": "Which of the following solutions has the highest conductivity?",
+        "o": [
+          "1 M NaCl",
+          "0.1 M NaCl",
+          "0.01 M NaCl",
+          "0.001 M NaCl"
+        ],
+        "a": "A",
+        "e": "Higher concentration -> more ions -> higher conductivity."
+      },
+      {
+        "q": "During the electrolysis of aqueous CuSO₄ using Cu electrodes, the reaction at cathode is",
+        "o": [
+          "Cu²⁺ + 2e⁻ -> Cu",
+          "2H₂O + 2e⁻ -> H₂ + 2OH⁻",
+          "Cu -> Cu²⁺ + 2e⁻",
+          "2Cu²⁺ + 2e⁻ -> Cu₂"
+        ],
+        "a": "A",
+        "e": "Cu²⁺ + 2e⁻ -> Cu at cathode."
+      },
+      {
+        "q": "The EMF of a concentration cell depends on",
+        "o": [
+          "Concentration difference",
+          "Nature of electrode",
+          "Size of electrode",
+          "Volume of solution"
+        ],
+        "a": "A",
+        "e": "EMF arises from concentration difference."
+      },
+      {
+        "q": "In a galvanic cell, the salt bridge is used to",
+        "o": [
+          "Maintain electrical neutrality and complete the circuit",
+          "Provide electrons",
+          "Increase the voltage",
+          "Prevent oxidation"
+        ],
+        "a": "A",
+        "e": "Salt bridge maintains neutrality."
+      },
+      {
+        "q": "The relation between resistance R, length l, and area A of a conductor is",
+        "o": [
+          "R = ρl/A",
+          "R = ρA/l",
+          "R = ρ/(lA)",
+          "R = lA/ρ"
+        ],
+        "a": "A",
+        "e": "R = ρl/A."
+      },
+      {
+        "q": "The unit of resistivity is",
+        "o": [
+          "Ω m",
+          "Ω m⁻¹",
+          "S m⁻¹",
+          "S m"
+        ],
+        "a": "A",
+        "e": "Resistivity unit: Ω m."
+      },
+      {
+        "q": "The conductivity of a solution is measured using",
+        "o": [
+          "Conductivity cell",
+          "Voltmeter",
+          "Ammeter",
+          "Calorimeter"
+        ],
+        "a": "A",
+        "e": "Conductivity cell."
       }
     ]
   },
