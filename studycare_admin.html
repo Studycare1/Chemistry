@@ -408,9 +408,25 @@
   .reaction-pill { display:inline-block; background:#fff; border:1px solid #e0e7ff; border-radius:999px; padding:2px 8px; font-size:13px; margin-top:4px; box-shadow:0 2px 4px rgba(0,0,0,.08); }
   .edited-tag { font-size:10px; opacity:.7; font-style:italic; }
 
+
+  @keyframes shakeLock { 0%,100%{transform:translateX(0)} 20%{transform:translateX(-8px)} 40%{transform:translateX(8px)} 60%{transform:translateX(-6px)} 80%{transform:translateX(6px)} }
 </style>
 </head>
 <body>
+
+  <!-- ADMIN PASSWORD LOCK -->
+  <div id="admin-lock-screen" style="position:fixed;inset:0;z-index:999999;background:linear-gradient(145deg,#0f172a,#1e1b4b 50%,#311042);display:flex;align-items:center;justify-content:center;padding:20px;">
+    <div style="width:100%;max-width:380px;background:linear-gradient(145deg,#ffffff,#eef5ff);border:2px solid #c7d8ff;border-radius:28px;padding:28px 24px;box-shadow:inset 0 2px 0 #fff, 0 4px 0 #aec4ff, 0 28px 70px rgba(0,0,0,.55);text-align:center;">
+      <div style="width:72px;height:72px;margin:0 auto 14px;border-radius:22px;display:flex;align-items:center;justify-content:center;font-size:34px;background:linear-gradient(180deg,#6cb2ff,#2563eb 50%,#1d4ed8);box-shadow:inset 0 2px 0 rgba(255,255,255,.55),0 4px 0 #1e3a8a,0 12px 24px rgba(37,99,235,.4);">🔒</div>
+      <h2 style="font-weight:900;font-size:22px;color:#0f172a;margin:0 0 6px 0;">Admin Login</h2>
+      <div style="font-size:12px;font-weight:700;color:#64748b;margin-bottom:18px;">Studycare Admin Panel — Enter Password</div>
+      <input id="admin-lock-pass" type="password" placeholder="••••••••" autocomplete="off" style="width:100%;padding:14px 16px;border-radius:14px;border:2px solid #c7d8ff;background:#fff;font-size:18px;font-weight:800;text-align:center;letter-spacing:4px;outline:none;margin-bottom:10px;box-sizing:border-box;">
+      <div id="admin-lock-err" style="min-height:20px;font-size:12px;font-weight:800;color:#b91c1c;margin-bottom:10px;opacity:0;transition:opacity .2s;">❌ Galat password — dobara try karo</div>
+      <button id="admin-lock-btn" style="width:100%;padding:14px;border-radius:14px;border:none;background:linear-gradient(180deg,#34d399,#059669 55%,#047857);color:#fff;font-weight:900;font-size:15px;cursor:pointer;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 3px 0 #064e3b,0 10px 20px rgba(16,185,129,.4);">🔓 Unlock Admin</button>
+      <div style="font-size:10px;font-weight:700;color:#94a3b8;margin-top:14px;">Password sirf admin ko pata hai</div>
+    </div>
+  </div>
+
 
 <!-- Pull to Refresh Indicator -->
 <div id="ptr-indicator" style="position:fixed;top:0;left:0;right:0;height:0;background:linear-gradient(180deg,#e0e7ff,transparent);display:flex;align-items:center;justify-content:center;overflow:hidden;transition:height 0.3s cubic-bezier(0.4,0,0.2,1);z-index:99999;pointer-events:none">
@@ -1413,6 +1429,47 @@ function stopGlobalMockTest() {
   const style = document.createElement('style');
   style.textContent = '@keyframes ptrSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }';
   document.head.appendChild(style);
+})();
+
+// ══════════════════════════════════════════════════════════
+// ADMIN PASSWORD LOCK
+// ══════════════════════════════════════════════════════════
+(function() {
+  var PASS_KEY = 'studycare_admin_unlocked';
+  var PASSWORD = '@1234@';
+
+  function unlock() {
+    try { sessionStorage.setItem(PASS_KEY, '1'); } catch(_) {}
+    var s = document.getElementById('admin-lock-screen');
+    if (s) { s.style.opacity = '0'; s.style.transition = 'opacity .3s ease'; setTimeout(function(){ s.remove(); }, 300); }
+  }
+  function isUnlocked() {
+    try { return sessionStorage.getItem(PASS_KEY) === '1'; } catch(_) { return false; }
+  }
+  function checkPass() {
+    var inp = document.getElementById('admin-lock-pass');
+    var err = document.getElementById('admin-lock-err');
+    var val = (inp && inp.value) ? inp.value.trim() : '';
+    if (val === PASSWORD) { unlock(); }
+    else {
+      if (err) err.style.opacity = '1';
+      if (inp) { inp.value = ''; inp.focus(); }
+      var card = document.querySelector('#admin-lock-screen > div');
+      if (card) {
+        card.style.animation = 'shakeLock .35s ease';
+        setTimeout(function(){ card.style.animation = ''; }, 400);
+      }
+    }
+  }
+  window.addEventListener('load', function() {
+    setTimeout(function() {
+      if (isUnlocked()) { var s = document.getElementById('admin-lock-screen'); if (s) s.remove(); return; }
+      var btn = document.getElementById('admin-lock-btn');
+      var inp = document.getElementById('admin-lock-pass');
+      if (btn) btn.onclick = checkPass;
+      if (inp) { inp.focus(); inp.addEventListener('keydown', function(e){ if (e.key === 'Enter') checkPass(); }); }
+    }, 100);
+  });
 })();
 </script>
 
