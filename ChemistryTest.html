@@ -6518,7 +6518,7 @@ if (document.readyState === 'loading') {
 
 // DEBUG: visible error display
 window._showDebug = function(msg) {
-  try { if (localStorage.getItem('studycare_chem_debug') !== '1') return; } catch(_) { return; }
+  try { return; } catch(_) { return; }
   let d = document.getElementById('debug-box');
   if (!d) {
     d = document.createElement('div');
@@ -6549,7 +6549,7 @@ window.startDailyQuiz = function() {
 // ══════════════════════════════════════════════════════════
 (function() {
   function showError(msg) {
-    try { if (localStorage.getItem('studycare_chem_debug') !== '1') return; } catch(_) { return; }
+    try { return; } catch(_) { return; }
     let d = document.getElementById('auto-fix-error');
     if (!d) {
       d = document.createElement('div');
@@ -6670,7 +6670,7 @@ window.startDailyQuiz = function() {
 window.addEventListener('load', function() {
   setTimeout(function() {
     try {
-      if (localStorage.getItem('studycare_chem_debug') !== '1') return;
+      return;
       const info = {
         'AI function': typeof openAICoach,
         'Daily function': typeof startDailyQuiz,
