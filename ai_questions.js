@@ -5218,31 +5218,120 @@ const aiData = {
     ]
   },
   "ch6": {
+    "title": "Ch 6 – General Principles and Processes of Isolation of Elements",
     "questions": [
       {
-        "q": "[Placeholder] General Principles and Processes of Isolation of Elements — AI Q1: Real question yahan aayega (photo se replace karna)",
+        "q": "The process of extracting a metal from its ore is called",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
+          "Metallurgy",
+          "Mineralogy",
+          "Petrology",
+          "Geology"
         ],
         "a": "A",
-        "e": "Placeholder explanation for General Principles and Processes of Isolation of Elements — AI Q1."
+        "e": "Metallurgy is the process of extracting metals from ores."
       },
       {
-        "q": "[Placeholder] General Principles and Processes of Isolation of Elements — AI Q2: Real question yahan aayega (photo se replace karna)",
+        "q": "The impurities present in an ore are called",
         "o": [
-          "Option A (placeholder)",
-          "Option B (placeholder)",
-          "Option C (placeholder)",
-          "Option D (placeholder)"
+          "Gangue",
+          "Flux",
+          "Slag",
+          "Mineral"
         ],
-        "a": "B",
-        "e": "Placeholder explanation for General Principles and Processes of Isolation of Elements — AI Q2."
+        "a": "A",
+        "e": "Gangue = unwanted impurities (sand, clay, etc.) in ore."
       },
       {
-        "q": "Which of the following is concentrated by froth floatation process?",
+        "q": "The substance added to an ore to remove gangue is called",
+        "o": [
+          "Flux",
+          "Slag",
+          "Gangue",
+          "Catalyst"
+        ],
+        "a": "A",
+        "e": "Flux combines with gangue to form slag."
+      },
+      {
+        "q": "The product formed by the combination of flux and gangue is called",
+        "o": [
+          "Slag",
+          "Flux",
+          "Gangue",
+          "Matte"
+        ],
+        "a": "A",
+        "e": "Slag is a fusible waste product."
+      },
+      {
+        "q": "Which of the following is a sulphide ore?",
+        "o": [
+          "Galena (PbS)",
+          "Haematite",
+          "Bauxite",
+          "Calamine"
+        ],
+        "a": "A",
+        "e": "Galena is PbS, a sulphide ore."
+      },
+      {
+        "q": "Which of the following is an oxide ore?",
+        "o": [
+          "Haematite (Fe₂O₃)",
+          "Galena",
+          "Calamine",
+          "Copper pyrite"
+        ],
+        "a": "A",
+        "e": "Haematite is Fe₂O₃, an oxide ore."
+      },
+      {
+        "q": "Which of the following is a carbonate ore?",
+        "o": [
+          "Calamine (ZnCO₃)",
+          "Galena",
+          "Bauxite",
+          "Haematite"
+        ],
+        "a": "A",
+        "e": "Calamine is ZnCO₃, a carbonate ore."
+      },
+      {
+        "q": "Which of the following is a sulphate ore?",
+        "o": [
+          "Anglesite (PbSO₄)",
+          "Galena",
+          "Bauxite",
+          "Haematite"
+        ],
+        "a": "A",
+        "e": "Anglesite is PbSO₄, a sulphate ore."
+      },
+      {
+        "q": "Which of the following is a halide ore?",
+        "o": [
+          "Carnallite",
+          "Bauxite",
+          "Galena",
+          "Calamine"
+        ],
+        "a": "A",
+        "e": "Carnallite is a halide ore."
+      },
+      {
+        "q": "The process of removing gangue from the ore is called",
+        "o": [
+          "Concentration",
+          "Roasting",
+          "Calcination",
+          "Smelting"
+        ],
+        "a": "A",
+        "e": "Concentration (ore dressing) removes gangue."
+      },
+      {
+        "q": "Froth floatation process is used for the concentration of",
         "o": [
           "Sulphide ores",
           "Oxide ores",
@@ -5253,6 +5342,72 @@ const aiData = {
         "e": "Froth floatation is used for sulphide ores."
       },
       {
+        "q": "The collectors used in froth floatation are",
+        "o": [
+          "Pine oil",
+          "Water",
+          "SiO₂",
+          "CaCO₃"
+        ],
+        "a": "A",
+        "e": "Pine oil is a collector."
+      },
+      {
+        "q": "The froth stabilizers used in froth floatation are",
+        "o": [
+          "Aniline",
+          "Water",
+          "SiO₂",
+          "CaCO₃"
+        ],
+        "a": "A",
+        "e": "Aniline is a froth stabilizer."
+      },
+      {
+        "q": "The depressant used in froth floatation to separate ZnS from PbS is",
+        "o": [
+          "NaCN",
+          "Pine oil",
+          "Aniline",
+          "Water"
+        ],
+        "a": "A",
+        "e": "NaCN depresses ZnS flotation."
+      },
+      {
+        "q": "Gravity separation (hydraulic washing) is used for",
+        "o": [
+          "Oxide ores",
+          "Sulphide ores",
+          "Carbonate ores",
+          "All ores"
+        ],
+        "a": "A",
+        "e": "Gravity separation is used for oxide ores (density difference)."
+      },
+      {
+        "q": "Magnetic separation is used for",
+        "o": [
+          "Magnetic ores (e.g., magnetite)",
+          "Sulphide ores",
+          "Carbonate ores",
+          "All ores"
+        ],
+        "a": "A",
+        "e": "Magnetic separation is used for magnetic ores."
+      },
+      {
+        "q": "Leaching is used for the concentration of",
+        "o": [
+          "Bauxite",
+          "Galena",
+          "Haematite",
+          "Calamine"
+        ],
+        "a": "A",
+        "e": "Leaching (Bayer process) is used for bauxite."
+      },
+      {
         "q": "The process of heating an ore in the absence of air is called",
         "o": [
           "Calcination",
@@ -5261,18 +5416,106 @@ const aiData = {
           "Leaching"
         ],
         "a": "A",
-        "e": "Calcination is heating in absence of air."
+        "e": "Calcination: heating in absence of air."
       },
       {
-        "q": "Which of the following is used as a reducing agent in the extraction of iron?",
+        "q": "The process of heating an ore in excess of air is called",
+        "o": [
+          "Roasting",
+          "Calcination",
+          "Smelting",
+          "Leaching"
+        ],
+        "a": "A",
+        "e": "Roasting: heating in excess air."
+      },
+      {
+        "q": "Calcination is used for",
+        "o": [
+          "Carbonate ores",
+          "Sulphide ores",
+          "Halide ores",
+          "All ores"
+        ],
+        "a": "A",
+        "e": "Calcination is used for carbonate ores."
+      },
+      {
+        "q": "Roasting is used for",
+        "o": [
+          "Sulphide ores",
+          "Carbonate ores",
+          "Halide ores",
+          "All ores"
+        ],
+        "a": "A",
+        "e": "Roasting is used for sulphide ores."
+      },
+      {
+        "q": "The process of reducing a metal oxide with carbon is called",
+        "o": [
+          "Smelting",
+          "Roasting",
+          "Calcination",
+          "Leaching"
+        ],
+        "a": "A",
+        "e": "Smelting: reduction with carbon."
+      },
+      {
+        "q": "The reducing agent used in the extraction of iron is",
         "o": [
           "CO",
-          "H2",
+          "H₂",
           "Al",
           "Na"
         ],
         "a": "A",
-        "e": "CO reduces iron oxides in blast furnace."
+        "e": "CO is the reducing agent in the blast furnace."
+      },
+      {
+        "q": "The flux used in the extraction of iron is",
+        "o": [
+          "Limestone (CaCO₃)",
+          "Silica (SiO₂)",
+          "Cryolite",
+          "NaCl"
+        ],
+        "a": "A",
+        "e": "Limestone is used as flux in iron extraction."
+      },
+      {
+        "q": "The slag formed in the extraction of iron is",
+        "o": [
+          "CaSiO₃",
+          "FeSiO₃",
+          "CaO",
+          "SiO₂"
+        ],
+        "a": "A",
+        "e": "CaCO₃ + SiO₂ -> CaSiO₃ (slag)."
+      },
+      {
+        "q": "The flux used in the extraction of copper is",
+        "o": [
+          "Silica (SiO₂)",
+          "Limestone",
+          "Cryolite",
+          "NaCl"
+        ],
+        "a": "A",
+        "e": "Silica is used as flux in copper extraction."
+      },
+      {
+        "q": "The slag formed in the extraction of copper is",
+        "o": [
+          "FeSiO₃",
+          "CaSiO₃",
+          "CaO",
+          "SiO₂"
+        ],
+        "a": "A",
+        "e": "FeO + SiO₂ -> FeSiO₃ (slag)."
       },
       {
         "q": "The extraction of aluminium from alumina uses",
@@ -5283,98 +5526,120 @@ const aiData = {
           "Goldschmidt process"
         ],
         "a": "A",
-        "e": "Hall-Heroult electrolysis of alumina in cryolite."
+        "e": "Hall-Heroult process uses electrolysis of alumina in cryolite."
       },
       {
-        "q": "Which of the following is an ore of aluminium?",
+        "q": "The role of cryolite in the electrolytic reduction of alumina is to",
         "o": [
-          "Bauxite",
-          "Haematite",
-          "Magnetite",
-          "Galena"
+          "Lower the melting point",
+          "Increase conductivity only",
+          "Act as reducing agent",
+          "Act as flux only"
         ],
         "a": "A",
-        "e": "Bauxite is an ore of aluminium."
+        "e": "Cryolite lowers mp and increases conductivity."
       },
       {
-        "q": "The process of removing impurities from a metal by electrolysis is called",
+        "q": "The anode used in the electrolysis of alumina is",
         "o": [
-          "Electrorefining",
-          "Electroplating",
-          "Electrowinning",
-          "Electrolysis"
+          "Carbon",
+          "Platinum",
+          "Copper",
+          "Iron"
         ],
         "a": "A",
-        "e": "Electrorefining purifies metals."
+        "e": "Carbon (graphite) anodes are used."
+      },
+      {
+        "q": "Which of the following metals is refined by the Mond process?",
+        "o": [
+          "Nickel",
+          "Zirconium",
+          "Silicon",
+          "Copper"
+        ],
+        "a": "A",
+        "e": "Mond process is used for nickel."
+      },
+      {
+        "q": "In the Mond process, nickel forms a volatile compound with",
+        "o": [
+          "CO",
+          "H₂",
+          "Cl₂",
+          "O₂"
+        ],
+        "a": "A",
+        "e": "Ni + 4CO -> Ni(CO)₄ (volatile)."
+      },
+      {
+        "q": "Which of the following metals is refined by the van Arkel method?",
+        "o": [
+          "Zirconium",
+          "Copper",
+          "Aluminium",
+          "Iron"
+        ],
+        "a": "A",
+        "e": "Van Arkel method refines Zr/Ti."
+      },
+      {
+        "q": "Which of the following metals is refined by zone refining?",
+        "o": [
+          "Silicon",
+          "Copper",
+          "Aluminium",
+          "Iron"
+        ],
+        "a": "A",
+        "e": "Zone refining is used for Si, Ge, etc."
       },
       {
         "q": "Zone refining is based on the principle of",
         "o": [
-          "Difference in melting points of metal and impurities",
+          "Difference in melting points",
           "Difference in boiling points",
           "Difference in densities",
           "Difference in solubilities"
         ],
         "a": "A",
-        "e": "Impurities have lower melting point and move to one end."
+        "e": "Impurities have lower mp and move to one end."
       },
       {
-        "q": "Which of the following is used in the Mond process for purification of nickel?",
+        "q": "Which of the following metals is refined by electrolytic refining?",
         "o": [
-          "CO",
-          "H2",
-          "Cl2",
-          "O2"
+          "Copper",
+          "Silicon",
+          "Zirconium",
+          "Nickel (Mond)"
         ],
         "a": "A",
-        "e": "Nickel forms volatile Ni(CO)4 with CO."
+        "e": "Electrolytic refining is used for Cu, Zn, etc."
       },
       {
-        "q": "The process of leaching of gold with dilute NaCN in presence of air gives",
+        "q": "Electrolytic refining of copper uses",
         "o": [
-          "Au(CN)2−",
-          "Au(CN)4−",
-          "Au(CN)3−",
-          "Au(CN)6−"
+          "Cu as anode and pure Cu as cathode",
+          "Cu as cathode and pure Cu as anode",
+          "Pt as anode and Cu as cathode",
+          "Graphite as anode and Cu as cathode"
         ],
         "a": "A",
-        "e": "Gold forms [Au(CN)2]− complex."
+        "e": "Impure Cu is anode, pure Cu is cathode."
       },
       {
-        "q": "Which of the following is a carbonate ore?",
+        "q": "In electrolytic refining of copper, the electrolyte used is",
         "o": [
-          "Calamine",
-          "Galena",
-          "Bauxite",
-          "Haematite"
+          "Acidified CuSO₄ solution",
+          "NaCl solution",
+          "H₂SO₄",
+          "NaOH"
         ],
         "a": "A",
-        "e": "Calamine (ZnCO3) is a carbonate ore."
+        "e": "Acidified CuSO₄ is used."
       },
       {
-        "q": "The slag formed in the extraction of iron is",
-        "o": [
-          "CaSiO3",
-          "FeSiO3",
-          "CaO",
-          "SiO2"
-        ],
-        "a": "A",
-        "e": "CaCO3 + SiO2 -> CaSiO3 (slag)."
-      },
-      {
-        "q": "Which of the following is used as a flux in the extraction of copper?",
-        "o": [
-          "SiO2",
-          "CaCO3",
-          "Na2CO3",
-          "MgO"
-        ],
-        "a": "A",
-        "e": "Silica is used as flux to remove iron oxide as slag."
-      },
-      {
-        "q": "The process of converting sulphide ore to oxide by heating in air is",
+        "q": "The process of converting sulphide ore to oxide by heating in air is called",
         "o": [
           "Roasting",
           "Calcination",
@@ -5382,29 +5647,623 @@ const aiData = {
           "Leaching"
         ],
         "a": "A",
-        "e": "Roasting heats in excess air."
+        "e": "Roasting."
       },
       {
-        "q": "Which of the following metals is refined by van Arkel method?",
+        "q": "The process of converting carbonate ore to oxide by heating in absence of air is called",
         "o": [
-          "Zr",
-          "Cu",
-          "Al",
-          "Fe"
+          "Calcination",
+          "Roasting",
+          "Smelting",
+          "Leaching"
         ],
         "a": "A",
-        "e": "Van Arkel method refines Zr/Ti via volatile iodides."
+        "e": "Calcination."
       },
       {
-        "q": "The role of cryolite in the electrolytic reduction of alumina is to",
+        "q": "In the extraction of zinc, the ore is first concentrated by",
         "o": [
-          "Lower the melting point of alumina",
-          "Increase conductivity only",
-          "Act as reducing agent",
-          "Act as flux only"
+          "Froth floatation",
+          "Magnetic separation",
+          "Gravity separation",
+          "Leaching"
         ],
         "a": "A",
-        "e": "Cryolite lowers mp and increases conductivity."
+        "e": "Zinc blende (ZnS) is concentrated by froth floatation."
+      },
+      {
+        "q": "The roasting of zinc blende gives",
+        "o": [
+          "ZnO + SO₂",
+          "Zn + SO₂",
+          "ZnSO₄",
+          "ZnCO₃"
+        ],
+        "a": "A",
+        "e": "2ZnS + 3O₂ -> 2ZnO + 2SO₂."
+      },
+      {
+        "q": "The reducing agent used in the extraction of zinc from ZnO is",
+        "o": [
+          "Carbon (coke)",
+          "CO",
+          "H₂",
+          "Al"
+        ],
+        "a": "A",
+        "e": "ZnO + C -> Zn + CO."
+      },
+      {
+        "q": "In the extraction of zinc, the metal is refined by",
+        "o": [
+          "Electrolytic refining",
+          "Mond process",
+          "Van Arkel method",
+          "Zone refining"
+        ],
+        "a": "A",
+        "e": "Zinc is refined by electrolytic refining."
+      },
+      {
+        "q": "The electrolyte used in electrolytic refining of zinc is",
+        "o": [
+          "ZnSO₄ solution",
+          "NaCl solution",
+          "H₂SO₄",
+          "NaOH"
+        ],
+        "a": "A",
+        "e": "ZnSO₄ solution is used."
+      },
+      {
+        "q": "The process of leaching of gold with dilute NaCN in presence of air gives",
+        "o": [
+          "Au(CN)₂⁻",
+          "Au(CN)₄⁻",
+          "Au(CN)₃⁻",
+          "Au(CN)₆⁻"
+        ],
+        "a": "A",
+        "e": "4Au + 8CN⁻ + 2H₂O + O₂ -> 4[Au(CN)₂]⁻ + 4OH⁻."
+      },
+      {
+        "q": "The process of extracting gold from its leached solution uses",
+        "o": [
+          "Zn dust",
+          "Cu dust",
+          "Fe dust",
+          "Al dust"
+        ],
+        "a": "A",
+        "e": "2[Au(CN)₂]⁻ + Zn -> 2Au + [Zn(CN)₄]²⁻."
+      },
+      {
+        "q": "The process of leaching of silver with NaCN gives",
+        "o": [
+          "Ag(CN)₂⁻",
+          "Ag(CN)₄⁻",
+          "Ag(CN)₃⁻",
+          "Ag(CN)₆⁻"
+        ],
+        "a": "A",
+        "e": "Silver forms [Ag(CN)₂]⁻."
+      },
+      {
+        "q": "The process of extracting silver from its leached solution uses",
+        "o": [
+          "Zn dust",
+          "Cu dust",
+          "Fe dust",
+          "Al dust"
+        ],
+        "a": "A",
+        "e": "2[Ag(CN)₂]⁻ + Zn -> 2Ag + [Zn(CN)₄]²⁻."
+      },
+      {
+        "q": "Which of the following is an ore of mercury?",
+        "o": [
+          "Cinnabar (HgS)",
+          "Galena",
+          "Bauxite",
+          "Haematite"
+        ],
+        "a": "A",
+        "e": "Cinnabar is HgS."
+      },
+      {
+        "q": "Which of the following is an ore of silver?",
+        "o": [
+          "Argentite (Ag₂S)",
+          "Galena",
+          "Bauxite",
+          "Haematite"
+        ],
+        "a": "A",
+        "e": "Argentite is Ag₂S."
+      },
+      {
+        "q": "Which of the following is an ore of lead?",
+        "o": [
+          "Galena (PbS)",
+          "Bauxite",
+          "Haematite",
+          "Cinnabar"
+        ],
+        "a": "A",
+        "e": "Galena is PbS."
+      },
+      {
+        "q": "Which of the following is an ore of iron?",
+        "o": [
+          "Haematite (Fe₂O₃)",
+          "Bauxite",
+          "Galena",
+          "Cinnabar"
+        ],
+        "a": "A",
+        "e": "Haematite is Fe₂O₃."
+      },
+      {
+        "q": "Which of the following is an ore of copper?",
+        "o": [
+          "Copper pyrite (CuFeS₂)",
+          "Bauxite",
+          "Galena",
+          "Cinnabar"
+        ],
+        "a": "A",
+        "e": "Copper pyrite is CuFeS₂."
+      },
+      {
+        "q": "Which of the following is an ore of tin?",
+        "o": [
+          "Cassiterite (SnO₂)",
+          "Bauxite",
+          "Galena",
+          "Cinnabar"
+        ],
+        "a": "A",
+        "e": "Cassiterite is SnO₂."
+      },
+      {
+        "q": "Which of the following is an ore of titanium?",
+        "o": [
+          "Ilmenite (FeTiO₃)",
+          "Bauxite",
+          "Galena",
+          "Cinnabar"
+        ],
+        "a": "A",
+        "e": "Ilmenite is FeTiO₃."
+      },
+      {
+        "q": "Which of the following is an ore of chromium?",
+        "o": [
+          "Chromite (FeCr₂O₄)",
+          "Bauxite",
+          "Galena",
+          "Cinnabar"
+        ],
+        "a": "A",
+        "e": "Chromite is FeCr₂O₄."
+      },
+      {
+        "q": "Which of the following is an ore of manganese?",
+        "o": [
+          "Pyrolusite (MnO₂)",
+          "Bauxite",
+          "Galena",
+          "Cinnabar"
+        ],
+        "a": "A",
+        "e": "Pyrolusite is MnO₂."
+      },
+      {
+        "q": "Which of the following is an ore of nickel?",
+        "o": [
+          "Pentlandite",
+          "Bauxite",
+          "Galena",
+          "Cinnabar"
+        ],
+        "a": "A",
+        "e": "Pentlandite is a nickel ore."
+      },
+      {
+        "q": "Which of the following is an ore of gold?",
+        "o": [
+          "Calaverite (AuTe₂)",
+          "Bauxite",
+          "Galena",
+          "Cinnabar"
+        ],
+        "a": "A",
+        "e": "Calaverite is AuTe₂."
+      },
+      {
+        "q": "The process of converting a metal oxide to metal by reduction with aluminium is called",
+        "o": [
+          "Goldschmidt thermite process",
+          "Hall-Heroult process",
+          "Bayer process",
+          "Mond process"
+        ],
+        "a": "A",
+        "e": "Goldschmidt thermite process uses Al as reducing agent."
+      },
+      {
+        "q": "The thermite reaction is used for",
+        "o": [
+          "Welding of railway tracks",
+          "Extraction of aluminium",
+          "Extraction of iron",
+          "Extraction of copper"
+        ],
+        "a": "A",
+        "e": "Thermite reaction (Fe₂O₃ + Al) is used in welding."
+      },
+      {
+        "q": "The process of extracting aluminium from bauxite involves",
+        "o": [
+          "Bayer process followed by Hall-Heroult",
+          "Mond process",
+          "Van Arkel method",
+          "Zone refining"
+        ],
+        "a": "A",
+        "e": "Bayer process concentrates bauxite; Hall-Heroult extracts Al."
+      },
+      {
+        "q": "The Bayer process involves",
+        "o": [
+          "Treatment of bauxite with NaOH",
+          "Treatment of bauxite with HCl",
+          "Treatment of bauxite with H₂SO₄",
+          "Treatment of bauxite with Na₂CO₃"
+        ],
+        "a": "A",
+        "e": "Bauxite + NaOH -> sodium aluminate."
+      },
+      {
+        "q": "The Hall-Heroult process uses",
+        "o": [
+          "Electrolysis of alumina in cryolite",
+          "Electrolysis of alumina in water",
+          "Electrolysis of bauxite in water",
+          "Electrolysis of alumina in H₂SO₄"
+        ],
+        "a": "A",
+        "e": "Alumina dissolved in molten cryolite is electrolysed."
+      },
+      {
+        "q": "The cathode used in the Hall-Heroult process is",
+        "o": [
+          "Carbon lining of the cell",
+          "Carbon rods",
+          "Iron rods",
+          "Copper rods"
+        ],
+        "a": "A",
+        "e": "Carbon lining of the cell acts as cathode."
+      },
+      {
+        "q": "The anode used in the Hall-Heroult process is",
+        "o": [
+          "Carbon rods",
+          "Carbon lining",
+          "Iron rods",
+          "Copper rods"
+        ],
+        "a": "A",
+        "e": "Carbon rods are the anodes (they burn away and are replaced)."
+      },
+      {
+        "q": "The process of refining metals by converting them into volatile compounds and decomposing them is called",
+        "o": [
+          "Vapour phase refining",
+          "Zone refining",
+          "Electrolytic refining",
+          "Liquation"
+        ],
+        "a": "A",
+        "e": "Vapour phase refining (Mond, van Arkel)."
+      },
+      {
+        "q": "The process of refining a metal by melting it and allowing it to flow along an inclined surface is called",
+        "o": [
+          "Liquation",
+          "Zone refining",
+          "Electrolytic refining",
+          "Vapour phase refining"
+        ],
+        "a": "A",
+        "e": "Liquation is used for low-melting metals like Sn, Pb."
+      },
+      {
+        "q": "The process of refining a metal by oxidizing impurities is called",
+        "o": [
+          "Poling",
+          "Cupellation",
+          "Liquation",
+          "Zone refining"
+        ],
+        "a": "A",
+        "e": "Poling (for Cu) removes impurities by oxidation."
+      },
+      {
+        "q": "The process of refining silver by cupellation involves",
+        "o": [
+          "Heating with lead",
+          "Heating with carbon",
+          "Heating with zinc",
+          "Heating with copper"
+        ],
+        "a": "A",
+        "e": "Cupellation: silver-lead alloy heated, Pb oxidized and absorbed by cupel."
+      },
+      {
+        "q": "The refining of copper by poling involves",
+        "o": [
+          "Removal of Cu₂O by green wood",
+          "Removal of Cu₂S by wood",
+          "Removal of Cu by electrolysis",
+          "Removal of Cu by distillation"
+        ],
+        "a": "A",
+        "e": "Poling removes Cu₂O from copper."
+      },
+      {
+        "q": "The extraction of iron in a blast furnace involves",
+        "o": [
+          "Reduction of Fe₂O₃ by CO",
+          "Reduction of FeS by CO",
+          "Reduction of FeCO₃ by CO",
+          "Reduction of Fe₂O₃ by H₂"
+        ],
+        "a": "A",
+        "e": "Fe₂O₃ reduced by CO in blast furnace."
+      },
+      {
+        "q": "The blast furnace uses",
+        "o": [
+          "Limestone, coke and iron ore",
+          "Limestone, coal and iron ore",
+          "Limestone, coke and copper ore",
+          "Silica, coke and iron ore"
+        ],
+        "a": "A",
+        "e": "Blast furnace: iron ore + limestone + coke."
+      },
+      {
+        "q": "The slag formed in the blast furnace is",
+        "o": [
+          "CaSiO₃",
+          "FeSiO₃",
+          "CaO",
+          "SiO₂"
+        ],
+        "a": "A",
+        "e": "CaSiO₃ (calcium silicate) slag."
+      },
+      {
+        "q": "The product obtained from the blast furnace is called",
+        "o": [
+          "Pig iron",
+          "Wrought iron",
+          "Steel",
+          "Cast iron"
+        ],
+        "a": "A",
+        "e": "Pig iron is obtained from blast furnace."
+      },
+      {
+        "q": "Pig iron contains about",
+        "o": [
+          "4% carbon",
+          "0.1% carbon",
+          "2% carbon",
+          "6% carbon"
+        ],
+        "a": "A",
+        "e": "Pig iron has ~4% carbon."
+      },
+      {
+        "q": "Wrought iron contains about",
+        "o": [
+          "0.1% carbon",
+          "4% carbon",
+          "2% carbon",
+          "6% carbon"
+        ],
+        "a": "A",
+        "e": "Wrought iron has very low carbon (~0.1%)."
+      },
+      {
+        "q": "Steel contains carbon in the range",
+        "o": [
+          "0.1–1.5%",
+          "2–4%",
+          "4–6%",
+          "0.001%"
+        ],
+        "a": "A",
+        "e": "Steel: 0.1–1.5% carbon."
+      },
+      {
+        "q": "The process of converting pig iron into wrought iron involves",
+        "o": [
+          "Oxidation of impurities by air",
+          "Reduction of impurities by CO",
+          "Electrolysis",
+          "Distillation"
+        ],
+        "a": "A",
+        "e": "Impurities are oxidized by air in a reverberatory furnace."
+      },
+      {
+        "q": "The Bessemer converter is used for",
+        "o": [
+          "Manufacture of steel",
+          "Manufacture of pig iron",
+          "Manufacture of wrought iron",
+          "Manufacture of copper"
+        ],
+        "a": "A",
+        "e": "Bessemer converter is used for steel production."
+      },
+      {
+        "q": "The open-hearth process is used for",
+        "o": [
+          "Manufacture of steel",
+          "Manufacture of pig iron",
+          "Manufacture of wrought iron",
+          "Manufacture of copper"
+        ],
+        "a": "A",
+        "e": "Open-hearth process produces steel."
+      },
+      {
+        "q": "The electric furnace process is used for",
+        "o": [
+          "Manufacture of steel",
+          "Manufacture of pig iron",
+          "Manufacture of wrought iron",
+          "Manufacture of copper"
+        ],
+        "a": "A",
+        "e": "Electric furnace process is used for steel."
+      },
+      {
+        "q": "The process of removing impurities from a metal by converting them into slag is called",
+        "o": [
+          "Slagging",
+          "Poling",
+          "Cupellation",
+          "Zone refining"
+        ],
+        "a": "A",
+        "e": "Slagging removes impurities as slag."
+      },
+      {
+        "q": "The process of extracting a metal by reduction of its oxide with CO is called",
+        "o": [
+          "Smelting",
+          "Roasting",
+          "Calcination",
+          "Leaching"
+        ],
+        "a": "A",
+        "e": "Smelting uses CO as reducing agent."
+      },
+      {
+        "q": "The extraction of iron from its ore uses",
+        "o": [
+          "CO as reducing agent",
+          "H₂ as reducing agent",
+          "Al as reducing agent",
+          "Na as reducing agent"
+        ],
+        "a": "A",
+        "e": "CO is the reducing agent in the blast furnace."
+      },
+      {
+        "q": "The extraction of copper from its ore involves",
+        "o": [
+          "Roasting and smelting",
+          "Calcination and smelting",
+          "Roasting and calcination",
+          "Leaching and smelting"
+        ],
+        "a": "A",
+        "e": "Copper extraction involves roasting and smelting."
+      },
+      {
+        "q": "The extraction of aluminium from its ore involves",
+        "o": [
+          "Bayer and Hall-Heroult processes",
+          "Bayer and Mond processes",
+          "Bayer and van Arkel processes",
+          "Hall-Heroult and Mond processes"
+        ],
+        "a": "A",
+        "e": "Bayer concentration + Hall-Heroult electrolysis."
+      },
+      {
+        "q": "The extraction of zinc from its ore involves",
+        "o": [
+          "Roasting and smelting",
+          "Calcination and smelting",
+          "Roasting and calcination",
+          "Leaching and smelting"
+        ],
+        "a": "A",
+        "e": "Zinc extraction involves roasting and smelting."
+      },
+      {
+        "q": "The extraction of silver from its ore involves",
+        "o": [
+          "Leaching with NaCN",
+          "Roasting",
+          "Calcination",
+          "Smelting"
+        ],
+        "a": "A",
+        "e": "Silver is extracted by NaCN leaching."
+      },
+      {
+        "q": "The extraction of gold from its ore involves",
+        "o": [
+          "Leaching with NaCN",
+          "Roasting",
+          "Calcination",
+          "Smelting"
+        ],
+        "a": "A",
+        "e": "Gold is extracted by NaCN leaching."
+      },
+      {
+        "q": "The process of removing oxygen from a metal oxide is called",
+        "o": [
+          "Reduction",
+          "Oxidation",
+          "Roasting",
+          "Calcination"
+        ],
+        "a": "A",
+        "e": "Reduction removes oxygen."
+      },
+      {
+        "q": "The process of adding oxygen to a metal is called",
+        "o": [
+          "Oxidation",
+          "Reduction",
+          "Roasting",
+          "Calcination"
+        ],
+        "a": "A",
+        "e": "Oxidation adds oxygen."
+      },
+      {
+        "q": "The process of converting a metal sulphide to its oxide by roasting is an example of",
+        "o": [
+          "Oxidation",
+          "Reduction",
+          "Calcination",
+          "Smelting"
+        ],
+        "a": "A",
+        "e": "Sulphide -> oxide involves oxidation."
+      },
+      {
+        "q": "The process of converting a metal carbonate to its oxide by calcination is an example of",
+        "o": [
+          "Decomposition",
+          "Oxidation",
+          "Reduction",
+          "Smelting"
+        ],
+        "a": "A",
+        "e": "Carbonate -> oxide + CO₂ (decomposition)."
       }
     ]
   },
