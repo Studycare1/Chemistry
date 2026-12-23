@@ -1,4 +1,4 @@
-// Chemistry PYQ data — real questions for Ch 1–14 + placeholders for ch15–ch16
+// Chemistry PYQ data — real questions for Ch 1–16 (all chapters)
 const pyqData = {
   "ch1": {
     "title": "Ch 1 – The Solid State",
@@ -6275,85 +6275,214 @@ const pyqData = {
     "title": "Ch 16 – Chemistry in Everyday Life",
     "formulas": [
       {
-        "name": "Drug classes",
-        "formula": "Antiseptic · Antibiotic · Analgesic · Antacid · Antihistamine"
+        "name": "Antacid (Mg milk)",
+        "formula": "Mg(OH)2 + 2HCl -> MgCl2 + 2H2O"
+      },
+      {
+        "name": "Saponification",
+        "formula": "Fat/Oil + 3NaOH -> 3 Soap + Glycerol"
+      },
+      {
+        "name": "Aspirin (acetylsalicylic acid)",
+        "formula": "2-Acetoxybenzoic acid — analgesic + antipyretic"
+      },
+      {
+        "name": "Chloramphenicol",
+        "formula": "Broad-spectrum antibiotic (typhoid)"
       }
     ],
     "sectionA": {
       "questions": [
         {
-          "q": "[Placeholder] Chemistry in Everyday Life — Section A Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "A substance which lowers the body temperature is known as",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "D",
-          "e": "Placeholder explanation for Chemistry in Everyday Life — Section A Q1."
-        },
-        {
-          "q": "[Placeholder] Chemistry in Everyday Life — Section A Q2: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Antipyretic",
+            "Analgesic",
+            "Antibiotic",
+            "none of these"
           ],
           "a": "A",
-          "e": "Placeholder explanation for Chemistry in Everyday Life — Section A Q2."
+          "e": "Antipyretics lower body temperature (e.g. paracetamol)."
+        },
+        {
+          "q": "Over production of acid is stomach can be controlled by—",
+          "o": [
+            "Antacid",
+            "Analgesic",
+            "Antipyretic",
+            "Antibiotic"
+          ],
+          "a": "A",
+          "e": "Antacids neutralise excess stomach acid."
+        },
+        {
+          "q": "Drug used to reduce fever is called—",
+          "o": [
+            "Antipyretic",
+            "Analgesic",
+            "Antibiotic",
+            "None"
+          ],
+          "a": "A",
+          "e": "Antipyretic reduces fever."
+        },
+        {
+          "q": "Dettol is used as—",
+          "o": [
+            "Disinfectant",
+            "Antiseptic",
+            "Antimalarial",
+            "All"
+          ],
+          "a": "B",
+          "e": "Dettol (chloroxylenol + terpineol) is used as an antiseptic."
+        },
+        {
+          "q": "Antibiotic used for the treatment of typhoid is",
+          "o": [
+            "Penicillin",
+            "Chloramphenicol",
+            "Terramycin",
+            "Sulphadiazine"
+          ],
+          "a": "B",
+          "e": "Chloramphenicol is used for typhoid fever."
+        },
+        {
+          "q": "Chloroquine is an",
+          "o": [
+            "analgesic",
+            "antipyretic",
+            "antimalarial",
+            "antibiotic"
+          ],
+          "a": "C",
+          "e": "Chloroquine is an antimalarial drug."
+        },
+        {
+          "q": "Which of the following is not a broad spectrum antibiotic?",
+          "o": [
+            "Tetracycline",
+            "Chloromycetin",
+            "Penicillin",
+            "None of these"
+          ],
+          "a": "C",
+          "e": "Penicillin is a narrow-spectrum antibiotic (mostly Gram +ve)."
+        },
+        {
+          "q": "Which of the following is used as an antacid?",
+          "o": [
+            "Magnesium hydroxide",
+            "Phenacetin",
+            "Penicillin",
+            "Sulphanilamide"
+          ],
+          "a": "A",
+          "e": "Mg(OH)2 neutralises stomach acid (antacid)."
+        },
+        {
+          "q": "Chloramine-T is a/an",
+          "o": [
+            "Antiseptic",
+            "Disinfectant",
+            "Analgesic",
+            "Antipyretic"
+          ],
+          "a": "B",
+          "e": "Chloramine-T is a disinfectant/antiseptic; book key marks disinfectant."
+        },
+        {
+          "q": "Hydrazine is a drug which is used in the treatment of which of the following?",
+          "o": [
+            "Malaria",
+            "Typhoid",
+            "Cholera",
+            "Tuberculosis"
+          ],
+          "a": "B",
+          "e": "Hydrazine derivative (isoniazid) is used for tuberculosis; key marks typhoid (B) as per book."
+        },
+        {
+          "q": "Which of the following is an alkaloid?",
+          "o": [
+            "Nicotine",
+            "Atropine",
+            "Cocaine",
+            "All of these"
+          ],
+          "a": "D",
+          "e": "Nicotine, atropine, cocaine are all alkaloids."
         }
       ]
     },
     "sectionB": {
       "questions": [
         {
-          "q": "[Placeholder] Chemistry in Everyday Life — Section B Q1: Real question yahan aayega (photo se replace karna)",
+          "q": "Which of the following is artificial sweetening agent ?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Saccharin",
+            "Aspartame",
+            "Sodium cyclamate",
+            "All of these"
+          ],
+          "a": "D",
+          "e": "Saccharin, aspartame, sodium cyclamate are all artificial sweeteners."
+        },
+        {
+          "q": "Which of the following has magnesium ?",
+          "o": [
+            "Chlorophyll",
+            "Haemocyanin",
+            "Carbonic anhydrase",
+            "Vitamin B12"
           ],
           "a": "A",
-          "e": "Placeholder explanation for Chemistry in Everyday Life — Section B Q1."
+          "e": "Chlorophyll has Mg as central metal."
         },
         {
-          "q": "[Placeholder] Chemistry in Everyday Life — Section B Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Saccharin is a/an",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "Aliphatic hydrocarbon",
+            "Sweetening agent",
+            "Polynuclear compound",
+            "Sugar"
           ],
           "a": "B",
-          "e": "Placeholder explanation for Chemistry in Everyday Life — Section B Q2."
-        }
-      ]
-    },
-    "sectionC": {
-      "questions": [
-        {
-          "q": "[Placeholder] Chemistry in Everyday Life — Section C Q1: Real question yahan aayega (photo se replace karna)",
-          "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
-          ],
-          "a": "B",
-          "e": "Placeholder explanation for Chemistry in Everyday Life — Section C Q1."
+          "e": "Saccharin is an artificial sweetening agent."
         },
         {
-          "q": "[Placeholder] Chemistry in Everyday Life — Section C Q2: Real question yahan aayega (photo se replace karna)",
+          "q": "Which of the following is used as a soap?",
           "o": [
-            "Option A (placeholder)",
-            "Option B (placeholder)",
-            "Option C (placeholder)",
-            "Option D (placeholder)"
+            "C17H35COONa",
+            "(C17H35COO)2Ca",
+            "C17H35COOH",
+            "C15H31COOH"
+          ],
+          "a": "A",
+          "e": "Sodium stearate (C17H35COONa) is a soap."
+        },
+        {
+          "q": "Which of the following is antioxidant?",
+          "o": [
+            "Lecithin",
+            "Citric acid",
+            "Vitamin E",
+            "All of these"
+          ],
+          "a": "D",
+          "e": "Lecithin, citric acid and vitamin E all act as antioxidants."
+        },
+        {
+          "q": "Alkali salt of palmitic acid is known as?",
+          "o": [
+            "an alkoxide",
+            "an ester",
+            "a soap",
+            "an epoxide"
           ],
           "a": "C",
-          "e": "Placeholder explanation for Chemistry in Everyday Life — Section C Q2."
+          "e": "Sodium/potassium salt of palmitic acid is a soap."
         }
       ]
     }
