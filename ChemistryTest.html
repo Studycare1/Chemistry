@@ -9096,6 +9096,38 @@ window.addEventListener('load', function(){
     try { switchTab = window.switchTab; } catch(e) {}
   }
 })();
+
+  function bindEnter() {
+    var inp = document.getElementById('username');
+    if (!inp || inp.__enterBound) return;
+    inp.__enterBound = true;
+    inp.addEventListener('keydown', function(e) {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        if (typeof window.saveUserName === 'function') {
+          window.saveUserName();
+        } else {
+          var v = inp.value.trim();
+          if (v) {
+            userName = v;
+            localStorage.setItem('studycare_chem_username', userName);
+            var c = document.getElementById('name-input-container');
+            if (c) c.classList.add('hidden');
+            var w = document.getElementById('welcome-message');
+            if (w) w.classList.remove('hidden');
+            var d = document.getElementById('display-username');
+            if (d) d.innerText = userName;
+          }
+        }
+      }
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', bindEnter);
+  else bindEnter();
+  setTimeout(bindEnter, 800);
+  setTimeout(bindEnter, 2000);
+  window.addEventListener('load', bindEnter);
+
 </script>
 </body>
 </html>
