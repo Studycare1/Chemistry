@@ -3321,10 +3321,11 @@ function getSectionQuestions(tab) {
   if (tab === 'ai') {
     if (typeof aiData === 'undefined') return [];
     var _aiCh = currentChapter;
-    if (_aiCh && _aiCh.indexOf('_custom_') === 0) {
-      _aiCh = window._customChapterSource || 'ch1';
+    if (!_aiCh || _aiCh.indexOf('_custom_') === 0 || !aiData[_aiCh]) {
+      var _aiKeys = Object.keys(aiData);
+      _aiCh = window._customChapterSource || (_aiKeys.length > 0 ? _aiKeys[0] : null);
     }
-    return (aiData[_aiCh] && aiData[_aiCh].questions) ? aiData[_aiCh].questions : [];
+    return (_aiCh && aiData[_aiCh] && aiData[_aiCh].questions) ? aiData[_aiCh].questions : [];
   }
   const ch = pyqData[currentChapter];
   return (ch && ch[tab] && ch[tab].questions) ? ch[tab].questions : [];
